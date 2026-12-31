@@ -1,0 +1,1417 @@
+<!-- ========================================================================= -->
+<!-- [VELZA-HTML-02] VELZA-02-Checkout.html -->
+<!-- صفحه: تسویه حساب و پرداخت (Checkout) -->
+<!-- توضیح: صفحه سبد خرید، کد تخفیف، انتخاب روش پرداخت و ثبت فیش واریزی -->
+<!-- نشانه GitHub: فایل HTML مستقل و آماده آپلود مستقیم در گیت‌هاب -->
+<!-- ========================================================================= -->
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="velza-page-id" content="VELZA-HTML-02">
+  <meta name="velza-page-name" content="تسویه حساب و پرداخت (Checkout)">
+  <meta name="velza-github-export" content="standalone-html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسویه حساب و پرداخت | VELZA MARKET</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="227efe9548ce05a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#0A0A0C',
+        'primary-container': '#E5E5EA',
+        'on-primary-container': '#0A0A0C',
+        'secondary': '#D1D1D6',
+        'on-secondary': '#141416',
+        'secondary-container': '#2C2C2E',
+        'on-secondary-container': '#F5F5F7',
+        'tertiary': '#A1A1A6',
+        'on-tertiary': '#0A0A0C',
+        'tertiary-container': '#242428',
+        'on-tertiary-container': '#F5F5F7',
+        'background': '#09090B',
+        'on-background': '#F5F5F7',
+        'surface': '#09090B',
+        'surface-dim': '#070709',
+        'surface-bright': '#27272A',
+        'surface-container-lowest': '#050507',
+        'surface-container-low': '#111114',
+        'surface-container': '#16161A',
+        'surface-container-high': '#1E1E22',
+        'surface-container-highest': '#27272C',
+        'on-surface': '#F5F5F7',
+        'on-surface-variant': '#A1A1A6',
+        'outline': '#636366',
+        'outline-variant': '#2C2C2E',
+        'success': '#E5E5EA',
+        'on-success': '#0A0A0C',
+        'warning': '#D4D4D8',
+        'on-warning': '#18181B',
+        'error': '#FCA5A5',
+        'on-error': '#450A0A',
+        'error-container': '#7F1D1D',
+        'on-error-container': '#FEE2E2',
+        'inverse-surface': '#F5F5F7',
+        'inverse-on-surface': '#111114',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <!-- Winter Snowfall Overlay -->
+  <canvas id="velza-snow-bg" class="fixed inset-0 w-full h-full pointer-events-none z-20" aria-hidden="true"></canvas>
+
+  <div class="relative z-10 min-h-screen flex flex-col">
+
+    <!-- Sticky Frosted-Glass Header (Apple-inspired) -->
+    <header class="sticky top-0 z-40 bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="VELZA-01-Storefront.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded">
+          <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-title-lg">
+            <span data-design-text-token="title-lg">V</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tracking-tight">VELZA MARKET</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ولزا مارکت</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="منوی اصلی" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="VELZA-01-Storefront.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary transition-colors duration-state-change">تسویه حساب</a>
+          <a href="VELZA-03-OrderTracking.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پنل مدیریت</a>
+        </nav>
+
+        <!-- Actions: Cart & Mobile Menu -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#checkout-items-list" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" aria-label="مشاهده اقلام سبد خرید" class="inline-flex items-center gap-gutter-sm bg-surface-container-high text-on-surface border border-outline-variant px-gutter-md py-2 rounded-full font-label transition-colors duration-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg" class="hidden sm:inline font-label text-label-lg">سبد خرید</span>
+            <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-primary text-on-primary tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">0</span>
+            </span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="باز کردن منو" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" hidden class="md:hidden bg-surface-container-low/95 backdrop-blur-xl border-t border-outline-variant px-gutter-md py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm">
+          <a href="VELZA-01-Storefront.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" class="py-2 text-label-lg text-primary">سبد خرید و تسویه حساب</a>
+          <a href="VELZA-03-OrderTracking.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">پنل مدیریت</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl sm:py-14 flex flex-col gap-gutter-xl">
+
+      <!-- Apple-Inspired Page Header -->
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-xs self-start px-3.5 py-1 rounded-full bg-surface-container/80 backdrop-blur-md border border-outline-variant text-label-sm text-on-surface-variant">
+            <span id="season-badge-icon" class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">ac_unit</span>
+            <span id="season-badge-text">نسخه زمستانی • تسویه حساب امن</span>
+          </div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-md sm:text-display-lg-mobile text-on-surface tracking-tight">سبد خرید، پرداخت و ارسال رسید</h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant max-w-2xl">سفارش‌های خود را بررسی کنید، اطلاعات تحویل را وارد نمایید و با ارسال رسید پرداخت، سفارش را نهایی کنید.</p>
+        </div>
+
+        <a href="VELZA-01-Storefront.html#shop" class="inline-flex items-center gap-gutter-xs self-start sm:self-auto px-gutter-md py-2.5 rounded-full bg-surface-container/80 backdrop-blur-md border border-outline-variant text-label-md text-on-surface hover:border-primary transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+          <span>افزودن محصول دیگر</span>
+        </a>
+      </div>
+
+      <!-- 3-Step Checkout Progress Bar -->
+      <nav aria-label="مراحل ثبت سفارش" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+        <div id="step-pill-1" class="bg-surface-container-high border border-primary rounded-lg px-gutter-md py-3 flex items-center gap-gutter-sm">
+          <span class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-label-md tabular-nums shrink-0">۱</span>
+          <div class="flex flex-col">
+            <span class="font-title text-label-lg text-on-surface">سبد خرید و اطلاعات</span>
+            <span class="text-body-sm text-on-surface-variant">بررسی اقلام و روش پرداخت</span>
+          </div>
+        </div>
+        <div id="step-pill-2" class="bg-surface-container-low border border-outline-variant rounded-lg px-gutter-md py-3 flex items-center gap-gutter-sm">
+          <span id="step-num-2" class="w-7 h-7 rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center font-headline text-label-md tabular-nums shrink-0">۲</span>
+          <div class="flex flex-col">
+            <span id="step-title-2" class="font-title text-label-lg text-on-surface-variant">ارسال رسید پرداخت</span>
+            <span class="text-body-sm text-on-surface-variant">الزامی برای ثبت نهایی سفارش</span>
+          </div>
+        </div>
+        <div id="step-pill-3" class="bg-surface-container-low border border-outline-variant rounded-lg px-gutter-md py-3 flex items-center gap-gutter-sm">
+          <span id="step-num-3" class="w-7 h-7 rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center font-headline text-label-md tabular-nums shrink-0">۳</span>
+          <div class="flex flex-col">
+            <span id="step-title-3" class="font-title text-label-lg text-on-surface-variant">تایید و ثبت نهایی</span>
+            <span class="text-body-sm text-on-surface-variant">دریافت کد پیگیری سفارش</span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Preview Notice (if cart is empty) -->
+      <div id="preview-notice" hidden class="bg-surface-container border border-outline-variant rounded-lg px-gutter-lg py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">info</span>
+          <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">سبد خرید شما در حال حاضر خالی است؛ اقلام زیر به‌عنوان پیش‌نمایش تسویه حساب نمایش داده شده‌اند.</span>
+        </div>
+        <a href="VELZA-01-Storefront.html#shop" class="text-label-md text-primary hover:underline shrink-0">انتخاب محصول از فروشگاه</a>
+      </div>
+
+      <!-- STEP 1: Cart Review, Delivery Info & Payment Method -->
+      <div id="checkout-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Right Column: Delivery & Payment Method Form -->
+        <form id="checkout-page-form" class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+          <!-- Customer & Telegram Delivery Info -->
+          <section class="bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-2xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg tabular-nums">۱</div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">اطلاعات مشتری و تحویل در تلگرام</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">نام و نام خانوادگی <span class="text-error">*</span></span>
+                <input id="co-name" type="text" required placeholder="مثلاً: پرهام محمدی" class="w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border border-outline-variant rounded-xl px-gutter-md py-2.5 text-body-md focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">آیدی تلگرام مقصد <span class="text-error">*</span></span>
+                <input id="co-telegram" type="text" required dir="ltr" placeholder="@username" class="w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border border-outline-variant rounded-xl px-gutter-md py-2.5 text-body-md font-mono focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">شماره موبایل (جهت پیامک وضعیت) <span class="text-error">*</span></span>
+                <input id="co-phone" type="tel" required dir="ltr" placeholder="09123456789" class="w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border border-outline-variant rounded-xl px-gutter-md py-2.5 text-body-md font-mono focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="text-label-md text-on-surface">توضیحات تکمیلی (اختیاری)</span>
+                <input id="co-notes" type="text" placeholder="مثلاً: ارسال به عنوان هدیه" class="w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border border-outline-variant rounded-xl px-gutter-md py-2.5 text-body-md focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+            </div>
+          </section>
+
+          <!-- Payment Method Selection -->
+          <section class="bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-2xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-label-lg tabular-nums">۲</div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">انتخاب روش پرداخت</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+              <label class="cursor-pointer">
+                <input type="radio" name="paymentMethod" value="card" checked class="peer sr-only">
+                <div class="h-full bg-surface-container-low border border-outline-variant peer-checked:border-primary peer-checked:bg-surface-container-high rounded-lg p-gutter-md flex flex-col gap-gutter-xs transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="material-symbols-outlined text-primary" aria-hidden="true">credit_card</span>
+                    <span class="text-label-sm text-primary">پیشنهادی</span>
+                  </div>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">کارت به کارت بانکی</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">واریز مستقیم و ارسال رسید در مرحله بعد</span>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="paymentMethod" value="telegram" class="peer sr-only">
+                <div class="h-full bg-surface-container-low border border-outline-variant peer-checked:border-primary peer-checked:bg-surface-container-high rounded-lg p-gutter-md flex flex-col gap-gutter-xs transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="material-symbols-outlined text-primary" aria-hidden="true">send</span>
+                    <span class="text-label-sm text-on-surface-variant">سریع</span>
+                  </div>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">هماهنگی در تلگرام</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">دریافت لینک یا شماره کارت از پشتیبانی</span>
+                </div>
+              </label>
+
+              <label id="gateway-option-label" class="cursor-not-allowed">
+                <input id="pm-gateway" type="radio" name="paymentMethod" value="gateway" class="peer sr-only">
+                <div class="h-full bg-surface-container-lowest border border-outline-variant peer-checked:border-primary peer-checked:bg-surface-container-high rounded-lg p-gutter-md flex flex-col gap-gutter-xs transition-colors">
+                  <div class="flex items-center justify-between">
+                    <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">account_balance_wallet</span>
+                    <span id="gateway-status-badge" class="text-label-sm text-error">غیرفعال</span>
+                  </div>
+                  <span id="gateway-title-label" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">درگاه پرداخت آنلاین</span>
+                  <span id="gateway-sub-label" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">در حال حاضر در دسترس نیست</span>
+                </div>
+              </label>
+
+              <label id="digipay-option-label" class="cursor-not-allowed">
+                <input id="pm-digipay" type="radio" name="paymentMethod" value="digipay" class="peer sr-only">
+                <div class="h-full bg-surface-container-lowest border border-outline-variant peer-checked:border-primary peer-checked:bg-surface-container-high rounded-lg p-gutter-md flex flex-col gap-gutter-xs transition-colors">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="w-6 h-6 rounded-md overflow-hidden flex items-center justify-center shrink-0" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect width="24" height="24" rx="6" fill="#0040FF"></rect>
+                          <path d="M7.5 8C7.5 7.45 7.95 7 8.5 7H13C15.76 7 18 9.24 18 12C18 14.76 15.76 17 13 17H8.5C7.95 17 7.5 16.55 7.5 16V8Z" stroke="#FFFFFF" stroke-width="2"></path>
+                          <circle cx="12.5" cy="12" r="1.8" fill="#FFFFFF"></circle>
+                        </svg>
+                      </span>
+                      <span class="text-label-sm text-warning tabular-nums">+۱۵٪ کارمزد</span>
+                    </div>
+                    <span id="digipay-status-badge" class="text-label-sm text-error">غیرفعال</span>
+                  </div>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">درگاه قسطی دیجی‌پی</span>
+                  <span id="digipay-sub-label" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">پرداخت اقساطی با ارسال رسید (فعلاً غیرفعال)</span>
+                </div>
+              </label>
+
+              <label id="snapppay-option-label" class="cursor-not-allowed">
+                <input id="pm-snapppay" type="radio" name="paymentMethod" value="snapppay" class="peer sr-only">
+                <div class="h-full bg-surface-container-lowest border border-outline-variant peer-checked:border-primary peer-checked:bg-surface-container-high rounded-lg p-gutter-md flex flex-col gap-gutter-xs transition-colors">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="w-6 h-6 rounded-md overflow-hidden flex items-center justify-center shrink-0" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect width="24" height="24" rx="6" fill="#00D170"></rect>
+                          <path d="M15.5 8.5C14.6 7.7 13.4 7.2 12 7.2C9.8 7.2 8.2 8.4 8.2 10.1C8.2 11.7 9.6 12.4 11.8 12.8C14 13.2 15.8 13.8 15.8 15.5C15.8 17.2 14.1 18.3 11.8 18.3C10.1 18.3 8.7 17.6 7.8 16.6" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"></path>
+                        </svg>
+                      </span>
+                      <span class="text-label-sm text-warning tabular-nums">+۱۵٪ کارمزد</span>
+                    </div>
+                    <span id="snapppay-status-badge" class="text-label-sm text-error">غیرفعال</span>
+                  </div>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">درگاه قسطی اسنپ‌پی</span>
+                  <span id="snapppay-sub-label" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">پرداخت اقساطی با ارسال رسید (فعلاً غیرفعال)</span>
+                </div>
+              </label>
+            </div>
+          </section>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-4 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98]">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ادامه و انتقال به مرحله ارسال رسید</span>
+          </button>
+        </form>
+
+        <!-- Left Column: Editable Cart Summary -->
+        <aside class="lg:col-span-5 bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-2xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md lg:sticky lg:top-24">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">اقلام سبد خرید</h2>
+            <span id="summary-items-count" class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant text-label-sm text-primary tabular-nums">۰ قلم</span>
+          </div>
+
+          <div id="checkout-items-list" class="flex flex-col gap-gutter-sm"></div>
+
+          <!-- Coupon Box -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+            <label for="co-coupon-input" data-design-text-token="label-md" class="text-label-md text-on-surface">کد تخفیف</label>
+            <div class="flex items-center gap-gutter-xs">
+              <input id="co-coupon-input" type="text" dir="ltr" placeholder="مثلاً VELZA10" class="flex-1 min-w-0 bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border border-outline-variant rounded px-gutter-md py-2 text-body-md font-mono uppercase focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <button id="co-apply-coupon" type="button" class="px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-label-md text-primary hover:border-primary shrink-0">اعمال</button>
+            </div>
+            <span id="co-coupon-msg" hidden class="text-body-sm"></span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant">
+            <div class="flex items-center justify-between text-body-md">
+              <span class="text-on-surface-variant">جمع اقلام</span>
+              <span id="co-subtotal" class="text-on-surface tabular-nums">۰ تومان</span>
+            </div>
+            <div id="co-discount-row" hidden class="flex items-center justify-between text-body-md">
+              <span id="co-discount-label" class="text-success">تخفیف</span>
+              <span id="co-discount-amount" class="text-success tabular-nums">۰ تومان</span>
+            </div>
+            <div id="co-loyalty-row" hidden class="flex items-center justify-between text-body-md">
+              <span class="text-success">تخفیف وفاداری (۱۰٪)</span>
+              <span id="co-loyalty-amount" class="text-success tabular-nums">۰ تومان</span>
+            </div>
+            <div class="flex items-center justify-between text-body-md">
+              <span id="co-fee-label" class="text-on-surface-variant">کارمزد پردازش</span>
+              <span id="co-fee-amount" class="text-success tabular-nums">رایگان (۰ تومان)</span>
+            </div>
+            <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">مبلغ قابل پرداخت</span>
+              <span id="co-grand-total" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">۰ تومان</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-warning text-title-md shrink-0" aria-hidden="true">pending_actions</span>
+            <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">توجه: سفارش شما پس از تکمیل مرحله بعدی (ارسال رسید) به‌صورت قطعی ثبت می‌شود.</p>
+          </div>
+        </aside>
+
+      </div>
+
+      <!-- STEP 2: Mandatory Receipt Submission Gate (ارسال رسید) -->
+      <section id="receipt-step-panel" hidden class="max-w-3xl mx-auto w-full flex flex-col gap-gutter-lg">
+
+        <!-- Pending Notice Banner -->
+        <div class="bg-surface-container border border-warning rounded-xl p-gutter-lg flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-warning text-headline-sm shrink-0" aria-hidden="true">info</span>
+          <div class="flex flex-col gap-1">
+            <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">مرحله ارسال رسید — سفارش هنوز نهایی نشده است</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+              تا پیش از ارسال رسید پرداخت، سفارش شما در سیستم ثبت نهایی نمی‌شود. لطفاً مبلغ فاکتور را واریز کرده و تصویر رسید یا کد پیگیری را در این مرحله ثبت کنید.
+            </p>
+          </div>
+        </div>
+
+        <!-- Order Summary Bar -->
+        <div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <span class="text-label-sm text-on-surface-variant">خریدار و آیدی تحویل</span>
+            <span id="step2-customer-summary" class="font-title text-title-md text-on-surface">—</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="text-label-sm text-on-surface-variant">روش پرداخت انتخاب‌شده</span>
+            <span id="step2-method-summary" class="font-title text-title-md text-on-surface">—</span>
+          </div>
+          <div class="flex flex-col gap-1 sm:text-left">
+            <span class="text-label-sm text-on-surface-variant">مبلغ قابل پرداخت</span>
+            <span id="step2-payable-total" class="font-headline text-title-lg text-primary tabular-nums">۰ تومان</span>
+          </div>
+        </div>
+
+        <!-- Payment Instructions + Receipt Form -->
+        <form id="receipt-submit-form" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+
+          <!-- Card-to-Card Details Box -->
+          <div id="card-payment-box" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">شماره کارت جهت واریز</span>
+                <span id="velza-card-number" class="font-mono text-title-lg text-primary tabular-nums" dir="ltr">6219 8618 2750 7244</span>
+                <span id="velza-card-owner" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">به نام: پرهام بسطامی</span>
+              </div>
+              <button id="copy-card-btn" type="button" class="inline-flex items-center gap-gutter-xs self-start sm:self-center px-3 py-2 rounded bg-surface-container border border-outline-variant text-label-md text-on-surface hover:border-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span>کپی شماره کارت</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Installment Gateway Box (DigiPay / SnappPay) -->
+          <div id="installment-payment-box" hidden class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+              <div class="flex items-start gap-gutter-sm">
+                <span id="installment-box-logo" class="w-8 h-8 rounded-md flex items-center justify-center shrink-0 mt-0.5"></span>
+                <div class="flex flex-col gap-1">
+                  <span id="installment-box-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">پرداخت اقساطی</span>
+                  <p id="installment-box-desc" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">مبلغ نهایی با احتساب ۱۵٪ کارمزد درگاه قسطی محاسبه شده است. پس از پرداخت در درگاه، تصویر رسید را در بخش زیر آپلود کنید.</p>
+                </div>
+              </div>
+              <a id="installment-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="self-start sm:self-center inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-container shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                <span id="installment-link-label">ورود به درگاه قسطی</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Online Gateway Box -->
+          <div id="gateway-payment-box" hidden class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-title-md shrink-0" aria-hidden="true">info</span>
+              <p id="gateway-box-desc" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">درگاه پرداخت آنلاین در حال حاضر در دسترس نیست.</p>
+            </div>
+            <a id="gateway-direct-link" hidden href="#" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              <span>انتقال به درگاه پرداخت</span>
+            </a>
+          </div>
+
+          <!-- Telegram Coordination Box -->
+          <div id="telegram-payment-box" hidden class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-title-md shrink-0 mt-0.5" aria-hidden="true">send</span>
+              <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">برای دریافت شماره کارت یا لینک پرداخت، با پشتیبانی در تلگرام هماهنگ کنید و پس از واریز، رسید را در کادر زیر آپلود نمایید.</p>
+            </div>
+            <a id="step2-tg-link" href="https://t.me/velza_order" target="_blank" rel="noopener noreferrer" class="self-start sm:self-center inline-flex items-center gap-gutter-xs px-4 py-2 rounded bg-surface-container border border-outline-variant text-label-md text-primary hover:border-primary shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              <span>ارتباط با پشتیبانی</span>
+            </a>
+          </div>
+
+          <!-- Mandatory Receipt Upload & Tracking Reference -->
+          <div id="receipt-upload-section" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface">کد پیگیری تراکنش یا ۴ رقم آخر کارت</span>
+              <input id="co-payment-ref" type="text" dir="ltr" placeholder="مثلاً: 4821 یا شماره ارجاع تراکنش" class="w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border border-outline-variant rounded px-gutter-md py-2.5 text-body-md font-mono focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-outline-variant">
+              <span id="receipt-upload-label" data-design-text-token="label-md" class="text-label-md text-on-surface">آپلود تصویر فیش / رسید پرداخت <span class="text-error">*</span></span>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <label class="cursor-pointer inline-flex items-center gap-gutter-xs px-4 py-2.5 rounded bg-surface-container border border-primary/60 text-label-md text-primary hover:border-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">upload_file</span>
+                  <span>انتخاب تصویر رسید</span>
+                  <input id="co-payment-receipt" type="file" accept="image/*" class="sr-only">
+                </label>
+                <span id="co-receipt-filename" class="text-body-sm text-on-surface-variant">فایلی انتخاب نشده (آپلود رسید الزامی است)</span>
+                <button id="co-receipt-clear" type="button" hidden class="text-label-sm text-error hover:underline">حذف</button>
+              </div>
+              <img id="co-receipt-preview" hidden alt="پیش‌نمایش رسید پرداخت" class="mt-2 max-h-48 rounded-lg border border-outline-variant object-contain self-start bg-surface-container-lowest">
+            </div>
+          </div>
+
+          <!-- Step 2 Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md">
+            <button id="back-to-step1-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3.5 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg hover:border-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              <span>بازگشت و ویرایش اطلاعات</span>
+            </button>
+
+            <button id="finalize-order-btn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98]">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">ارسال رسید و ثبت نهایی سفارش</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- STEP 3: Order Confirmation State (Shown ONLY after receipt submission) -->
+      <section id="co-success-panel" hidden class="bg-surface-container border border-primary rounded-xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg max-w-3xl mx-auto w-full">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-full bg-surface-container-high border border-success flex items-center justify-center text-success shrink-0">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">check_circle</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">رسید دریافت شد و سفارش با موفقیت ثبت گردید</h2>
+            <p class="text-body-md text-on-surface-variant">کد پیگیری سفارش: <span id="co-created-id" class="font-mono text-primary tabular-nums" dir="ltr"></span></p>
+          </div>
+        </div>
+
+        <div id="co-sms-sent-badge" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-xl bg-surface-container-low border border-outline-variant text-body-sm text-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">sms</span>
+          <span id="co-sms-sent-text">پیامک ثبت سفارش به شماره موبایل شما ارسال شد و تمامی تغییرات وضعیت نیز پیامک خواهد شد.</span>
+        </div>
+
+        <pre id="co-receipt-text" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-md text-body-sm text-on-surface whitespace-pre-wrap font-body leading-relaxed"></pre>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a id="co-track-link" href="VELZA-03-OrderTracking.html" class="flex-1 min-w-[180px] inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-3 rounded font-label text-label-lg hover:bg-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+            <span>مشاهده جزئیات و پیگیری سفارش</span>
+          </a>
+          <button id="co-copy-receipt" type="button" class="inline-flex items-center justify-center gap-gutter-xs bg-surface-container-high border border-outline-variant text-on-surface px-gutter-md py-3 rounded font-label text-label-md hover:border-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+            <span>کپی رسید</span>
+          </button>
+          <a id="co-tg-support" href="https://t.me/velza_order" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs bg-surface-container-high border border-outline-variant text-on-surface px-gutter-md py-3 rounded font-label text-label-md hover:border-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            <span>ارسال به پشتیبانی تلگرام</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="font-headline text-title-lg text-on-surface">VELZA MARKET</span>
+            <span class="text-body-sm text-on-surface-variant">| ولزا مارکت</span>
+          </div>
+          <p id="footer-copyright" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">
+            © ۱۴۰۵ VELZA MARKET — تمامی حقوق محفوظ است.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg text-body-sm text-on-surface-variant">
+          <a href="VELZA-01-Storefront.html" class="hover:text-primary transition-colors">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" class="text-primary">تسویه حساب</a>
+          <a href="VELZA-03-OrderTracking.html" class="hover:text-primary transition-colors">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" class="hover:text-primary transition-colors">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" class="hover:text-primary transition-colors">پنل مدیریت</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" hidden role="status" class="fixed bottom-6 left-6 z-50 bg-surface-container-highest border border-primary text-on-surface px-gutter-lg py-3 rounded-lg flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="toast-msg" data-design-text-token="label-lg" class="font-label text-label-lg">انجام شد</span>
+  </div>
+
+  <script>
+    (function () {
+      const STORE_KEY = 'velza_market_store_v1';
+      const CART_KEY = 'velza_market_cart_v1';
+      const ORDERS_KEY = 'velza_market_orders_v1';
+      const PROFILE_KEY = 'velza_market_profile_v1';
+
+      const PREVIEW_CART = [
+        { id: 'stars-custom', type: 'stars', name: 'تلگرام استارز (Telegram Stars)', meta: 'تعداد دلخواه', unitPrice: 5000, quantity: 100, unitLabel: 'استارز' },
+        { id: 'prem-3m-1b', type: 'premium', name: 'پریمیوم ۳ ماهه – تک بوست', meta: '۳ ماهه • تک بوست', unitPrice: 3800000, quantity: 1, unitLabel: 'عدد' }
+      ];
+
+      function safeRead(key, fallback) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function safeWrite(key, val) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      function formatToman(n) {
+        return Number(n || 0).toLocaleString('fa-IR') + ' تومان';
+      }
+
+      function formatFaNum(n) {
+        return Number(n || 0).toLocaleString('fa-IR');
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        toast.hidden = false;
+        clearTimeout(window.__velzaToastTimer);
+        window.__velzaToastTimer = setTimeout(function () {
+          toast.hidden = true;
+        }, 2500);
+      }
+
+      const store = safeRead(STORE_KEY, null);
+      const realCart = safeRead(CART_KEY, []);
+      const profile = safeRead(PROFILE_KEY, { name: '', telegram: '', phone: '' });
+
+      document.querySelector('#header-cart-count span').textContent = formatFaNum(realCart.length);
+
+      if (store && store.siteContent) {
+        if (store.siteContent.supportTelegram === '@velza_support') {
+          store.siteContent.supportTelegram = '@velza_order';
+          safeWrite(STORE_KEY, store);
+        }
+        const cleanHandle = (store.siteContent.supportTelegram || '@velza_order').replace(/^@/, '');
+        const tgUrl = 'https://t.me/' + cleanHandle;
+        document.getElementById('co-tg-support').href = tgUrl;
+        const step2TgLink = document.getElementById('step2-tg-link');
+        if (step2TgLink) step2TgLink.href = tgUrl;
+        if (store.siteContent.footerCopyright) {
+          document.getElementById('footer-copyright').textContent = store.siteContent.footerCopyright;
+        }
+      }
+
+      const storedPayment = (store && store.payment) ? store.payment : {};
+      const paymentCfg = {
+        cardNumber: storedPayment.cardNumber || '6219 8618 2750 7244',
+        cardOwner: storedPayment.cardOwner || 'پرهام بسطامی',
+        gatewayEnabled: !!storedPayment.gatewayEnabled,
+        gatewayName: storedPayment.gatewayName || 'درگاه پرداخت آنلاین',
+        gatewayUrl: storedPayment.gatewayUrl || '',
+        digipayEnabled: !!storedPayment.digipayEnabled,
+        digipayUrl: storedPayment.digipayUrl || 'https://app.mydigipay.com/hub?rt=offline-payment/static?trackingCode=QTWCQy0uV9lGSgf5KPmT',
+        snapppayEnabled: !!storedPayment.snapppayEnabled,
+        snapppayUrl: storedPayment.snapppayUrl || 'https://social.snapppay.site/dnkgg',
+        installmentFeePercent: Number(storedPayment.installmentFeePercent || 15)
+      };
+
+      document.getElementById('velza-card-number').textContent = paymentCfg.cardNumber;
+      document.getElementById('velza-card-owner').textContent = 'به نام: ' + paymentCfg.cardOwner;
+
+      if (paymentCfg.gatewayEnabled) {
+        document.getElementById('gateway-option-label').className = 'cursor-pointer';
+        document.getElementById('gateway-status-badge').textContent = 'فعال';
+        document.getElementById('gateway-status-badge').className = 'text-label-sm text-success';
+        document.getElementById('gateway-title-label').textContent = paymentCfg.gatewayName;
+        document.getElementById('gateway-sub-label').textContent = 'پرداخت مستقیم بانکی';
+        document.getElementById('gateway-box-desc').textContent = 'پس از پرداخت در درگاه ' + paymentCfg.gatewayName + '، تصویر رسید یا کد رهگیری را در کادر زیر ثبت کنید.';
+        if (paymentCfg.gatewayUrl) {
+          const gwLink = document.getElementById('gateway-direct-link');
+          gwLink.href = paymentCfg.gatewayUrl;
+          gwLink.hidden = false;
+        }
+      }
+
+      if (paymentCfg.digipayEnabled) {
+        document.getElementById('digipay-option-label').className = 'cursor-pointer';
+        document.getElementById('digipay-status-badge').textContent = 'فعال';
+        document.getElementById('digipay-status-badge').className = 'text-label-sm text-success';
+        document.getElementById('digipay-sub-label').textContent = 'پرداخت اقساطی با ارسال رسید';
+      }
+
+      if (paymentCfg.snapppayEnabled) {
+        document.getElementById('snapppay-option-label').className = 'cursor-pointer';
+        document.getElementById('snapppay-status-badge').textContent = 'فعال';
+        document.getElementById('snapppay-status-badge').className = 'text-label-sm text-success';
+        document.getElementById('snapppay-sub-label').textContent = 'پرداخت اقساطی با ارسال رسید';
+      }
+
+      if (profile.name) document.getElementById('co-name').value = profile.name;
+      if (profile.telegram) document.getElementById('co-telegram').value = profile.telegram;
+      if (profile.phone) document.getElementById('co-phone').value = profile.phone;
+
+      let isPreview = realCart.length === 0;
+      let activeItems = isPreview ? PREVIEW_CART : realCart;
+      let grandTotal = 0;
+      let appliedCoupon = null;
+      let discountAmount = 0;
+      let lastValidMethod = 'card';
+      let pendingOrderDraft = null;
+
+      function recalcDiscount() {
+        if (!appliedCoupon) {
+          discountAmount = 0;
+          return;
+        }
+        discountAmount = appliedCoupon.type === 'percent'
+          ? Math.round(grandTotal * (appliedCoupon.value / 100))
+          : Math.min(grandTotal, Number(appliedCoupon.value || 0));
+      }
+
+      function renderCartItems() {
+        isPreview = realCart.length === 0;
+        activeItems = isPreview ? PREVIEW_CART : realCart;
+        document.getElementById('preview-notice').hidden = !isPreview;
+        document.querySelector('#header-cart-count span').textContent = formatFaNum(realCart.length);
+
+        const listEl = document.getElementById('checkout-items-list');
+        listEl.innerHTML = '';
+        grandTotal = 0;
+
+        activeItems.forEach(function (item, idx) {
+          const lineTotal = item.unitPrice * item.quantity;
+          grandTotal += lineTotal;
+          const row = document.createElement('div');
+          row.className = 'bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm';
+
+          const topRow =
+            '<div class="flex items-start justify-between gap-gutter-sm">' +
+              '<div class="flex flex-col gap-0.5">' +
+                '<span class="font-title text-title-md text-on-surface">' + item.name + '</span>' +
+                '<span class="text-body-sm text-on-surface-variant tabular-nums">' + formatFaNum(item.quantity) + ' ' + item.unitLabel + ' × ' + formatToman(item.unitPrice) + '</span>' +
+              '</div>' +
+              '<span class="font-headline text-title-md text-primary tabular-nums shrink-0">' + formatToman(lineTotal) + '</span>' +
+            '</div>';
+
+          if (isPreview) {
+            row.innerHTML = topRow;
+          } else {
+            const minQty = item.minQuantity || 1;
+            row.innerHTML = topRow +
+              '<div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-outline-variant">' +
+                '<div class="flex items-center gap-gutter-xs">' +
+                  '<button type="button" data-co-dec="' + idx + '" aria-label="کاهش تعداد" class="w-7 h-7 rounded bg-surface-container-high border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center">-</button>' +
+                  '<span class="min-w-8 text-center text-body-sm text-on-surface tabular-nums">' + formatFaNum(item.quantity) + '</span>' +
+                  '<button type="button" data-co-inc="' + idx + '" aria-label="افزایش تعداد" class="w-7 h-7 rounded bg-surface-container-high border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center">+</button>' +
+                  '<span class="text-body-sm text-on-surface-variant mr-1">' + item.unitLabel + '</span>' +
+                '</div>' +
+                '<button type="button" data-co-del="' + idx + '" data-min="' + minQty + '" class="inline-flex items-center gap-1 text-label-sm text-error hover:underline">' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">delete</span>' +
+                  '<span>حذف</span>' +
+                '</button>' +
+              '</div>';
+          }
+          listEl.appendChild(row);
+        });
+
+        if (!isPreview) {
+          listEl.querySelectorAll('[data-co-dec]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              const i = parseInt(btn.getAttribute('data-co-dec'), 10);
+              const it = realCart[i];
+              const minQ = (it && it.minQuantity) ? it.minQuantity : 1;
+              if (it && it.quantity > minQ) {
+                it.quantity -= 1;
+                safeWrite(CART_KEY, realCart);
+                renderCartItems();
+              }
+            });
+          });
+          listEl.querySelectorAll('[data-co-inc]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              const i = parseInt(btn.getAttribute('data-co-inc'), 10);
+              if (realCart[i]) {
+                realCart[i].quantity += 1;
+                safeWrite(CART_KEY, realCart);
+                renderCartItems();
+              }
+            });
+          });
+          listEl.querySelectorAll('[data-co-del]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              const i = parseInt(btn.getAttribute('data-co-del'), 10);
+              realCart.splice(i, 1);
+              safeWrite(CART_KEY, realCart);
+              renderCartItems();
+              showToast('آیتم از سبد خرید حذف شد');
+            });
+          });
+        }
+
+        recalcDiscount();
+        updateTotalsUI();
+      }
+
+      function getActiveMethod() {
+        const checked = document.querySelector('input[name="paymentMethod"]:checked');
+        return checked ? checked.value : 'card';
+      }
+
+      function getMethodLabel(method) {
+        if (method === 'card') return 'کارت به کارت بانکی';
+        if (method === 'gateway') return paymentCfg.gatewayName || 'درگاه پرداخت آنلاین';
+        if (method === 'digipay') return 'درگاه قسطی دیجی‌پی (+' + formatFaNum(paymentCfg.installmentFeePercent) + '٪ کارمزد)';
+        if (method === 'snapppay') return 'درگاه قسطی اسنپ‌پی (+' + formatFaNum(paymentCfg.installmentFeePercent) + '٪ کارمزد)';
+        return 'هماهنگی در تلگرام';
+      }
+
+      function getQualifyingLoyaltyCount() {
+        const allOrders = safeRead(ORDERS_KEY, []);
+        return allOrders.filter(function (o) {
+          return o && o.status === 'تکمیل شده' && Number(o.total || 0) >= 500000;
+        }).length;
+      }
+
+      function computeTotals() {
+        const method = getActiveMethod();
+        const isLoyaltyEligible = getQualifyingLoyaltyCount() >= 10 && grandTotal >= 1000000;
+        const loyaltyDiscount = isLoyaltyEligible ? Math.round(grandTotal * 0.10) : 0;
+        const subtotalAfterDiscount = Math.max(0, grandTotal - discountAmount - loyaltyDiscount);
+        const isInstallment = method === 'digipay' || method === 'snapppay';
+        const feeAmount = isInstallment ? Math.round(subtotalAfterDiscount * (paymentCfg.installmentFeePercent / 100)) : 0;
+        const finalTotal = subtotalAfterDiscount + feeAmount;
+        return {
+          method: method,
+          isInstallment: isInstallment,
+          loyaltyDiscount: loyaltyDiscount,
+          feeAmount: feeAmount,
+          finalTotal: finalTotal
+        };
+      }
+
+      function updateTotalsUI() {
+        const totals = computeTotals();
+        document.getElementById('summary-items-count').textContent = formatFaNum(activeItems.length) + ' قلم';
+        document.getElementById('co-subtotal').textContent = formatToman(grandTotal);
+        if (discountAmount > 0 && appliedCoupon) {
+          document.getElementById('co-discount-row').hidden = false;
+          document.getElementById('co-discount-label').textContent = 'تخفیف (' + appliedCoupon.code + ')';
+          document.getElementById('co-discount-amount').textContent = '−' + formatToman(discountAmount);
+        } else {
+          document.getElementById('co-discount-row').hidden = true;
+        }
+        const loyaltyRow = document.getElementById('co-loyalty-row');
+        if (totals.loyaltyDiscount > 0) {
+          loyaltyRow.hidden = false;
+          document.getElementById('co-loyalty-amount').textContent = '−' + formatToman(totals.loyaltyDiscount);
+        } else {
+          loyaltyRow.hidden = true;
+        }
+        const feeLabelEl = document.getElementById('co-fee-label');
+        const feeAmountEl = document.getElementById('co-fee-amount');
+        if (totals.isInstallment) {
+          feeLabelEl.textContent = 'کارمزد درگاه قسطی (' + formatFaNum(paymentCfg.installmentFeePercent) + '٪)';
+          feeAmountEl.textContent = '+' + formatToman(totals.feeAmount);
+          feeAmountEl.className = 'text-warning tabular-nums';
+        } else {
+          feeLabelEl.textContent = 'کارمزد پردازش';
+          feeAmountEl.textContent = 'رایگان (۰ تومان)';
+          feeAmountEl.className = 'text-success tabular-nums';
+        }
+        document.getElementById('co-grand-total').textContent = formatToman(totals.finalTotal);
+      }
+
+      renderCartItems();
+
+      // Coupon apply
+      document.getElementById('co-apply-coupon').addEventListener('click', function () {
+        const code = document.getElementById('co-coupon-input').value.trim().toUpperCase();
+        const msgEl = document.getElementById('co-coupon-msg');
+        const availableCoupons = (store && Array.isArray(store.coupons))
+          ? store.coupons
+          : [{ code: 'VELZA10', type: 'percent', value: 10, enabled: true }];
+        const match = availableCoupons.find(function (c) {
+          return c.enabled && c.code.toUpperCase() === code;
+        });
+        if (!code || !match) {
+          appliedCoupon = null;
+          discountAmount = 0;
+          msgEl.textContent = 'کد تخفیف معتبر نیست یا منقضی شده است.';
+          msgEl.className = 'text-body-sm text-error';
+          msgEl.hidden = false;
+          updateTotalsUI();
+          return;
+        }
+        if (grandTotal < 1000000) {
+          appliedCoupon = null;
+          discountAmount = 0;
+          msgEl.textContent = 'این کد تخفیف برای خرید بالای ۱ میلیون تومان است.';
+          msgEl.className = 'text-body-sm text-error';
+          msgEl.hidden = false;
+          updateTotalsUI();
+          return;
+        }
+        appliedCoupon = match;
+        recalcDiscount();
+        msgEl.textContent = 'کد ' + match.code + ' اعمال شد (' + formatToman(discountAmount) + ' تخفیف)';
+        msgEl.className = 'text-body-sm text-success';
+        msgEl.hidden = false;
+        updateTotalsUI();
+      });
+
+      // Receipt upload
+      let receiptImageData = '';
+      const receiptInput = document.getElementById('co-payment-receipt');
+      const receiptFilename = document.getElementById('co-receipt-filename');
+      const receiptPreview = document.getElementById('co-receipt-preview');
+      const receiptClear = document.getElementById('co-receipt-clear');
+
+      receiptInput.addEventListener('change', function () {
+        const file = receiptInput.files && receiptInput.files[0];
+        if (!file) return;
+        receiptFilename.textContent = file.name;
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          receiptImageData = ev.target.result || '';
+          if (receiptImageData) {
+            receiptPreview.src = receiptImageData;
+            receiptPreview.hidden = false;
+            receiptClear.hidden = false;
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+
+      receiptClear.addEventListener('click', function () {
+        receiptInput.value = '';
+        receiptImageData = '';
+        receiptFilename.textContent = 'فایلی انتخاب نشده (آپلود رسید الزامی است)';
+        receiptPreview.src = '';
+        receiptPreview.hidden = true;
+        receiptClear.hidden = true;
+      });
+
+      const DIGIPAY_LOGO_SVG = '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#0040FF"/><path d="M7.5 8C7.5 7.45 7.95 7 8.5 7H13C15.76 7 18 9.24 18 12C18 14.76 15.76 17 13 17H8.5C7.95 17 7.5 16.55 7.5 16V8Z" stroke="#FFFFFF" stroke-width="2"/><circle cx="12.5" cy="12" r="1.8" fill="#FFFFFF"/></svg>';
+      const SNAPPPAY_LOGO_SVG = '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#00D170"/><path d="M15.5 8.5C14.6 7.7 13.4 7.2 12 7.2C9.8 7.2 8.2 8.4 8.2 10.1C8.2 11.7 9.6 12.4 11.8 12.8C14 13.2 15.8 13.8 15.8 15.5C15.8 17.2 14.1 18.3 11.8 18.3C10.1 18.3 8.7 17.6 7.8 16.6" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/></svg>';
+
+      function syncPaymentMethodBoxes(method) {
+        document.getElementById('card-payment-box').hidden = method !== 'card';
+        document.getElementById('gateway-payment-box').hidden = method !== 'gateway';
+        document.getElementById('telegram-payment-box').hidden = method !== 'telegram';
+        const isInstallment = method === 'digipay' || method === 'snapppay';
+        document.getElementById('installment-payment-box').hidden = !isInstallment;
+
+        const uploadLabel = document.getElementById('receipt-upload-label');
+        if (isInstallment) {
+          uploadLabel.innerHTML = 'آپلود تصویر رسید پرداخت اقساطی <span class="text-error">*</span>';
+          const logoEl = document.getElementById('installment-box-logo');
+          const titleEl = document.getElementById('installment-box-title');
+          const linkEl = document.getElementById('installment-direct-link');
+          const linkLabelEl = document.getElementById('installment-link-label');
+          logoEl.className = 'w-8 h-8 rounded-md overflow-hidden flex items-center justify-center shrink-0 mt-0.5';
+          if (method === 'digipay') {
+            logoEl.innerHTML = DIGIPAY_LOGO_SVG;
+            titleEl.textContent = 'پرداخت اقساطی با دیجی‌پی (DigiPay)';
+            linkEl.href = paymentCfg.digipayUrl;
+            linkLabelEl.textContent = 'پرداخت با دیجی‌پی';
+          } else {
+            logoEl.innerHTML = SNAPPPAY_LOGO_SVG;
+            titleEl.textContent = 'پرداخت اقساطی با اسنپ‌پی (SnappPay)';
+            linkEl.href = paymentCfg.snapppayUrl;
+            linkLabelEl.textContent = 'پرداخت با اسنپ‌پی';
+          }
+        } else {
+          uploadLabel.innerHTML = 'آپلود تصویر فیش / رسید پرداخت <span class="text-error">*</span>';
+        }
+        updateTotalsUI();
+      }
+
+      // Toggle payment methods & block disabled gateways with toast
+      document.querySelectorAll('input[name="paymentMethod"]').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          if (radio.value === 'gateway' && !paymentCfg.gatewayEnabled) {
+            document.querySelector('input[name="paymentMethod"][value="' + lastValidMethod + '"]').checked = true;
+            showToast('درگاه پرداخت آنلاین در حال حاضر در دسترس نیست');
+            return;
+          }
+          if (radio.value === 'digipay' && !paymentCfg.digipayEnabled) {
+            document.querySelector('input[name="paymentMethod"][value="' + lastValidMethod + '"]').checked = true;
+            showToast('درگاه قسطی دیجی‌پی در حال حاضر در دسترس نیست');
+            return;
+          }
+          if (radio.value === 'snapppay' && !paymentCfg.snapppayEnabled) {
+            document.querySelector('input[name="paymentMethod"][value="' + lastValidMethod + '"]').checked = true;
+            showToast('درگاه قسطی اسنپ‌پی در حال حاضر در دسترس نیست');
+            return;
+          }
+          lastValidMethod = radio.value;
+          syncPaymentMethodBoxes(radio.value);
+        });
+      });
+
+      // Step UI switcher (Step 1 -> Step 2 ارسال رسید -> Step 3 تایید نهایی)
+      function setStep(step) {
+        document.getElementById('checkout-grid').hidden = step !== 1;
+        document.getElementById('receipt-step-panel').hidden = step !== 2;
+        document.getElementById('co-success-panel').hidden = step !== 3;
+        document.getElementById('preview-notice').hidden = !(step === 1 && isPreview);
+
+        const p1 = document.getElementById('step-pill-1');
+        const p2 = document.getElementById('step-pill-2');
+        const p3 = document.getElementById('step-pill-3');
+        const n2 = document.getElementById('step-num-2');
+        const t2 = document.getElementById('step-title-2');
+        const n3 = document.getElementById('step-num-3');
+        const t3 = document.getElementById('step-title-3');
+
+        const activePill = 'bg-surface-container-high border border-primary rounded-lg px-gutter-md py-3 flex items-center gap-gutter-sm';
+        const idlePill = 'bg-surface-container-low border border-outline-variant rounded-lg px-gutter-md py-3 flex items-center gap-gutter-sm';
+        const activeNum = 'w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-label-md tabular-nums shrink-0';
+        const idleNum = 'w-7 h-7 rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center font-headline text-label-md tabular-nums shrink-0';
+
+        p1.className = step === 1 ? activePill : idlePill;
+        p2.className = step === 2 ? activePill : idlePill;
+        p3.className = step === 3 ? activePill : idlePill;
+
+        n2.className = step === 2 ? activeNum : idleNum;
+        t2.className = step === 2 ? 'font-title text-label-lg text-on-surface' : 'font-title text-label-lg text-on-surface-variant';
+        n3.className = step === 3 ? activeNum : idleNum;
+        t3.className = step === 3 ? 'font-title text-label-lg text-on-surface' : 'font-title text-label-lg text-on-surface-variant';
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Copy card
+      document.getElementById('copy-card-btn').addEventListener('click', function () {
+        const card = document.getElementById('velza-card-number').textContent.replace(/\s+/g, '');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(card).then(function () {
+            showToast('شماره کارت کپی شد');
+          });
+        }
+      });
+
+      // Mobile menu
+      document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+        const nav = document.getElementById('mobile-nav');
+        nav.hidden = !nav.hidden;
+      });
+
+      // STEP 1 Submit: Validate info & move to Step 2 (ارسال رسید) WITHOUT saving order yet
+      document.getElementById('checkout-page-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('co-name').value.trim();
+        const tg = document.getElementById('co-telegram').value.trim();
+        const rawPhone = document.getElementById('co-phone').value.trim();
+        const phone = rawPhone
+          .replace(/[۰-۹]/g, function (d) { return String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)); })
+          .replace(/[٠-٩]/g, function (d) { return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)); })
+          .replace(/[\s\-()]/g, '');
+        const notes = document.getElementById('co-notes').value.trim();
+        const totals = computeTotals();
+
+        if (!name || !tg) {
+          showToast('لطفاً نام و آیدی تلگرام مقصد را وارد کنید');
+          return;
+        }
+
+        if (!/^09\d{9}$/.test(phone)) {
+          showToast('لطفاً شماره موبایل معتبر (مانند 09123456789) را برای دریافت پیامک وضعیت وارد کنید');
+          document.getElementById('co-phone').focus();
+          return;
+        }
+
+        pendingOrderDraft = {
+          name: name,
+          tg: tg,
+          phone: phone,
+          notes: notes,
+          totals: totals,
+          methodLabel: getMethodLabel(totals.method)
+        };
+
+        document.getElementById('step2-customer-summary').textContent = name + ' (' + tg + ' • ' + phone + ')';
+        document.getElementById('step2-method-summary').textContent = pendingOrderDraft.methodLabel;
+        document.getElementById('step2-payable-total').textContent = formatToman(totals.finalTotal);
+        syncPaymentMethodBoxes(totals.method);
+        setStep(2);
+      });
+
+      // Back to Step 1
+      document.getElementById('back-to-step1-btn').addEventListener('click', function () {
+        setStep(1);
+      });
+
+      // STEP 2 Submit: Require receipt upload/ref and ONLY THEN finalize & save order
+      document.getElementById('receipt-submit-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!pendingOrderDraft) {
+          setStep(1);
+          return;
+        }
+
+        const payRef = document.getElementById('co-payment-ref').value.trim();
+        if (!receiptImageData && !payRef) {
+          showToast('تا پیش از ارسال تصویر رسید یا کد پیگیری، سفارش ثبت نهایی نمی‌شود');
+          return;
+        }
+
+        const name = pendingOrderDraft.name;
+        const tg = pendingOrderDraft.tg;
+        const phone = pendingOrderDraft.phone;
+        const notes = pendingOrderDraft.notes;
+        const totals = pendingOrderDraft.totals;
+        const methodLabel = pendingOrderDraft.methodLabel;
+
+        const orderId = 'VLZ-' + Math.floor(100000 + Math.random() * 900000);
+        const orderObj = {
+          id: orderId,
+          createdAt: new Date().toLocaleString('fa-IR'),
+          customerName: name,
+          telegramId: tg,
+          phone: phone,
+          notes: notes,
+          paymentMethod: methodLabel,
+          paymentRef: payRef,
+          paymentReceiptImage: receiptImageData,
+          discountCode: appliedCoupon ? appliedCoupon.code : '',
+          discountAmount: discountAmount,
+          loyaltyDiscount: totals.loyaltyDiscount || 0,
+          installmentFee: totals.feeAmount,
+          items: JSON.parse(JSON.stringify(activeItems)),
+          total: totals.finalTotal,
+          status: totals.isInstallment ? 'در انتظار تایید رسید' : 'در حال بررسی'
+        };
+
+        const orders = safeRead(ORDERS_KEY, []);
+        orders.unshift(orderObj);
+        safeWrite(ORDERS_KEY, orders);
+        safeWrite(PROFILE_KEY, { name: name, telegram: tg, phone: phone });
+        if (!isPreview) {
+          safeWrite(CART_KEY, []);
+          document.querySelector('#header-cart-count span').textContent = '0';
+        }
+
+        const itemsLines = orderObj.items.map(function (it, i) {
+          return (i + 1) + '. ' + it.name + ' — ' + formatFaNum(it.quantity) + ' ' + it.unitLabel + ' (' + formatToman(it.unitPrice * it.quantity) + ')';
+        }).join('\n');
+
+        const receiptText =
+          'سفارش جدید VELZA MARKET\n' +
+          'کد سفارش: ' + orderId + '\n' +
+          'نام مشتری: ' + name + '\n' +
+          'آیدی تلگرام: ' + tg + '\n' +
+          'روش پرداخت: ' + orderObj.paymentMethod + (payRef ? ' (کد پیگیری: ' + payRef + ')' : '') +
+          (receiptImageData ? ' [تصویر رسید پیوست شد]' : '') + '\n' +
+          (appliedCoupon ? 'کد تخفیف: ' + appliedCoupon.code + ' (−' + formatToman(discountAmount) + ')\n' : '') +
+          (totals.loyaltyDiscount > 0 ? 'تخفیف وفاداری ۱۰٪: −' + formatToman(totals.loyaltyDiscount) + '\n' : '') +
+          (totals.feeAmount > 0 ? 'کارمزد درگاه قسطی: +' + formatToman(totals.feeAmount) + '\n' : '') +
+          '---\n' +
+          itemsLines + '\n' +
+          '---\n' +
+          'مبلغ نهایی: ' + formatToman(totals.finalTotal);
+
+        document.getElementById('co-created-id').textContent = orderId;
+        document.getElementById('co-receipt-text').textContent = receiptText;
+        document.getElementById('co-track-link').href = 'VELZA-03-OrderTracking.html?id=' + encodeURIComponent(orderId);
+
+        // Send SMS notifications to Admin mobile & Customer mobile
+        try {
+          const latestStore = safeRead('velza_market_store_v1', {});
+          const smsNotify = (latestStore && latestStore.smsNotify) ? latestStore.smsNotify : { adminEnabled: true, customerEnabled: true };
+          const smsAuth = (latestStore && latestStore.smsAuth) ? latestStore.smsAuth : {};
+          const adminPhone = (smsAuth.adminPhone || '09334960469').trim();
+          const smsLogs = safeRead('velza_market_sms_log_v1', []);
+
+          function postSms(receptor, message) {
+            if (!smsAuth.apiUrl || !receptor) return;
+            fetch(smsAuth.apiUrl, {
+              method: 'POST',
+              keepalive: true,
+              headers: Object.assign(
+                { 'Content-Type': 'application/json' },
+                smsAuth.apiKey ? { 'Authorization': 'Bearer ' + smsAuth.apiKey } : {}
+              ),
+              body: JSON.stringify({
+                receptor: receptor,
+                sender: smsNotify.senderLine || '30005088',
+                message: message
+              })
+            }).catch(function () {});
+          }
+
+          if (smsNotify.adminEnabled !== false && adminPhone) {
+            const adminMsg = 'سفارش جدید ' + orderId + ' به مبلغ ' + formatToman(totals.finalTotal) + ' از ' + name + ' (' + phone + ') در ولزا مارکت ثبت شد.';
+            postSms(adminPhone, adminMsg);
+            smsLogs.unshift({
+              id: 'SMS-' + Date.now() + '-A',
+              role: 'مدیر',
+              receptor: adminPhone.slice(0, 4) + '***' + adminPhone.slice(-4),
+              event: 'سفارش جدید (' + orderId + ')',
+              message: adminMsg,
+              createdAt: new Date().toLocaleString('fa-IR')
+            });
+          }
+
+          if (smsNotify.customerEnabled !== false && phone) {
+            const customerMsg = 'مشتری گرامی ' + name + '، سفارش شما با کد ' + orderId + ' در ولزا مارکت ثبت شد و در انتظار بررسی است.';
+            postSms(phone, customerMsg);
+            smsLogs.unshift({
+              id: 'SMS-' + Date.now() + '-C',
+              role: 'مشتری',
+              receptor: phone,
+              event: 'ثبت سفارش (' + orderId + ')',
+              message: customerMsg,
+              createdAt: new Date().toLocaleString('fa-IR')
+            });
+          }
+
+          safeWrite('velza_market_sms_log_v1', smsLogs.slice(0, 50));
+          const smsBadgeText = document.getElementById('co-sms-sent-text');
+          if (smsBadgeText) {
+            smsBadgeText.textContent = 'پیامک ثبت سفارش به شماره ' + phone + ' ارسال شد و وضعیت‌های بعدی (تایید، انجام و تکمیل) نیز به همین شماره پیامک می‌شود.';
+          }
+        } catch (err) {}
+
+        setStep(3);
+        showToast('رسید دریافت شد، سفارش ' + orderId + ' ثبت و پیامک اطلاع‌رسانی ارسال شد');
+      });
+
+      document.getElementById('co-copy-receipt').addEventListener('click', function () {
+        const text = document.getElementById('co-receipt-text').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast('متن رسید کپی شد');
+          });
+        }
+      });
+
+      // Dynamic Seasonal Theme Engine (controlled from Admin Panel)
+      (function initSeasonalTheme() {
+        let season = 'winter';
+        let intensity = 'medium';
+        let speed = 'normal';
+        try {
+          const rawStore = window.localStorage.getItem('velza_market_store_v1');
+          if (rawStore) {
+            const parsed = JSON.parse(rawStore);
+            if (parsed && parsed.seasonTheme) season = parsed.seasonTheme;
+            if (parsed && parsed.seasonIntensity) intensity = parsed.seasonIntensity;
+            if (parsed && parsed.seasonSpeed) speed = parsed.seasonSpeed;
+          }
+        } catch (e) {}
+
+        const meta = {
+          winter: { icon: 'ac_unit', label: 'نسخه زمستانی • تسویه حساب امن' },
+          spring: { icon: 'local_florist', label: 'نسخه بهاری • تسویه حساب امن' },
+          summer: { icon: 'wb_sunny', label: 'نسخه تابستانی • تسویه حساب امن' },
+          autumn: { icon: 'eco', label: 'نسخه پاییزی • تسویه حساب امن' },
+          none: { icon: 'verified_user', label: 'تسویه حساب امن ولزا' }
+        }[season] || { icon: 'ac_unit', label: 'نسخه زمستانی • تسویه حساب امن' };
+
+        const iconEl = document.getElementById('season-badge-icon');
+        const textEl = document.getElementById('season-badge-text');
+        if (iconEl) iconEl.textContent = meta.icon;
+        if (textEl) textEl.textContent = meta.label;
+
+        const canvas = document.getElementById('velza-snow-bg');
+        if (!canvas || !canvas.getContext || season === 'none') return;
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const ctx = canvas.getContext('2d');
+        let w = 0;
+        let h = 0;
+        let particles = [];
+        const densityMul = intensity === 'low' ? 0.55 : intensity === 'high' ? 1.75 : 1;
+        const alphaMul = intensity === 'low' ? 0.78 : intensity === 'high' ? 1.2 : 1;
+        const speedMul = speed === 'slow' ? 0.6 : speed === 'fast' ? 1.65 : 1;
+        const count = Math.round((season === 'summer' ? 36 : 48) * densityMul);
+
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+        }
+
+        function createParticle(startEdge) {
+          const isSummer = season === 'summer';
+          return {
+            x: Math.random() * (w || window.innerWidth),
+            y: startEdge ? (isSummer ? (h || window.innerHeight) + 20 : -Math.random() * 40) : Math.random() * (h || window.innerHeight),
+            r: season === 'autumn' ? (2.6 + Math.random() * 3.0) : season === 'spring' ? (2.0 + Math.random() * 2.4) : (0.9 + Math.random() * 2.0),
+            vy: (isSummer ? -(0.25 + Math.random() * 0.55) : (0.35 + Math.random() * 0.85)) * speedMul,
+            vx: (season === 'autumn' ? (0.25 + Math.random() * 0.45) : (Math.random() - 0.5) * 0.35) * speedMul,
+            alpha: Math.min(0.85, (isSummer ? (0.18 + Math.random() * 0.42) : (0.2 + Math.random() * 0.42)) * alphaMul),
+            phase: Math.random() * Math.PI * 2,
+            rot: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.03 * speedMul
+          };
+        }
+
+        resize();
+        for (let i = 0; i < count; i++) particles.push(createParticle(false));
+
+        function drawParticle(p) {
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          if (season === 'spring') {
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.ellipse(0, 0, p.r * 1.4, p.r * 0.75, 0, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(245, 245, 247, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          } else if (season === 'autumn') {
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.moveTo(0, -p.r * 1.3);
+            ctx.quadraticCurveTo(p.r * 1.2, 0, 0, p.r * 1.3);
+            ctx.quadraticCurveTo(-p.r * 1.2, 0, 0, -p.r * 1.3);
+            ctx.fillStyle = 'rgba(212, 212, 216, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          } else if (season === 'summer') {
+            const pulse = 0.7 + 0.3 * Math.sin(p.phase * 2);
+            ctx.beginPath();
+            ctx.arc(0, 0, p.r * pulse, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + (p.alpha * pulse).toFixed(2) + ')';
+            ctx.fill();
+          } else {
+            ctx.beginPath();
+            ctx.arc(0, 0, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        function drawStatic() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) drawParticle(particles[i]);
+        }
+
+        if (prefersReduced) {
+          drawStatic();
+          window.addEventListener('resize', function () { resize(); drawStatic(); });
+          return;
+        }
+
+        window.addEventListener('resize', resize);
+
+        function tick() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.phase += 0.015;
+            p.rot += p.vRot;
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.phase) * 0.25;
+            if ((season === 'summer' && p.y < -12) || (season !== 'summer' && p.y > h + 12)) {
+              particles[i] = createParticle(true);
+            } else if (p.x > w + 12) {
+              p.x = -12;
+            } else if (p.x < -12) {
+              p.x = w + 12;
+            }
+            drawParticle(particles[i]);
+          }
+          window.requestAnimationFrame(tick);
+        }
+
+        window.requestAnimationFrame(tick);
+      })();
+    })();
+  </script>
+
+
+</body></html>

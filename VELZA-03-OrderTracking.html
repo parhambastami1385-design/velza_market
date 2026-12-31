@@ -1,0 +1,652 @@
+<!-- ========================================================================= -->
+<!-- [VELZA-HTML-03] VELZA-03-OrderTracking.html -->
+<!-- صفحه: پیگیری و جزئیات سفارش (Order Tracking) -->
+<!-- توضیح: صفحه جستجو و نمایش وضعیت مرحله‌ای سفارش‌های ثبت‌شده -->
+<!-- نشانه GitHub: فایل HTML مستقل و آماده آپلود مستقیم در گیت‌هاب -->
+<!-- ========================================================================= -->
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="velza-page-id" content="VELZA-HTML-03">
+  <meta name="velza-page-name" content="پیگیری و جزئیات سفارش (Order Tracking)">
+  <meta name="velza-github-export" content="standalone-html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جزئیات سفارش و پیگیری | VELZA MARKET</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="227efe9548ce05a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#0A0A0C',
+        'primary-container': '#E5E5EA',
+        'on-primary-container': '#0A0A0C',
+        'secondary': '#D1D1D6',
+        'on-secondary': '#141416',
+        'secondary-container': '#2C2C2E',
+        'on-secondary-container': '#F5F5F7',
+        'tertiary': '#A1A1A6',
+        'on-tertiary': '#0A0A0C',
+        'tertiary-container': '#242428',
+        'on-tertiary-container': '#F5F5F7',
+        'background': '#09090B',
+        'on-background': '#F5F5F7',
+        'surface': '#09090B',
+        'surface-dim': '#070709',
+        'surface-bright': '#27272A',
+        'surface-container-lowest': '#050507',
+        'surface-container-low': '#111114',
+        'surface-container': '#16161A',
+        'surface-container-high': '#1E1E22',
+        'surface-container-highest': '#27272C',
+        'on-surface': '#F5F5F7',
+        'on-surface-variant': '#A1A1A6',
+        'outline': '#636366',
+        'outline-variant': '#2C2C2E',
+        'success': '#E5E5EA',
+        'on-success': '#0A0A0C',
+        'warning': '#D4D4D8',
+        'on-warning': '#18181B',
+        'error': '#FCA5A5',
+        'on-error': '#450A0A',
+        'error-container': '#7F1D1D',
+        'on-error-container': '#FEE2E2',
+        'inverse-surface': '#F5F5F7',
+        'inverse-on-surface': '#111114',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <!-- Winter Snowfall Overlay -->
+  <canvas id="velza-snow-bg" class="fixed inset-0 w-full h-full pointer-events-none z-20" aria-hidden="true"></canvas>
+
+  <div class="relative z-10 min-h-screen flex flex-col">
+
+    <!-- Sticky Frosted-Glass Header (Apple-inspired) -->
+    <header class="sticky top-0 z-40 bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="VELZA-01-Storefront.html" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded">
+          <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-title-lg">
+            <span data-design-text-token="title-lg">V</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tracking-tight">VELZA MARKET</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ولزا مارکت</span>
+          </div>
+        </a>
+
+        <nav aria-label="منوی اصلی" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="VELZA-01-Storefront.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">تسویه حساب</a>
+          <a href="VELZA-03-OrderTracking.html" data-design-text-token="label-lg" class="font-label text-label-lg text-primary transition-colors duration-state-change">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پنل مدیریت</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="VELZA-01-Storefront.html#cart-section" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" aria-label="مشاهده سبد خرید" class="inline-flex items-center gap-gutter-sm bg-surface-container-high text-on-surface border border-outline-variant px-gutter-md py-2 rounded-full font-label transition-colors duration-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg" class="hidden sm:inline font-label text-label-lg">سبد خرید</span>
+            <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-primary text-on-primary tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">0</span>
+            </span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="باز کردن منو" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav" hidden class="md:hidden bg-surface-container-low/95 backdrop-blur-xl border-t border-outline-variant px-gutter-md py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm">
+          <a href="VELZA-01-Storefront.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">تسویه حساب و پرداخت</a>
+          <a href="VELZA-03-OrderTracking.html" class="py-2 text-label-lg text-primary">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">پنل مدیریت</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl sm:py-14 flex flex-col gap-gutter-xl">
+
+      <!-- Page Header + Search Form -->
+      <section class="bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-2xl p-gutter-lg sm:p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-xs self-start px-3.5 py-1 rounded-full bg-surface-container-high/80 border border-outline-variant text-label-sm text-on-surface-variant">
+            <span id="season-badge-icon" class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">ac_unit</span>
+            <span id="season-badge-text">نسخه زمستانی • پیگیری لحظه‌ای سفارش</span>
+          </div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-md sm:text-display-lg-mobile text-on-surface tracking-tight">جزئیات سفارش و پیگیری</h1>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">کد سفارش (مانند VLZ-482910) یا آیدی تلگرام خود را وارد کنید تا وضعیت لحظه‌ای را ببینید.</p>
+        </div>
+
+        <form id="track-search-form" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm w-full lg:w-auto lg:min-w-[400px]">
+          <input id="track-query-input" type="text" dir="ltr" placeholder="VLZ-482910 or @username" class="flex-1 min-w-0 bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border border-outline-variant rounded-full px-gutter-lg py-3 text-body-md font-mono focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          <button type="submit" class="inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-3 rounded-full font-label text-label-lg hover:bg-primary-container shrink-0 transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            <span>جستجوی سفارش</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Not Found State -->
+      <section id="track-not-found" hidden class="bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-2xl p-gutter-xl flex flex-col items-center text-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-lg text-error" aria-hidden="true">search_off</span>
+        <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">سفارشی با این مشخصات یافت نشد</h2>
+        <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">لطفاً کد سفارش یا آیدی تلگرام را بررسی کنید و دوباره تلاش نمایید.</p>
+      </section>
+
+      <!-- Order Details & Timeline -->
+      <div id="track-result-container" class="flex flex-col gap-gutter-xl">
+
+        <!-- Status Timeline Card -->
+        <section class="bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-2xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-2xl bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">local_shipping</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-gutter-sm">
+                  <h2 id="tr-order-id" class="font-mono text-title-lg text-primary tabular-nums" dir="ltr">VLZ-482910</h2>
+                  <span id="tr-status-badge" class="px-3 py-0.5 rounded-full bg-surface-container-high border border-outline-variant text-label-sm text-warning">در حال بررسی</span>
+                </div>
+                <p id="tr-order-date" class="text-body-sm text-on-surface-variant tabular-nums">ثبت‌شده در ۱۴۰۵/۱۰/۰۹</p>
+              </div>
+            </div>
+
+            <a id="tr-support-btn" href="https://t.me/velza_order" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs bg-surface-container-high border border-outline-variant text-on-surface px-gutter-md py-2.5 rounded-full font-label text-label-md hover:border-primary self-start sm:self-auto transition-colors">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">support_agent</span>
+              <span>پیگیری از پشتیبانی تلگرام</span>
+            </a>
+          </div>
+
+          <!-- Cancel / Issue Reason Alert (Shown when canceled) -->
+          <div id="tr-cancel-alert" hidden class="bg-error-container border border-error text-on-error-container rounded-xl p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">report</span>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-title text-title-md">علت لغو / مشکل سفارش</span>
+              <p id="tr-cancel-reason-text" class="text-body-sm">-</p>
+            </div>
+          </div>
+
+          <!-- 4-Step Progress Grid -->
+          <div id="tr-timeline-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <!-- Rendered by JS -->
+          </div>
+        </section>
+
+        <!-- Details Grid: Items & Customer Info -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Order Items -->
+          <section class="lg:col-span-7 bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-2xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">اقلام سفارش</h3>
+              <span id="tr-items-count" class="text-label-md text-on-surface-variant tabular-nums">۲ قلم</span>
+            </div>
+
+            <div id="tr-items-list" class="flex flex-col gap-gutter-sm"></div>
+
+            <div class="flex items-center justify-between pt-gutter-md border-t border-outline-variant">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">مبلغ کل سفارش</span>
+              <span id="tr-grand-total" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">۰ تومان</span>
+            </div>
+          </section>
+
+          <!-- Customer & Payment Metadata -->
+          <aside class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface border-b border-outline-variant pb-gutter-md">مشخصات تحویل و پرداخت</h3>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+                <span class="text-body-sm text-on-surface-variant">نام مشتری</span>
+                <span id="tr-customer-name" class="text-body-md text-on-surface font-title">-</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+                <span class="text-body-sm text-on-surface-variant">آیدی تلگرام مقصد</span>
+                <span id="tr-telegram-id" class="text-body-md text-primary font-mono" dir="ltr">-</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+                <span class="text-body-sm text-on-surface-variant">شماره تماس</span>
+                <span id="tr-phone" class="text-body-md text-on-surface font-mono tabular-nums" dir="ltr">-</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+                <span class="text-body-sm text-on-surface-variant">روش پرداخت</span>
+                <span id="tr-payment-method" class="text-body-md text-on-surface">کارت به کارت بانکی</span>
+              </div>
+              <div class="flex items-center justify-between py-2 border-b border-outline-variant">
+                <span class="text-body-sm text-on-surface-variant">توضیحات</span>
+                <span id="tr-notes" class="text-body-sm text-on-surface-variant">-</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+              <a href="VELZA-04-UserProfile.html" class="flex-1 inline-flex items-center justify-center gap-gutter-xs bg-surface-container-high border border-outline-variant text-on-surface px-gutter-md py-2.5 rounded font-label text-label-md hover:border-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">history</span>
+                <span>تاریخچه خرید</span>
+              </a>
+              <a href="VELZA-01-Storefront.html#shop" class="flex-1 inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-2.5 rounded font-label text-label-md hover:bg-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span>سفارش جدید</span>
+              </a>
+            </div>
+          </aside>
+
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="font-headline text-title-lg text-on-surface">VELZA MARKET</span>
+            <span class="text-body-sm text-on-surface-variant">| ولزا مارکت</span>
+          </div>
+          <p id="footer-copyright" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">
+            © ۱۴۰۵ VELZA MARKET — تمامی حقوق محفوظ است.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg text-body-sm text-on-surface-variant">
+          <a href="VELZA-01-Storefront.html" class="hover:text-primary transition-colors">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" class="hover:text-primary transition-colors">تسویه حساب</a>
+          <a href="VELZA-03-OrderTracking.html" class="text-primary">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" class="hover:text-primary transition-colors">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" class="hover:text-primary transition-colors">پنل مدیریت</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const STORE_KEY = 'velza_market_store_v1';
+      const CART_KEY = 'velza_market_cart_v1';
+      const ORDERS_KEY = 'velza_market_orders_v1';
+
+      const SAMPLE_ORDER = {
+        id: 'VLZ-482910',
+        createdAt: '۱۴۰۵/۱۰/۰۹، ۱۸:۳۰',
+        customerName: 'پرهام محمدی',
+        telegramId: '@parham_dev',
+        phone: '09123456789',
+        notes: 'ارسال فوری به آیدی مقصد',
+        paymentMethod: 'کارت به کارت بانکی',
+        items: [
+          { name: 'تلگرام استارز (Telegram Stars)', quantity: 100, unitLabel: 'استارز', unitPrice: 5000 },
+          { name: 'پریمیوم ۳ ماهه – تک بوست', quantity: 1, unitLabel: 'عدد', unitPrice: 3800000 }
+        ],
+        total: 4300000,
+        status: 'در حال بررسی'
+      };
+
+      function safeRead(key, fallback) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function formatToman(n) {
+        return Number(n || 0).toLocaleString('fa-IR') + ' تومان';
+      }
+
+      function formatFaNum(n) {
+        return Number(n || 0).toLocaleString('fa-IR');
+      }
+
+      const store = safeRead(STORE_KEY, null);
+      const cart = safeRead(CART_KEY, []);
+      document.querySelector('#header-cart-count span').textContent = formatFaNum(cart.length);
+
+      if (store && store.siteContent) {
+        const cleanHandle = (store.siteContent.supportTelegram || '@velza_order').replace(/^@/, '');
+        document.getElementById('tr-support-btn').href = 'https://t.me/' + cleanHandle;
+        if (store.siteContent.footerCopyright) {
+          document.getElementById('footer-copyright').textContent = store.siteContent.footerCopyright;
+        }
+      }
+
+      document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+        const nav = document.getElementById('mobile-nav');
+        nav.hidden = !nav.hidden;
+      });
+
+      function renderOrder(order) {
+        if (!order) {
+          document.getElementById('track-result-container').hidden = true;
+          document.getElementById('track-not-found').hidden = false;
+          return;
+        }
+        document.getElementById('track-not-found').hidden = true;
+        document.getElementById('track-result-container').hidden = false;
+
+        document.getElementById('tr-order-id').textContent = order.id;
+        document.getElementById('tr-order-date').textContent = 'ثبت‌شده در ' + (order.createdAt || 'امروز');
+
+        const badge = document.getElementById('tr-status-badge');
+        badge.textContent = order.status || 'جدید';
+        if (order.status === 'تکمیل شده') {
+          badge.className = 'px-3 py-0.5 rounded-full bg-surface-container-high border border-success text-label-sm text-success';
+        } else if (order.status === 'لغو شده') {
+          badge.className = 'px-3 py-0.5 rounded-full bg-surface-container-high border border-error text-label-sm text-error';
+        } else {
+          badge.className = 'px-3 py-0.5 rounded-full bg-surface-container-high border border-outline-variant text-label-sm text-warning';
+        }
+
+        const cancelAlert = document.getElementById('tr-cancel-alert');
+        const cancelReasonText = document.getElementById('tr-cancel-reason-text');
+        if (order.status === 'لغو شده' || order.cancelReason) {
+          cancelAlert.hidden = false;
+          cancelReasonText.textContent = order.cancelReason || 'این سفارش توسط مدیریت لغو شده است. برای پیگیری با پشتیبانی در ارتباط باشید.';
+        } else {
+          cancelAlert.hidden = true;
+        }
+
+        // Timeline steps
+        const steps = [
+          { title: 'ثبت سفارش', desc: 'دریافت اطلاعات در سیستم', icon: 'receipt_long' },
+          { title: 'تایید پرداخت', desc: 'بررسی تراکنش و فاکتور', icon: 'payments' },
+          { title: 'در حال پردازش', desc: 'آماده‌سازی و ارسال به تلگرام', icon: 'sync' },
+          { title: 'تکمیل شده', desc: 'تحویل نهایی به مشتری', icon: 'verified' }
+        ];
+
+        let activeIdx = 1;
+        if (order.status === 'جدید') activeIdx = 0;
+        else if (order.status === 'در حال بررسی') activeIdx = 1;
+        else if (order.status === 'تکمیل شده') activeIdx = 3;
+        else if (order.status === 'لغو شده') activeIdx = -1;
+
+        const tlGrid = document.getElementById('tr-timeline-grid');
+        tlGrid.innerHTML = '';
+        steps.forEach(function (st, idx) {
+          const done = activeIdx >= idx;
+          const card = document.createElement('div');
+          card.className = 'rounded-lg p-gutter-md border flex items-start gap-gutter-sm ' + (done ? 'bg-surface-container-high border-primary' : 'bg-surface-container-low border-outline-variant');
+          card.innerHTML =
+            '<div class="w-9 h-9 rounded-md flex items-center justify-center shrink-0 ' + (done ? 'bg-primary text-on-primary' : 'bg-surface-container border border-outline-variant text-on-surface-variant') + '">' +
+              '<span class="material-symbols-outlined text-title-md" aria-hidden="true">' + st.icon + '</span>' +
+            '</div>' +
+            '<div class="flex flex-col gap-0.5">' +
+              '<span class="font-title text-title-md text-on-surface">' + st.title + '</span>' +
+              '<span class="text-body-sm text-on-surface-variant">' + st.desc + '</span>' +
+            '</div>';
+          tlGrid.appendChild(card);
+        });
+
+        // Items
+        const itemsList = document.getElementById('tr-items-list');
+        itemsList.innerHTML = '';
+        (order.items || []).forEach(function (item) {
+          const lineTotal = item.unitPrice * item.quantity;
+          const row = document.createElement('div');
+          row.className = 'bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm';
+          row.innerHTML =
+            '<div class="flex flex-col gap-0.5">' +
+              '<span class="font-title text-title-md text-on-surface">' + item.name + '</span>' +
+              '<span class="text-body-sm text-on-surface-variant tabular-nums">' + formatFaNum(item.quantity) + ' ' + (item.unitLabel || 'عدد') + ' × ' + formatToman(item.unitPrice) + '</span>' +
+            '</div>' +
+            '<span class="font-headline text-title-md text-primary tabular-nums shrink-0">' + formatToman(lineTotal) + '</span>';
+          itemsList.appendChild(row);
+        });
+
+        document.getElementById('tr-items-count').textContent = formatFaNum((order.items || []).length) + ' قلم';
+        document.getElementById('tr-grand-total').textContent = formatToman(order.total);
+        document.getElementById('tr-customer-name').textContent = order.customerName || '-';
+        document.getElementById('tr-telegram-id').textContent = order.telegramId || '-';
+        document.getElementById('tr-phone').textContent = order.phone || 'ثبت نشده';
+        document.getElementById('tr-payment-method').textContent = order.paymentMethod || 'کارت به کارت بانکی';
+        document.getElementById('tr-notes').textContent = order.notes || 'ندارد';
+      }
+
+      const orders = safeRead(ORDERS_KEY, []);
+      const params = new URLSearchParams(window.location.search);
+      const queryId = params.get('id');
+
+      if (queryId) {
+        document.getElementById('track-query-input').value = queryId;
+        const found = orders.find(function (o) { return o.id.toLowerCase() === queryId.toLowerCase(); });
+        renderOrder(found || (queryId === SAMPLE_ORDER.id ? SAMPLE_ORDER : null));
+      } else {
+        renderOrder(orders[0] || SAMPLE_ORDER);
+      }
+
+      document.getElementById('track-search-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const q = document.getElementById('track-query-input').value.trim().toLowerCase();
+        if (!q) {
+          renderOrder(orders[0] || SAMPLE_ORDER);
+          return;
+        }
+        const allOrders = safeRead(ORDERS_KEY, []);
+        const found = allOrders.find(function (o) {
+          return (o.id && o.id.toLowerCase() === q) || (o.telegramId && o.telegramId.toLowerCase() === q);
+        });
+        renderOrder(found || (q === SAMPLE_ORDER.id.toLowerCase() ? SAMPLE_ORDER : null));
+      });
+
+      // Dynamic Seasonal Theme Engine (controlled from Admin Panel)
+      (function initSeasonalTheme() {
+        let season = 'winter';
+        let intensity = 'medium';
+        let speed = 'normal';
+        try {
+          const rawStore = window.localStorage.getItem('velza_market_store_v1');
+          if (rawStore) {
+            const parsed = JSON.parse(rawStore);
+            if (parsed && parsed.seasonTheme) season = parsed.seasonTheme;
+            if (parsed && parsed.seasonIntensity) intensity = parsed.seasonIntensity;
+            if (parsed && parsed.seasonSpeed) speed = parsed.seasonSpeed;
+          }
+        } catch (e) {}
+
+        const meta = {
+          winter: { icon: 'ac_unit', label: 'نسخه زمستانی • پیگیری لحظه‌ای سفارش' },
+          spring: { icon: 'local_florist', label: 'نسخه بهاری • پیگیری لحظه‌ای سفارش' },
+          summer: { icon: 'wb_sunny', label: 'نسخه تابستانی • پیگیری لحظه‌ای سفارش' },
+          autumn: { icon: 'eco', label: 'نسخه پاییزی • پیگیری لحظه‌ای سفارش' },
+          none: { icon: 'local_shipping', label: 'پیگیری لحظه‌ای سفارش' }
+        }[season] || { icon: 'ac_unit', label: 'نسخه زمستانی • پیگیری لحظه‌ای سفارش' };
+
+        const iconEl = document.getElementById('season-badge-icon');
+        const textEl = document.getElementById('season-badge-text');
+        if (iconEl) iconEl.textContent = meta.icon;
+        if (textEl) textEl.textContent = meta.label;
+
+        const canvas = document.getElementById('velza-snow-bg');
+        if (!canvas || !canvas.getContext || season === 'none') return;
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const ctx = canvas.getContext('2d');
+        let w = 0;
+        let h = 0;
+        let particles = [];
+        const densityMul = intensity === 'low' ? 0.55 : intensity === 'high' ? 1.75 : 1;
+        const alphaMul = intensity === 'low' ? 0.78 : intensity === 'high' ? 1.2 : 1;
+        const speedMul = speed === 'slow' ? 0.6 : speed === 'fast' ? 1.65 : 1;
+        const count = Math.round((season === 'summer' ? 36 : 48) * densityMul);
+
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+        }
+
+        function createParticle(startEdge) {
+          const isSummer = season === 'summer';
+          return {
+            x: Math.random() * (w || window.innerWidth),
+            y: startEdge ? (isSummer ? (h || window.innerHeight) + 20 : -Math.random() * 40) : Math.random() * (h || window.innerHeight),
+            r: season === 'autumn' ? (2.6 + Math.random() * 3.0) : season === 'spring' ? (2.0 + Math.random() * 2.4) : (0.9 + Math.random() * 2.0),
+            vy: (isSummer ? -(0.25 + Math.random() * 0.55) : (0.35 + Math.random() * 0.85)) * speedMul,
+            vx: (season === 'autumn' ? (0.25 + Math.random() * 0.45) : (Math.random() - 0.5) * 0.35) * speedMul,
+            alpha: Math.min(0.85, (isSummer ? (0.18 + Math.random() * 0.42) : (0.2 + Math.random() * 0.42)) * alphaMul),
+            phase: Math.random() * Math.PI * 2,
+            rot: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.03 * speedMul
+          };
+        }
+
+        resize();
+        for (let i = 0; i < count; i++) particles.push(createParticle(false));
+
+        function drawParticle(p) {
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          if (season === 'spring') {
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.ellipse(0, 0, p.r * 1.4, p.r * 0.75, 0, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(245, 245, 247, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          } else if (season === 'autumn') {
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.moveTo(0, -p.r * 1.3);
+            ctx.quadraticCurveTo(p.r * 1.2, 0, 0, p.r * 1.3);
+            ctx.quadraticCurveTo(-p.r * 1.2, 0, 0, -p.r * 1.3);
+            ctx.fillStyle = 'rgba(212, 212, 216, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          } else if (season === 'summer') {
+            const pulse = 0.7 + 0.3 * Math.sin(p.phase * 2);
+            ctx.beginPath();
+            ctx.arc(0, 0, p.r * pulse, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + (p.alpha * pulse).toFixed(2) + ')';
+            ctx.fill();
+          } else {
+            ctx.beginPath();
+            ctx.arc(0, 0, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        function drawStatic() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) drawParticle(particles[i]);
+        }
+
+        if (prefersReduced) {
+          drawStatic();
+          window.addEventListener('resize', function () { resize(); drawStatic(); });
+          return;
+        }
+
+        window.addEventListener('resize', resize);
+
+        function tick() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.phase += 0.015;
+            p.rot += p.vRot;
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.phase) * 0.25;
+            if ((season === 'summer' && p.y < -12) || (season !== 'summer' && p.y > h + 12)) {
+              particles[i] = createParticle(true);
+            } else if (p.x > w + 12) {
+              p.x = -12;
+            } else if (p.x < -12) {
+              p.x = w + 12;
+            }
+            drawParticle(particles[i]);
+          }
+          window.requestAnimationFrame(tick);
+        }
+
+        window.requestAnimationFrame(tick);
+      })();
+    })();
+  </script>
+
+
+</body></html>

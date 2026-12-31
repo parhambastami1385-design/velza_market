@@ -1,0 +1,1895 @@
+<!-- ========================================================================= -->
+<!-- [VELZA-HTML-05] VELZA-05-AdminPanel.html -->
+<!-- صفحه: پنل مدیریت (Admin Panel) -->
+<!-- توضیح: صفحه مدیریت محصولات، قیمت‌ها، سفارش‌ها، کدهای تخفیف و تنظیمات فروشگاه -->
+<!-- نشانه GitHub: فایل HTML مستقل و آماده آپلود مستقیم در گیت‌هاب -->
+<!-- ========================================================================= -->
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="velza-page-id" content="VELZA-HTML-05">
+  <meta name="velza-page-name" content="پنل مدیریت (Admin Panel)">
+  <meta name="velza-github-export" content="standalone-html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل مدیریت VELZA MARKET | ولزا مارکت</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="227efe9548ce05a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#0A0A0C',
+        'primary-container': '#E5E5EA',
+        'on-primary-container': '#0A0A0C',
+        'secondary': '#D1D1D6',
+        'on-secondary': '#141416',
+        'secondary-container': '#2C2C2E',
+        'on-secondary-container': '#F5F5F7',
+        'tertiary': '#A1A1A6',
+        'on-tertiary': '#0A0A0C',
+        'tertiary-container': '#242428',
+        'on-tertiary-container': '#F5F5F7',
+        'background': '#09090B',
+        'on-background': '#F5F5F7',
+        'surface': '#09090B',
+        'surface-dim': '#070709',
+        'surface-bright': '#27272A',
+        'surface-container-lowest': '#050507',
+        'surface-container-low': '#111114',
+        'surface-container': '#16161A',
+        'surface-container-high': '#1E1E22',
+        'surface-container-highest': '#27272C',
+        'on-surface': '#F5F5F7',
+        'on-surface-variant': '#A1A1A6',
+        'outline': '#636366',
+        'outline-variant': '#2C2C2E',
+        'success': '#E5E5EA',
+        'on-success': '#0A0A0C',
+        'warning': '#D4D4D8',
+        'on-warning': '#18181B',
+        'error': '#FCA5A5',
+        'on-error': '#450A0A',
+        'error-container': '#7F1D1D',
+        'on-error-container': '#FEE2E2',
+        'inverse-surface': '#F5F5F7',
+        'inverse-on-surface': '#111114',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <!-- Secure Login Gate -->
+  <div id="admin-login-gate" class="min-h-screen flex items-center justify-center p-gutter-md bg-surface-container-lowest">
+    <div class="w-full max-w-md bg-surface-container border border-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col items-center text-center gap-gutter-sm">
+        <div class="w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant text-primary flex items-center justify-center font-headline text-headline-sm">V</div>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">ورود دومرحله‌ای به پنل مدیریت</h1>
+        <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">برای ورود به پنل، ابتدا رمز عبور را وارد کرده و سپس کد تایید پیامکی را ثبت کنید.</p>
+      </div>
+
+      <form id="login-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface">مرحله ۱: رمز عبور مدیریت</span>
+          <input id="admin-password-input" type="password" required placeholder="••••••••" class="w-full bg-surface-container-lowest text-on-surface border border-outline-variant rounded px-gutter-md py-3 text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          <span class="text-body-sm text-on-surface-variant">رمز پیش‌فرض اولیه: <span class="font-mono text-primary" dir="ltr">velza1405</span> (قابل تغییر در تنظیمات)</span>
+        </label>
+
+        <p id="login-error" hidden role="alert" class="text-body-sm text-error">رمز عبور وارد شده صحیح نیست.</p>
+
+        <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-md py-3 rounded font-label hover:bg-primary-container transition-transform active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">sms</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">تایید و ارسال کد پیامکی</span>
+        </button>
+      </form>
+
+      <form id="otp-login-form" hidden class="flex flex-col gap-gutter-md">
+        <p class="text-body-sm text-on-surface-variant text-balance">
+          مرحله ۲: کد تایید ۶ رقمی با اعتبار ۲ دقیقه به شماره موبایل ثبت‌شده مدیر ارسال شد. (شماره مدیر به دلایل امنیتی نمایش داده نمی‌شود)
+        </p>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface">کد تایید پیامکی (۶ رقمی)</span>
+          <input id="admin-otp-input" type="text" inputmode="numeric" maxlength="6" required dir="ltr" placeholder="------" class="w-full bg-surface-container-lowest text-on-surface text-center tracking-widest border border-outline-variant rounded px-gutter-md py-3 text-headline-sm font-mono focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+        </label>
+
+        <p id="otp-status-msg" class="text-body-sm text-on-surface-variant"></p>
+        <p id="otp-error" hidden role="alert" class="text-body-sm text-error">کد تایید وارد شده صحیح نیست.</p>
+
+        <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3 rounded font-label hover:bg-primary-container transition-transform active:scale-[0.98]">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">تایید کد و ورود به پنل</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button id="send-otp-btn" type="button" class="inline-flex items-center justify-center gap-1.5 bg-surface-container-high border border-outline-variant text-primary px-3 py-2.5 rounded text-label-md hover:border-primary transition-colors">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">refresh</span>
+            <span id="send-otp-btn-label">ارسال مجدد کد</span>
+          </button>
+          <button id="otp-back-btn" type="button" class="inline-flex items-center justify-center gap-1.5 bg-surface-container-lowest border border-outline-variant text-on-surface-variant px-3 py-2.5 rounded text-label-md hover:text-on-surface hover:border-outline transition-colors">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+            <span>بازگشت به رمز</span>
+          </button>
+        </div>
+      </form>
+
+      <a href="VELZA-01-Storefront.html" class="text-center text-label-md text-on-surface-variant hover:text-primary pt-gutter-xs">بازگشت به فروشگاه</a>
+    </div>
+  </div>
+
+  <!-- Admin Workspace -->
+  <div id="admin-workspace" hidden class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Sidebar Navigation -->
+    <aside class="w-full lg:w-72 bg-surface-container-lowest border-b lg:border-b-0 lg:border-l border-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg shrink-0">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-lg">V</div>
+            <div>
+              <div data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">VELZA ADMIN</div>
+              <div data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">پنل مدیریت فروشگاه</div>
+            </div>
+          </div>
+          <a href="VELZA-01-Storefront.html" title="مشاهده فروشگاه" class="w-9 h-9 rounded bg-surface-container border border-outline-variant flex items-center justify-center text-on-surface-variant hover:text-primary hover:border-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+          </a>
+        </div>
+
+        <nav aria-label="بخش‌های پنل مدیریت" class="flex flex-row lg:flex-col gap-gutter-xs overflow-x-auto pb-1 lg:pb-0">
+          <button type="button" data-tab="dashboard" class="admin-tab-btn shrink-0 flex items-center gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg bg-primary text-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>داشبورد</span>
+          </button>
+          <button type="button" data-tab="stars" class="admin-tab-btn shrink-0 flex items-center gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+            <span>مدیریت استارز</span>
+          </button>
+          <button type="button" data-tab="premium" class="admin-tab-btn shrink-0 flex items-center gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">workspace_premium</span>
+            <span>مدیریت پریمیوم</span>
+          </button>
+          <button type="button" data-tab="gifts" class="admin-tab-btn shrink-0 flex items-center gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">featured_seasonal_and_gifts</span>
+            <span>مدیریت گیفت‌ها</span>
+          </button>
+          <button type="button" data-tab="config" class="admin-tab-btn shrink-0 flex items-center gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dns</span>
+            <span>مدیریت قند شکن</span>
+          </button>
+          <button type="button" data-tab="orders" class="admin-tab-btn shrink-0 flex items-center justify-between gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+              <span>سفارش‌ها</span>
+            </span>
+            <span id="sidebar-new-orders-badge" class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary text-label-sm tabular-nums">۰</span>
+          </button>
+          <button type="button" data-tab="content" class="admin-tab-btn shrink-0 flex items-center gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+            <span>محتوای سایت و امنیت</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant">
+        <button id="admin-logout-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:text-error hover:border-error px-3 py-2.5 rounded text-label-md transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span>خروج از پنل</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Panel Content -->
+    <main class="flex-1 p-gutter-md sm:p-gutter-xl max-w-6xl">
+
+      <!-- TAB: DASHBOARD -->
+      <section id="tab-dashboard" class="admin-tab-panel flex flex-col gap-gutter-xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">داشبورد مدیریت</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">نمای کلی وضعیت فروشگاه، درآمد و سفارش‌های در انتظار بررسی.</p>
+          </div>
+          <label class="inline-flex items-center gap-gutter-sm bg-surface-container border border-outline-variant px-4 py-2.5 rounded-lg cursor-pointer">
+            <input id="dash-store-toggle" type="checkbox" class="rounded bg-surface-container-lowest border-outline-variant text-primary focus:ring-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">وضعیت فروشگاه: <span id="dash-store-status-text" class="text-success">فعال</span></span>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface-variant">درآمد سفارش‌های تکمیل‌شده</span>
+            <span id="stat-total-revenue" class="font-headline text-headline-md text-success tabular-nums">۰ تومان</span>
+          </div>
+          <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface-variant">سفارش‌های در انتظار بررسی</span>
+            <span id="stat-new-orders" class="font-headline text-headline-lg text-primary tabular-nums">۰</span>
+          </div>
+          <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface-variant">کل سفارش‌ها / محصولات فعال</span>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span id="stat-total-orders" class="font-headline text-headline-lg text-on-surface tabular-nums">۰</span>
+              <span class="text-body-sm text-on-surface-variant">/ <span id="stat-total-products" class="tabular-nums">۱۹</span> محصول</span>
+            </div>
+          </div>
+          <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface-variant">قیمت فعلی هر استارز</span>
+            <span id="stat-star-price" class="font-headline text-headline-md text-primary tabular-nums">۵٬۰۰۰ تومان</span>
+          </div>
+        </div>
+
+        <!-- Recent Orders on Dashboard -->
+        <div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">آخرین سفارش‌های ثبت‌شده</h3>
+            <button type="button" data-jump-tab="orders" class="inline-flex items-center gap-1 text-label-md text-primary hover:underline">
+              <span>مدیریت همه سفارش‌ها</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </button>
+          </div>
+          <div id="dash-recent-orders" class="flex flex-col gap-gutter-xs"></div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">دسترسی سریع به مدیریت محصولات</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+            <button type="button" data-jump-tab="stars" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg text-right hover:border-primary transition-colors flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">star</span>
+              <span class="font-title text-title-md text-on-surface">تلگرام استارز</span>
+              <span class="text-body-sm text-on-surface-variant">قیمت پایه و حداقل سفارش</span>
+            </button>
+            <button type="button" data-jump-tab="premium" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg text-right hover:border-primary transition-colors flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">workspace_premium</span>
+              <span class="font-title text-title-md text-on-surface">تلگرام پریمیوم</span>
+              <span class="text-body-sm text-on-surface-variant">مدیریت ۶ پلن اشتراک</span>
+            </button>
+            <button type="button" data-jump-tab="gifts" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg text-right hover:border-primary transition-colors flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">featured_seasonal_and_gifts</span>
+              <span class="font-title text-title-md text-on-surface">گیفت‌های استارزی</span>
+              <span class="text-body-sm text-on-surface-variant">افزودن، ویرایش و موجودی</span>
+            </button>
+            <button type="button" data-jump-tab="config" class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg text-right hover:border-primary transition-colors flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">dns</span>
+              <span class="font-title text-title-md text-on-surface">قند شکن</span>
+              <span class="text-body-sm text-on-surface-variant">قیمت هر گیگابایت و حداقل حجم</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: STARS -->
+      <section id="tab-stars" hidden class="admin-tab-panel flex flex-col gap-gutter-lg">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">مدیریت تلگرام استارز</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">تنظیم قیمت هر استارز، حداقل تعداد سفارش و وضعیت فروش.</p>
+        </div>
+
+        <form id="stars-admin-form" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md max-w-2xl">
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input id="adm-stars-enabled" type="checkbox" class="rounded bg-surface-container-lowest border-outline-variant text-primary focus:ring-primary">
+            <span class="text-label-lg text-on-surface">فروش تلگرام استارز فعال باشد</span>
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">قیمت هر استارز (تومان)</span>
+              <input id="adm-stars-price" type="number" min="100" required class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface tabular-nums focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">حداقل تعداد سفارش</span>
+              <input id="adm-stars-min" type="number" min="1" required class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface tabular-nums focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface">توضیحات بخش استارز</span>
+            <textarea id="adm-stars-desc" rows="3" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+          </label>
+
+          <button type="submit" class="self-start inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3 rounded font-label hover:bg-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+            <span>ذخیره تغییرات استارز</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- TAB: PREMIUM -->
+      <section id="tab-premium" hidden class="admin-tab-panel flex flex-col gap-gutter-lg">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">مدیریت تلگرام پریمیوم</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">ویرایش مستقل هر ۶ گزینه اشتراک، قیمت، مدت زمان، بوست و وضعیت فعال‌سازی.</p>
+        </div>
+
+        <div id="adm-premium-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg"></div>
+      </section>
+
+      <!-- TAB: GIFTS -->
+      <section id="tab-gifts" hidden class="admin-tab-panel flex flex-col gap-gutter-lg">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">مدیریت گیفت‌های استارزی</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">اضافه کردن گیفت جدید، ویرایش نام، قیمت، تصویر و وضعیت موجودی هر گیفت.</p>
+        </div>
+
+        <!-- Add New Gift Form -->
+        <form id="add-gift-form" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-primary">افزودن گیفت جدید</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">نام گیفت</span>
+              <input id="new-gift-name" type="text" required placeholder="مثلاً: تاج طلایی (Crown)" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">قیمت (تومان)</span>
+              <input id="new-gift-price" type="number" min="1000" required placeholder="250000" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface tabular-nums focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">مسیر یا آدرس تصویر</span>
+              <input id="new-gift-image" type="text" placeholder="../../images/gift_diamond.jpg" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface font-mono focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" dir="ltr">
+            </label>
+          </div>
+          <button type="submit" class="self-start inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-2.5 rounded font-label hover:bg-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>افزودن گیفت به فروشگاه</span>
+          </button>
+        </form>
+
+        <div id="adm-gifts-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+      </section>
+
+      <!-- TAB: CONFIG / قند شکن -->
+      <section id="tab-config" hidden class="admin-tab-panel flex flex-col gap-gutter-lg">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">مدیریت قند شکن</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">تنظیم قیمت هر گیگابایت، حداقل حجم خرید و وضعیت فروش قند شکن.</p>
+        </div>
+
+        <form id="config-admin-form" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md max-w-2xl">
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input id="adm-config-enabled" type="checkbox" class="rounded bg-surface-container-lowest border-outline-variant text-primary focus:ring-primary">
+            <span class="text-label-lg text-on-surface">فروش قند شکن فعال باشد</span>
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">قیمت هر گیگابایت (تومان)</span>
+              <input id="adm-config-price" type="number" min="100" required class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface tabular-nums focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">حداقل حجم خرید (گیگابایت)</span>
+              <input id="adm-config-min" type="number" min="1" required class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface tabular-nums focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface">توضیحات بخش قند شکن</span>
+            <textarea id="adm-config-desc" rows="3" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+          </label>
+
+          <button type="submit" class="self-start inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3 rounded font-label hover:bg-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+            <span>ذخیره تغییرات قند شکن</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- TAB: ORDERS -->
+      <section id="tab-orders" hidden class="admin-tab-panel flex flex-col gap-gutter-lg">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">مدیریت سفارش‌ها</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">جستجو، فیلتر، بررسی رسید و تغییر وضعیت سفارش‌های مشتریان.</p>
+          </div>
+          <div class="w-full sm:w-72 relative">
+            <input id="adm-order-search" type="search" placeholder="جستجو با کد سفارش، نام یا آیدی..." class="w-full bg-surface-container-lowest border border-outline-variant rounded-full px-4 py-2 text-body-sm text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </div>
+        </div>
+
+        <div id="adm-order-filters" class="flex flex-wrap items-center gap-gutter-xs">
+          <button type="button" data-ord-filter="all" class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary text-label-md">همه</button>
+          <button type="button" data-ord-filter="در انتظار تایید رسید" class="px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">در انتظار تایید رسید</button>
+          <button type="button" data-ord-filter="در حال بررسی" class="px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">در حال بررسی</button>
+          <button type="button" data-ord-filter="در حال انجام" class="px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">در حال انجام</button>
+          <button type="button" data-ord-filter="تکمیل شده" class="px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">تکمیل شده</button>
+          <button type="button" data-ord-filter="لغو شده" class="px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">لغو شده</button>
+        </div>
+
+        <div id="adm-orders-list" class="flex flex-col gap-gutter-md"></div>
+      </section>
+
+      <!-- TAB: SITE CONTENT & SECURITY -->
+      <section id="tab-content" hidden class="admin-tab-panel flex flex-col gap-gutter-lg">
+        <div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">محتوای سایت و تنظیمات امنیتی</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">ویرایش متن معرفی، اطلاعات پشتیبانی تلگرام، فوتر و رمز عبور پنل مدیریت.</p>
+        </div>
+
+        <form id="content-admin-form" class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md max-w-3xl">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface">تیتر اصلی بخش معرفی (Hero)</span>
+            <input id="adm-hero-title" type="text" required class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface">توضیح کوتاه بخش معرفی</span>
+            <textarea id="adm-hero-subtitle" rows="2" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface">متن درباره ولزا مارکت</span>
+            <textarea id="adm-about-text" rows="2" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">آیدی تلگرام پشتیبانی</span>
+              <input id="adm-support-tg" type="text" dir="ltr" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">متن کپی‌رایت فوتر</span>
+              <input id="adm-footer-copy" type="text" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-on-surface">توضیحات بخش پشتیبانی</span>
+            <textarea id="adm-support-text" rows="2" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">تم فصلی سایت</span>
+              <select id="adm-season-theme" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <option value="winter">زمستان (بارش برف)</option>
+                <option value="spring">بهار (شکوفه‌های بهاری)</option>
+                <option value="summer">تابستان (درخشش نور و ذرات)</option>
+                <option value="autumn">پاییز (ریزش برگ‌های پاییزی)</option>
+                <option value="none">بدون افکت فصلی (کلاسیک)</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">شدت افکت فصلی</span>
+              <select id="adm-season-intensity" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <option value="low">ملایم و مینیمال</option>
+                <option value="medium">متعادل (پیش‌فرض)</option>
+                <option value="high">پرتراکم و چشمگیر</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">سرعت حرکت افکت</span>
+              <select id="adm-season-speed" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <option value="slow">آرام و لطیف</option>
+                <option value="normal">استاندارد</option>
+                <option value="fast">تند و پویا</option>
+              </select>
+            </label>
+          </div>
+          <div class="relative overflow-hidden rounded-xl bg-surface-container-lowest border border-outline-variant p-gutter-md min-h-[120px] flex flex-col justify-between gap-gutter-sm">
+            <canvas id="adm-season-preview-canvas" class="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+            <div class="relative z-10 flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span class="text-label-sm text-on-surface-variant bg-surface-container-lowest/90 px-2.5 py-1 rounded border border-outline-variant">پیش‌نمایش زنده تم فصلی</span>
+              <div class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-surface-container/95 border border-outline-variant text-label-sm text-on-surface">
+                <span id="adm-season-preview-icon" class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">ac_unit</span>
+                <span id="adm-season-preview-label">نسخه زمستانی ولزا مارکت</span>
+              </div>
+            </div>
+            <p id="adm-season-preview-meta" class="relative z-10 self-start text-body-sm text-on-surface-variant bg-surface-container-lowest/90 px-2.5 py-1 rounded border border-outline-variant">زمستان • شدت متعادل • سرعت استاندارد</p>
+          </div>
+          <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">تنظیمات پرداخت و درگاه بانکی</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">شماره کارت بانکی</span>
+                <input id="adm-card-number" type="text" dir="ltr" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">نام صاحب حساب</span>
+                <input id="adm-card-owner" type="text" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+            </div>
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input id="adm-gateway-enabled" type="checkbox" class="w-4 h-4 accent-primary">
+              <span class="text-body-md text-on-surface">فعال‌سازی درگاه پرداخت آنلاین در صفحه تسویه حساب</span>
+            </label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">نام درگاه پرداخت (مثلاً زرین‌پال)</span>
+                <input id="adm-gateway-name" type="text" placeholder="درگاه پرداخت آنلاین" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">لینک / آدرس اتصال درگاه</span>
+                <input id="adm-gateway-url" type="url" dir="ltr" placeholder="https://..." class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+            </div>
+
+            <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-primary">تنظیمات درگاه‌های قسطی (دیجی‌پی و اسنپ‌پی)</h4>
+                <label class="inline-flex items-center gap-gutter-xs text-label-md text-on-surface">
+                  <span>درصد کارمزد قسطی:</span>
+                  <input id="adm-installment-fee" type="number" min="0" max="100" value="15" class="w-20 bg-surface-container-lowest border border-outline-variant rounded px-2.5 py-1 text-center font-mono text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span>٪</span>
+                </label>
+              </div>
+
+              <div class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input id="adm-digipay-enabled" type="checkbox" class="w-4 h-4 accent-primary">
+                  <span class="w-5 h-5 rounded overflow-hidden flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#0040FF"></rect><path d="M7.5 8C7.5 7.45 7.95 7 8.5 7H13C15.76 7 18 9.24 18 12C18 14.76 15.76 17 13 17H8.5C7.95 17 7.5 16.55 7.5 16V8Z" stroke="#FFFFFF" stroke-width="2"></path><circle cx="12.5" cy="12" r="1.8" fill="#FFFFFF"></circle></svg>
+                  </span>
+                  <span class="text-body-md text-on-surface">فعال‌سازی درگاه قسطی دیجی‌پی (DigiPay)</span>
+                </label>
+                <input id="adm-digipay-url" type="url" dir="ltr" placeholder="https://app.mydigipay.com/..." class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2 text-body-sm font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </div>
+
+              <div class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+                <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                  <input id="adm-snapppay-enabled" type="checkbox" class="w-4 h-4 accent-primary">
+                  <span class="w-5 h-5 rounded overflow-hidden flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#00D170"></rect><path d="M15.5 8.5C14.6 7.7 13.4 7.2 12 7.2C9.8 7.2 8.2 8.4 8.2 10.1C8.2 11.7 9.6 12.4 11.8 12.8C14 13.2 15.8 13.8 15.8 15.5C15.8 17.2 14.1 18.3 11.8 18.3C10.1 18.3 8.7 17.6 7.8 16.6" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"></path></svg>
+                  </span>
+                  <span class="text-body-md text-on-surface">فعال‌سازی درگاه قسطی اسنپ‌پی (SnappPay)</span>
+                </label>
+                <input id="adm-snapppay-url" type="url" dir="ltr" placeholder="https://social.snapppay.site/..." class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2 text-body-sm font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </div>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">اعلان پیامکی سفارش‌ها (مدیر و مشتری)</h3>
+              <button id="adm-sms-test-btn" type="button" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-surface-container-high border border-outline-variant text-label-md text-primary hover:border-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">sms</span>
+                <span>ارسال پیامک تست به مدیر</span>
+              </button>
+            </div>
+            <p class="text-body-sm text-on-surface-variant">به‌جای تلگرام، تمامی اعلان‌های ثبت سفارش جدید به شماره موبایل ثبت‌شده مدیر (به‌صورت محرمانه) و اعلان‌های تغییر وضعیت (ثبت، تایید، انجام، تکمیل و لغو) به شماره موبایل مشتری ارسال می‌شود.</p>
+            <div class="flex flex-col gap-gutter-xs">
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input id="adm-sms-admin-enabled" type="checkbox" class="w-4 h-4 accent-primary">
+                <span class="text-body-md text-on-surface">ارسال پیامک سفارش جدید به شماره موبایل مدیر (محرمانه و بدون نمایش شماره)</span>
+              </label>
+              <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+                <input id="adm-sms-customer-enabled" type="checkbox" class="w-4 h-4 accent-primary">
+                <span class="text-body-md text-on-surface">ارسال پیامک وضعیت سفارش (ثبت، تایید، تکمیل، لغو) به شماره موبایل مشتری</span>
+              </label>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">خط ارسال‌کننده پیامک</span>
+                <input id="adm-sms-sender" type="text" dir="ltr" placeholder="30005088" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-sm font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+              <div class="flex flex-col gap-gutter-xs justify-end">
+                <span class="text-label-md text-on-surface-variant">گیرنده پیامک سفارش‌های جدید (مدیر)</span>
+                <div class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-sm font-mono text-on-surface-variant" dir="ltr">0933***0469 (محرمانه)</div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="text-label-md text-on-surface">گزارش پیامک‌های ارسالی اخیر</span>
+              <div id="adm-sms-log-list" class="flex flex-col gap-gutter-xs max-h-48 overflow-y-auto bg-surface-container-lowest border border-outline-variant rounded p-gutter-sm"></div>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">تنظیمات پیامک ورود مدیر (SMS OTP)</h3>
+            <p class="text-body-sm text-on-surface-variant">برای ارسال واقعی کد تایید ۶ رقمی به موبایل مدیر هنگام ورود با رمز یک‌بار مصرف، آدرس وب‌سرویس پنل پیامک (مانند کاوه‌نگار یا ملی‌پیامک) و کلید API را وارد کنید. شماره مدیر به‌صورت محرمانه ذخیره می‌شود.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">شماره مدیر (محرمانه)</span>
+                <input id="adm-sms-phone" type="password" dir="ltr" autocomplete="off" placeholder="•••••••••••" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-sm font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">آدرس API پنل پیامک</span>
+                <input id="adm-sms-api-url" type="url" dir="ltr" placeholder="https://api.kavenegar.com/v1/..." class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-sm font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="text-label-md text-on-surface">کلید API (اختیاری)</span>
+                <input id="adm-sms-api-key" type="password" dir="ltr" autocomplete="off" placeholder="API Key" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-sm font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              </label>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline-variant">
+            <span class="text-label-md text-on-surface">تغییر رمز عبور پنل مدیریت (در صورت تمایل)</span>
+            <input id="adm-new-password" type="password" placeholder="برای تغییر ندادن خالی بگذارید" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </label>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <button type="submit" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3 rounded font-label hover:bg-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+              <span>ذخیره تنظیمات سایت</span>
+            </button>
+            <button id="reset-defaults-btn" type="button" class="inline-flex items-center gap-gutter-sm bg-surface-container-high border border-outline-variant text-error px-gutter-lg py-3 rounded font-label hover:border-error">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">restart_alt</span>
+              <span>بازگردانی به مقادیر اولیه</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md max-w-3xl">
+          <div>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">مدیریت کدهای تخفیف</h3>
+            <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">ساخت و مدیریت کدهای تخفیف درصدی یا مبلغی برای استفاده مشتریان در صفحه تسویه حساب.</p>
+          </div>
+          <form id="add-coupon-form" class="grid grid-cols-1 sm:grid-cols-4 gap-gutter-sm items-end">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-sm text-on-surface">کد تخفیف</span>
+              <input id="adm-new-coupon-code" type="text" dir="ltr" required placeholder="VELZA10" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md font-mono uppercase text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-sm text-on-surface">نوع تخفیف</span>
+              <select id="adm-new-coupon-type" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <option value="percent">درصدی (%)</option>
+                <option value="fixed">مبلغ ثابت (تومان)</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="text-label-sm text-on-surface">مقدار</span>
+              <input id="adm-new-coupon-value" type="number" min="1" required placeholder="10" class="w-full bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md font-mono text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </label>
+            <button type="submit" class="inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary px-4 py-2 rounded font-label text-label-md hover:bg-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span>افزودن کد</span>
+            </button>
+          </form>
+          <div id="adm-coupons-list" class="flex flex-col gap-gutter-xs"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Receipt Image Preview Modal -->
+  <div id="adm-receipt-modal" hidden class="fixed inset-0 z-50 bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center p-gutter-md">
+    <div class="bg-surface-container border border-outline-variant rounded-xl max-w-2xl w-full p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">
+        <span class="font-title text-title-md text-on-surface">پیش‌نمایش تصویر رسید پرداخت</span>
+        <button id="adm-receipt-modal-close" type="button" class="px-3 py-1 rounded bg-surface-container-high border border-outline-variant text-label-md text-on-surface hover:border-primary">بستن</button>
+      </div>
+      <div class="max-h-[75vh] overflow-auto flex items-center justify-center bg-surface-container-lowest rounded-lg p-2">
+        <img id="adm-receipt-modal-img" src alt="تصویر رسید" class="max-w-full max-h-[70vh] object-contain rounded">
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Toast -->
+  <div id="adm-toast" hidden role="status" class="fixed bottom-6 left-6 z-50 bg-surface-container-highest border border-primary text-on-surface px-gutter-lg py-3 rounded-lg flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="adm-toast-msg" class="font-label text-label-lg">تغییرات ذخیره شد</span>
+  </div>
+
+  <script data-stitch-original-script="b06d8f780d7d3555===../../uploads/image-9a310e.png|||a85fb77a567089bb===../../images/gift_heart.jpg|||2b38dc47c13fdc7e===../../images/gift_box.jpg|||3b54b997f110a427===../../images/gift_rose.jpg|||3f5e0a830e4be5f8===../../images/gift_cake.jpg|||a2664b5ec8b1dc70===../../images/gift_bouquet.jpg|||9f32254cc8994895===../../images/gift_rocket.jpg|||20f31713c940796a===../../images/gift_champagne.jpg|||c2d2930dc656b3bf===../../images/gift_trophy.jpg|||a0eaaa261b4fcf32===../../images/gift_ring.jpg|||924c70f735965974===../../images/gift_diamond.jpg|||b06d8f780d7d3555===../../uploads/image-9a310e.png|||b06d8f780d7d3555===../../uploads/image-9a310e.png|||2b38dc47c13fdc7e===../../images/gift_box.jpg|||924c70f735965974===../../images/gift_diamond.jpg">
+    (function () {
+      const STORE_KEY = 'velza_market_store_v1';
+      const ORDERS_KEY = 'velza_market_orders_v1';
+      const AUTH_PASS_KEY = 'velza_admin_pass_v1';
+      const AUTH_SESSION_KEY = 'velza_admin_session_v1';
+
+      const DEFAULT_STORE = {
+        storeEnabled: true,
+        seasonTheme: 'winter',
+        seasonIntensity: 'medium',
+        seasonSpeed: 'normal',
+        siteContent: {
+          heroTitle: 'تجربه‌ای لوکس، سریع و مطمئن در خرید محصولات تلگرام',
+          heroSubtitle: 'در ولزا مارکت می‌توانید استارز تلگرام با تعداد دلخواه، اشتراک‌های رسمی تلگرام پریمیوم، گیفت‌های کلکسیونی و قند شکن اختصاصی با حجم نامحدود زمانی را با محاسبه شفاف و آنی تهیه کنید.',
+          aboutText: 'ولزا مارکت یک فروشگاه تخصصی در حوزه محصولات دیجیتال تلگرام است که با تمرکز بر شفافیت قیمت، تحویل سریع و پشتیبانی مستقیم طراحی شده است. تمامی سفارش‌ها پس از ثبت، به‌صورت مستقیم و بدون واسطه پردازش می‌شوند.',
+          supportText: 'برای پیگیری سفارش، مشاوره خرید یا دریافت راهنمایی می‌توانید مستقیماً با پشتیبانی تلگرام ولزا مارکت در ارتباط باشید.',
+          supportTelegram: '@velza_order',
+          footerCopyright: '© ۱۴۰۵ VELZA MARKET — تمامی حقوق محفوظ است.'
+        },
+        stars: {
+          enabled: true,
+          pricePerUnit: 5000,
+          minOrder: 50,
+          description: 'خرید استارز رسمی تلگرام به هر تعداد دلخواه بدون محدودیت مضرب ۵ یا ۵۰. کافیست تعداد مورد نظر خود را از حداقل مقدار مجاز به بالا وارد کنید تا مبلغ نهایی به‌صورت لحظه‌ای محاسبه شود.'
+        },
+        config: {
+          enabled: true,
+          pricePerGb: 4000,
+          minGb: 10,
+          description: 'قند شکن پرسرعت با انتخاب حجم دلخواه از حداقل ۱۰ گیگابایت به بالا. تمامی سرویس‌ها بدون محدودیت زمانی و بدون محدودیت تعداد کاربر متصل ارائه می‌شوند.'
+        },
+        premium: [
+          { id: 'prem-3m-1b', name: 'پریمیوم ۳ ماهه – تک بوست', duration: '۳ ماهه', boosts: 'تک بوست (۱ بوست)', price: 3800000, enabled: true, image: '' },
+          { id: 'prem-3m-4b', name: 'پریمیوم ۳ ماهه – ۴ بوست', duration: '۳ ماهه', boosts: '۴ بوست', price: 3900000, enabled: true, image: '' },
+          { id: 'prem-6m-1b', name: 'پریمیوم ۶ ماهه – تک بوست', duration: '۶ ماهه', boosts: 'تک بوست (۱ بوست)', price: 5000000, enabled: true, image: '' },
+          { id: 'prem-6m-4b', name: 'پریمیوم ۶ ماهه – ۴ بوست', duration: '۶ ماهه', boosts: '۴ بوست', price: 5100000, enabled: true, image: '' },
+          { id: 'prem-12m-1b', name: 'پریمیوم ۱۲ ماهه – تک بوست', duration: '۱۲ ماهه', boosts: 'تک بوست (۱ بوست)', price: 8900000, enabled: true, image: '' },
+          { id: 'prem-12m-4b', name: 'پریمیوم ۱۲ ماهه – ۴ بوست', duration: '۱۲ ماهه', boosts: '۴ بوست', price: 9000000, enabled: true, image: '' }
+        ],
+        gifts: [
+          { id: 'gift-teddy', name: 'تدی (Teddy)', price: 75000, inStock: true, enabled: true, description: 'گیفت استارزی تدی', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCUtXPSib66WSnfkat4BDXAjfJez8QDCyx9PeM9T3aSfNrz2MSeLyi0FWec9YZjqyhEclO8vUOmC5NpmjwAMSgkiOBEChHrNcxytDg2-jzkK_SJbK8ZIr2c9eYjSUT9cfCa2EbZkDar7CH8s4onCtyBWRqd77P1pQZ6ErnIxeMu1-joispi0AGxvX4q1sZ4wyEQTTzHtlLo-BWWUjzVjeYdhOfT553XO5muTylB4KKpPUE1leQ6LM6fYg' },
+          { id: 'gift-heart', name: 'قلب (Heart)', price: 75000, inStock: true, enabled: true, description: 'گیفت استارزی قلب', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBpopGvh-fWCsZMREDrw7NJBNwChZmfxSy6EBp-lIYDlNMOaCIBBqin9fWo7VIn8xW8nbsReBJl6b3liJJGdBb6AsXtdDHfh67xuvccmJ9QAkUgmUQIpDxMomP270XlR2CA6MoB8kMHOrxpC4HdA7a5nFGqHsDCeU2v-ON4AGK-5kEtB9aHIPnXFrsq0r7ai1kRB9rK0n8sxNOZhQ0QQE_KWmv_mb6_LvlPCo4NSPM2p5YB' },
+          { id: 'gift-box', name: 'باکس هدیه (Gift Box)', price: 125000, inStock: true, enabled: true, description: 'گیفت استارزی باکس هدیه', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNMGy9wKSmFk-wkVNAv6V4jQFINYBDXwqnvPMYjmLAa37pvsUAra3aNCE8jSiWfnenwzU803lkH6bnKeX0xy-1LJK0gZYJ6PXpqPVxQPTSOBTrzmtQLXDgTnWfrSnpKJ6cWwjdsMM-CK8qYC7ayvaZvL_kfoqw07d2OvURZIsLj2oY3DrjHxuF0PNOtdCF7GUT-qtgs8WLfc5pBZ6IyZhqs71F27K17zbN1cp45A8r' },
+          { id: 'gift-rose', name: 'گل رز (Rose)', price: 125000, inStock: true, enabled: true, description: 'گیفت استارزی گل رز', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAjTqbuOTMEeUVs_3dPgOLbRFonk3bB3ppkgPKfVC2DnA_ykSqFc2d17IX7Kk2ABWCblfeGRD3h6GKw-6MqUnlqMDMHo8XADJ5QIltXh8WZTSJYo-sPcDG4LvK0MfViytqHWQa2mewA1MgiEgKMnuqHYTYakPdq1pAaN06bq-7BWmIDeAjtJnAJKEHisNNlHc1QUp8ouiezqM6Lg474FY5TsL2QRXMulYyse3zZqKpy598' },
+          { id: 'gift-cake', name: 'کیک تولد (Birthday Cake)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی کیک تولد', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAhCnhU9JZQ1W3-M86mUIRlKXLMq-AVXfvS2SY0C2gEsmRqKZgwcFDrJg9KjZVgOIbHka5BH4SmZHkxfthbX6FYHh0_pbhodF9eWhlZ7OlMHHyakGiP_nnzmODgZ9sVJWVILas-vUIASCyU-rtSDg9QC7JXHgFoSp006AlT7dcRmcrVn8naZQ0orvUvAJAWZofJhmlEluk-zB2nPmYd3Y0oaqHFqyfDqU897zQ3rG04UQ' },
+          { id: 'gift-bouquet', name: 'دسته گل (Bouquet)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی دسته گل', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCLz6PWKYNAjxv5PASbcvQgLQjjK6w0PBoyt_DVVWur3BUsogUK_dImt2yFFOvGEIbMydWSV6Y7t-6IerfrlxpJoxj13vkWk46edrlHzKsQ3vI_i9wj6rh2OCixBIpwh6-Ob0KLBd_hJDqoqJPY6d_mzfaY_gGHCLgtmM3fENcdQk7g4nxg7kzpHtxEIPJnquzU3KgSpPM1sLp6Tn40z-KdLb0AjK5CKaMuCakWDHvG77sI6A' },
+          { id: 'gift-rocket', name: 'موشک (Rocket)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی موشک', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAEz3qaJuKD3WTBs7E8lmp_1aKe_eDFqXWz3yWK5hQXGkEyiWmzN0_oVG3KkpfnkWcTqMEzCrSBtq6dhuQuIKX8Ye3bWaBFf-ToHUtyoj59SDNwYFWqQJwdIl_OYZrXYSGuGctGrJ_chD6fXXX7Gf4GRKdQMQERHWSWxnB0FkUgi4BT-wOLxx2iX3OlJ2PDu73GbgFT3pm9y6rJhehr3wNPe2QmKHmhl9S7hcj4DNwiYF6p5g' },
+          { id: 'gift-champagne', name: 'شامپاین (Champagne)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی شامپاین', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDfYh91dCoYXEqPY3VnIRVa15LcpCahB1gAXYZYZVcqU6kmqtZf_AkN0V9U09Obga7RScxVjl5tTdbGdz3rRIYN2qRS_3vBr7I8dBTqmxO5RcmA-AaxK61DczXePLJRpRVj_UIWzk-L4O5L-Nb7hw4EEWvmzT_Z99_kkvQur8_55_EvAZfAHJccbtjPB0Zum0NIzmCzyme7VbhwqwoOx2NqVKRuBu3Ofzekko2dkj4Avx8yS43r' },
+          { id: 'gift-trophy', name: 'جام (Trophy)', price: 500000, inStock: true, enabled: true, description: 'گیفت استارزی جام', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCS9iRbjc3n1pSyFebIkkT7RZk42me8f4mml4tQsDgNlYlDarpfMCyLFcd7aoqQmyMynaSzj83_DxH-wW2aq1R9Xu8B_6yT9dMGDBeO_b8xd3fKr0F7iPZXve-Q6WDwDEGiLCCYx1WQlP1Qv5o0x9m-I1XbCVE0YtzSFnAq27WYqk94aEeNGUmxqmsK-9bmr0ixv8C5VeKIH_REkGqMK9why0-bMrrOgKvl9nDx2jGa-RuNuw' },
+          { id: 'gift-ring', name: 'حلقه (Ring)', price: 500000, inStock: true, enabled: true, description: 'گیفت استارزی حلقه', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBiJ9-TxX98XJwTGbH923NPUPyUawY_jcY2bebevxjSy5kQAMvSTVV90k-GouAGY0G3kBGfVJEvzdc4SVVAGvvgul_RCDetbjZb8G6ZY9JFsL5xEgbFXbkw1tYuy81hvkOxX8rulhJnH9fD1UDbDgu1lZlS-CG9SpLcN70HXeDAGI01zlH2uUL6E27nx56u6UuCXYkWEtCAvBur6wLviwPAjgfJ0-QL-0qpERt5m16LrWw' },
+          { id: 'gift-diamond', name: 'الماس (Diamond)', price: 500000, inStock: true, enabled: true, description: 'گیفت استارزی الماس', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB5wCghakISjJCr99RiM7Beteqpk4tm6cjaSBYvOwnJHr4b3MkInCV6tPAKeSXDvetYClSgLljU13WWsv4m6GGPakBZ0WbVMCFB-itZ2prFXNZ6rK-cIaOGg8ZvJyUlYwCoWIndVOUmHCbAi43NHT0RQlJ_qcrsHDhAv6zZAnBxwdD4ZJno4JdrsJFc_pyjMne0HG7i85OIPrkgoaTRHBuQZAEOHYco5uNd06NejxxgQTLAjAg' }
+        ],
+        coupons: [
+          { code: 'VELZA10', type: 'percent', value: 10, enabled: true }
+        ],
+        payment: {
+          cardNumber: '6219 8618 2750 7244',
+          cardOwner: 'پرهام بسطامی',
+          gatewayEnabled: false,
+          gatewayName: 'درگاه پرداخت آنلاین',
+          gatewayUrl: '',
+          digipayEnabled: false,
+          digipayUrl: 'https://app.mydigipay.com/hub?rt=offline-payment/static?trackingCode=QTWCQy0uV9lGSgf5KPmT',
+          snapppayEnabled: false,
+          snapppayUrl: 'https://social.snapppay.site/dnkgg',
+          installmentFeePercent: 15
+        },
+        smsNotify: {
+          adminEnabled: true,
+          customerEnabled: true,
+          senderLine: '30005088'
+        },
+        smsAuth: {
+          adminPhone: '09334960469',
+          apiUrl: '',
+          apiKey: ''
+        }
+      };
+
+      function safeRead(key, fallback) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function safeWrite(key, value) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
+      }
+
+      function safeSessionGet(key) {
+        try { return window.sessionStorage.getItem(key); } catch (e) { return null; }
+      }
+
+      function safeSessionSet(key, val) {
+        try { window.sessionStorage.setItem(key, val); } catch (e) {}
+      }
+
+      function safeSessionRemove(key) {
+        try { window.sessionStorage.removeItem(key); } catch (e) {}
+      }
+
+      let store = safeRead(STORE_KEY, null);
+      if (!store) {
+        store = JSON.parse(JSON.stringify(DEFAULT_STORE));
+        safeWrite(STORE_KEY, store);
+      } else if (Array.isArray(store.gifts)) {
+        let giftMigrated = false;
+        store.gifts.forEach(function (g) {
+          if (g.id === 'gift-teddy' && g.image !== 'https://lh3.googleusercontent.com/aida/ALJJyrCUtXPSib66WSnfkat4BDXAjfJez8QDCyx9PeM9T3aSfNrz2MSeLyi0FWec9YZjqyhEclO8vUOmC5NpmjwAMSgkiOBEChHrNcxytDg2-jzkK_SJbK8ZIr2c9eYjSUT9cfCa2EbZkDar7CH8s4onCtyBWRqd77P1pQZ6ErnIxeMu1-joispi0AGxvX4q1sZ4wyEQTTzHtlLo-BWWUjzVjeYdhOfT553XO5muTylB4KKpPUE1leQ6LM6fYg') {
+            g.image = 'https://lh3.googleusercontent.com/aida/ALJJyrCUtXPSib66WSnfkat4BDXAjfJez8QDCyx9PeM9T3aSfNrz2MSeLyi0FWec9YZjqyhEclO8vUOmC5NpmjwAMSgkiOBEChHrNcxytDg2-jzkK_SJbK8ZIr2c9eYjSUT9cfCa2EbZkDar7CH8s4onCtyBWRqd77P1pQZ6ErnIxeMu1-joispi0AGxvX4q1sZ4wyEQTTzHtlLo-BWWUjzVjeYdhOfT553XO5muTylB4KKpPUE1leQ6LM6fYg';
+            giftMigrated = true;
+          }
+        });
+        if (giftMigrated) safeWrite(STORE_KEY, store);
+      }
+
+      function formatToman(num) {
+        return Number(num || 0).toLocaleString('fa-IR') + ' تومان';
+      }
+
+      function formatFaNum(num) {
+        return Number(num || 0).toLocaleString('fa-IR');
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('adm-toast');
+        document.getElementById('adm-toast-msg').textContent = msg;
+        toast.hidden = false;
+        clearTimeout(window.__velzaAdmToast);
+        window.__velzaAdmToast = setTimeout(function () {
+          toast.hidden = true;
+        }, 2500);
+      }
+
+      function saveStore(msg) {
+        safeWrite(STORE_KEY, store);
+        refreshDashboard();
+        if (msg) showToast(msg);
+      }
+
+      // Auth Logic
+      // Mandatory 2FA Auth Logic (Password -> SMS OTP; phone number is never displayed in DOM)
+      const OTP_SESSION_KEY = 'velza_admin_otp_v1';
+      let otpCooldownTimer = null;
+      let isPassVerified = false;
+
+      function getPass() {
+        return safeRead(AUTH_PASS_KEY, 'velza1405');
+      }
+
+      function showLoginStep(step) {
+        const isStep2 = step === 2 && isPassVerified;
+        document.getElementById('login-form').hidden = isStep2;
+        document.getElementById('otp-login-form').hidden = !isStep2;
+        if (!isStep2) {
+          document.getElementById('otp-error').hidden = true;
+          document.getElementById('admin-otp-input').value = '';
+        }
+      }
+
+      function checkAuth() {
+        const authed = safeSessionGet(AUTH_SESSION_KEY) === '1';
+        document.getElementById('admin-login-gate').hidden = authed;
+        document.getElementById('admin-workspace').hidden = !authed;
+        if (authed) {
+          initAdminUI();
+        } else {
+          showLoginStep(1);
+        }
+      }
+
+      function startOtpCooldown(seconds) {
+        const btn = document.getElementById('send-otp-btn');
+        const label = document.getElementById('send-otp-btn-label');
+        let remaining = seconds;
+        function formatMmSs(sec) {
+          const m = Math.floor(sec / 60);
+          const s = sec % 60;
+          const faDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+          const pad = function (n) {
+            return String(n).padStart(2, '0').replace(/\d/g, function (d) { return faDigits[d]; });
+          };
+          return pad(m) + ':' + pad(s);
+        }
+
+        btn.disabled = true;
+        btn.classList.add('opacity-50', 'cursor-not-allowed');
+        clearInterval(otpCooldownTimer);
+        label.textContent = 'ارسال مجدد (' + formatMmSs(remaining) + ')';
+        otpCooldownTimer = setInterval(function () {
+          remaining -= 1;
+          if (remaining <= 0) {
+            clearInterval(otpCooldownTimer);
+            btn.disabled = false;
+            btn.classList.remove('opacity-50', 'cursor-not-allowed');
+            label.textContent = 'ارسال مجدد کد';
+          } else {
+            label.textContent = 'ارسال مجدد (' + formatMmSs(remaining) + ')';
+          }
+        }, 1000);
+      }
+
+      function dispatchAdminOtp() {
+        const code = String(Math.floor(100000 + Math.random() * 900000));
+        const expiresAt = Date.now() + 2 * 60 * 1000;
+        safeSessionSet(OTP_SESSION_KEY, JSON.stringify({ code: code, expiresAt: expiresAt }));
+
+        const smsConf = (store && store.smsAuth) ? store.smsAuth : DEFAULT_STORE.smsAuth;
+        const targetPhone = smsConf.adminPhone || DEFAULT_STORE.smsAuth.adminPhone;
+        const statusMsg = document.getElementById('otp-status-msg');
+        document.getElementById('otp-error').hidden = true;
+        startOtpCooldown(120);
+
+        if (smsConf.apiUrl) {
+          statusMsg.textContent = 'در حال ارسال کد تایید به شماره ثبت‌شده مدیر...';
+          fetch(smsConf.apiUrl, {
+            method: 'POST',
+            headers: Object.assign(
+              { 'Content-Type': 'application/json' },
+              smsConf.apiKey ? { 'Authorization': 'Bearer ' + smsConf.apiKey } : {}
+            ),
+            body: JSON.stringify({
+              receptor: targetPhone,
+              token: code,
+              message: 'کد ورود به پنل مدیریت ولزا مارکت: ' + code
+            })
+          })
+            .then(function (res) {
+              statusMsg.textContent = res.ok
+                ? 'کد تایید ۶ رقمی به شماره ثبت‌شده مدیر ارسال شد.'
+                : 'درخواست به وب‌سرویس پیامک ارسال شد (پاسخ سرور را بررسی کنید).';
+            })
+            .catch(function () {
+              statusMsg.textContent = 'خطا در اتصال به وب‌سرویس پیامک. اتصال اینترنت یا تنظیمات API را بررسی کنید.';
+            });
+        } else {
+          statusMsg.textContent = 'کد تایید برای شماره ثبت‌شده مدیر صادر شد. برای ارسال واقعی پیامک، آدرس API پنل پیامک را در بخش امنیت تنظیم کنید.';
+        }
+      }
+
+      document.getElementById('login-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const entered = document.getElementById('admin-password-input').value;
+        if (entered === getPass()) {
+          document.getElementById('login-error').hidden = true;
+          isPassVerified = true;
+          showLoginStep(2);
+          dispatchAdminOtp();
+        } else {
+          isPassVerified = false;
+          document.getElementById('login-error').hidden = false;
+        }
+      });
+
+      const sendOtpBtn = document.getElementById('send-otp-btn');
+      if (sendOtpBtn) {
+        sendOtpBtn.addEventListener('click', function () {
+          if (!isPassVerified) return;
+          dispatchAdminOtp();
+        });
+      }
+
+      const otpBackBtn = document.getElementById('otp-back-btn');
+      if (otpBackBtn) {
+        otpBackBtn.addEventListener('click', function () {
+          isPassVerified = false;
+          safeSessionRemove(OTP_SESSION_KEY);
+          showLoginStep(1);
+        });
+      }
+
+      const otpLoginForm = document.getElementById('otp-login-form');
+      if (otpLoginForm) {
+        otpLoginForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const errEl = document.getElementById('otp-error');
+          if (!isPassVerified) {
+            showLoginStep(1);
+            return;
+          }
+          const entered = (document.getElementById('admin-otp-input').value || '').trim();
+          let saved = null;
+          try {
+            saved = JSON.parse(safeSessionGet(OTP_SESSION_KEY) || 'null');
+          } catch (err) {}
+          if (!saved || Date.now() > saved.expiresAt) {
+            errEl.textContent = 'کد تایید منقضی شده است. لطفاً دوباره کد ارسال کنید.';
+            errEl.hidden = false;
+            return;
+          }
+          if (entered === saved.code) {
+            errEl.hidden = true;
+            isPassVerified = false;
+            safeSessionRemove(OTP_SESSION_KEY);
+            safeSessionSet(AUTH_SESSION_KEY, '1');
+            checkAuth();
+          } else {
+            errEl.textContent = 'کد تایید وارد شده صحیح نیست.';
+            errEl.hidden = false;
+          }
+        });
+      }
+
+      document.getElementById('admin-logout-btn').addEventListener('click', function () {
+        isPassVerified = false;
+        safeSessionRemove(OTP_SESSION_KEY);
+        safeSessionRemove(AUTH_SESSION_KEY);
+        document.getElementById('admin-password-input').value = '';
+        document.getElementById('admin-otp-input').value = '';
+        checkAuth();
+      });
+
+      // Tabs
+      function switchTab(tabName) {
+        document.querySelectorAll('.admin-tab-panel').forEach(function (p) {
+          p.hidden = p.id !== 'tab-' + tabName;
+        });
+        document.querySelectorAll('.admin-tab-btn').forEach(function (b) {
+          const active = b.getAttribute('data-tab') === tabName;
+          b.className = active
+            ? 'admin-tab-btn shrink-0 flex items-center justify-between gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg bg-primary text-on-primary'
+            : 'admin-tab-btn shrink-0 flex items-center justify-between gap-gutter-sm px-3.5 py-2.5 rounded text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface';
+        });
+      }
+
+      document.querySelectorAll('.admin-tab-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-tab'));
+        });
+      });
+
+      document.querySelectorAll('[data-jump-tab]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-jump-tab'));
+        });
+      });
+
+      // Dashboard
+      function refreshDashboard() {
+        const orders = safeRead(ORDERS_KEY, []);
+        const pendingStatuses = ['جدید', 'در انتظار تایید رسید', 'در حال بررسی'];
+        const newOrders = orders.filter(function (o) { return pendingStatuses.indexOf(o.status) !== -1; }).length;
+        const completedRevenue = orders.reduce(function (sum, o) {
+          return (o.status === 'تکمیل شده' || o.status === 'تکمیل‌شده') ? sum + Number(o.total || 0) : sum;
+        }, 0);
+        const activeCount =
+          (store.stars.enabled ? 1 : 0) +
+          (store.config.enabled ? 1 : 0) +
+          store.premium.filter(function (p) { return p.enabled; }).length +
+          store.gifts.filter(function (g) { return g.enabled; }).length;
+
+        document.getElementById('stat-total-revenue').textContent = formatToman(completedRevenue);
+        document.getElementById('stat-total-products').textContent = formatFaNum(activeCount);
+        document.getElementById('stat-total-orders').textContent = formatFaNum(orders.length);
+        document.getElementById('stat-new-orders').textContent = formatFaNum(newOrders);
+        document.getElementById('sidebar-new-orders-badge').textContent = formatFaNum(newOrders);
+        document.getElementById('stat-star-price').textContent = formatToman(store.stars.pricePerUnit);
+
+        const recentEl = document.getElementById('dash-recent-orders');
+        if (recentEl) {
+          if (orders.length === 0) {
+            recentEl.innerHTML = '<div class="text-body-sm text-on-surface-variant py-2">هنوز سفارشی ثبت نشده است.</div>';
+          } else {
+            recentEl.innerHTML = orders.slice(0, 5).map(function (ord) {
+              const stClass = (ord.status === 'تکمیل شده' || ord.status === 'تکمیل‌شده')
+                ? 'text-success border-success/50'
+                : (ord.status === 'لغو شده' ? 'text-error border-error/50' : 'text-primary border-outline-variant');
+              return (
+                '<div class="flex flex-wrap items-center justify-between gap-gutter-sm bg-surface-container-low border border-outline-variant rounded-lg px-gutter-md py-2.5 text-body-sm">' +
+                  '<div class="flex items-center gap-gutter-sm">' +
+                    '<span class="font-mono text-primary" dir="ltr">' + ord.id + '</span>' +
+                    '<span class="text-on-surface">' + (ord.customerName || 'مشتری') + '</span>' +
+                    '<span class="font-mono text-on-surface-variant" dir="ltr">' + (ord.telegramId || '') + '</span>' +
+                  '</div>' +
+                  '<div class="flex items-center gap-gutter-sm">' +
+                    '<span class="font-headline text-on-surface tabular-nums">' + formatToman(ord.total) + '</span>' +
+                    '<span class="px-2.5 py-0.5 rounded-full border text-label-sm ' + stClass + '">' + (ord.status || 'جدید') + '</span>' +
+                  '</div>' +
+                '</div>'
+              );
+            }).join('');
+          }
+        }
+
+        const toggle = document.getElementById('dash-store-toggle');
+        toggle.checked = !!store.storeEnabled;
+        const statusTxt = document.getElementById('dash-store-status-text');
+        statusTxt.textContent = store.storeEnabled ? 'فعال' : 'غیرفعال';
+        statusTxt.className = store.storeEnabled ? 'text-success' : 'text-error';
+      }
+
+      document.getElementById('dash-store-toggle').addEventListener('change', function (e) {
+        store.storeEnabled = e.target.checked;
+        saveStore('وضعیت فروشگاه به‌روزرسانی شد');
+      });
+
+      // Stars Form
+      function initStarsForm() {
+        document.getElementById('adm-stars-enabled').checked = !!store.stars.enabled;
+        document.getElementById('adm-stars-price').value = store.stars.pricePerUnit;
+        document.getElementById('adm-stars-min').value = store.stars.minOrder;
+        document.getElementById('adm-stars-desc').value = store.stars.description;
+      }
+
+      document.getElementById('stars-admin-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        store.stars.enabled = document.getElementById('adm-stars-enabled').checked;
+        store.stars.pricePerUnit = Math.max(1, parseInt(document.getElementById('adm-stars-price').value, 10) || 5000);
+        store.stars.minOrder = Math.max(1, parseInt(document.getElementById('adm-stars-min').value, 10) || 50);
+        store.stars.description = document.getElementById('adm-stars-desc').value.trim();
+        saveStore('تنظیمات استارز ذخیره شد');
+      });
+
+      // Premium List
+      function renderPremiumAdmin() {
+        const list = document.getElementById('adm-premium-list');
+        list.innerHTML = '';
+        store.premium.forEach(function (plan, idx) {
+          const card = document.createElement('div');
+          card.className = 'bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md';
+          card.innerHTML =
+            '<div class="flex items-center justify-between gap-gutter-sm">' +
+              '<span class="font-title text-title-md text-primary">گزینه ' + formatFaNum(idx + 1) + '</span>' +
+              '<label class="inline-flex items-center gap-2 cursor-pointer text-label-md text-on-surface">' +
+                '<input type="checkbox" ' + (plan.enabled ? 'checked' : '') + ' data-prem-enabled="' + idx + '" class="rounded bg-surface-container-lowest border-outline-variant text-primary">' +
+                '<span>فعال</span>' +
+              '</label>' +
+            '</div>' +
+            '<label class="flex flex-col gap-1"><span class="text-label-sm text-on-surface-variant">نام گزینه</span><input type="text" value="' + plan.name + '" data-prem-name="' + idx + '" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface"></label>' +
+            '<div class="grid grid-cols-2 gap-gutter-sm">' +
+              '<label class="flex flex-col gap-1"><span class="text-label-sm text-on-surface-variant">مدت اشتراک</span><input type="text" value="' + plan.duration + '" data-prem-dur="' + idx + '" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface"></label>' +
+              '<label class="flex flex-col gap-1"><span class="text-label-sm text-on-surface-variant">بوست</span><input type="text" value="' + plan.boosts + '" data-prem-boost="' + idx + '" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface"></label>' +
+            '</div>' +
+            '<label class="flex flex-col gap-1"><span class="text-label-sm text-on-surface-variant">قیمت (تومان)</span><input type="number" value="' + plan.price + '" data-prem-price="' + idx + '" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-md text-on-surface tabular-nums"></label>' +
+            '<button type="button" data-save-prem="' + idx + '" class="self-start bg-primary text-on-primary px-4 py-2 rounded font-label text-label-md hover:bg-primary-container">ذخیره این گزینه</button>';
+          list.appendChild(card);
+        });
+
+        list.querySelectorAll('[data-save-prem]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(btn.getAttribute('data-save-prem'), 10);
+            store.premium[idx].enabled = list.querySelector('[data-prem-enabled="' + idx + '"]').checked;
+            store.premium[idx].name = list.querySelector('[data-prem-name="' + idx + '"]').value.trim();
+            store.premium[idx].duration = list.querySelector('[data-prem-dur="' + idx + '"]').value.trim();
+            store.premium[idx].boosts = list.querySelector('[data-prem-boost="' + idx + '"]').value.trim();
+            store.premium[idx].price = Math.max(1000, parseInt(list.querySelector('[data-prem-price="' + idx + '"]').value, 10) || 0);
+            saveStore('گزینه پریمیوم ذخیره شد');
+          });
+        });
+      }
+
+      // Gifts List
+      function renderGiftsAdmin() {
+        const list = document.getElementById('adm-gifts-list');
+        list.innerHTML = '';
+        store.gifts.forEach(function (gift, idx) {
+          const card = document.createElement('div');
+          card.className = 'bg-surface-container border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-sm';
+          card.innerHTML =
+            '<div class="flex items-center justify-between gap-gutter-sm">' +
+              '<span class="font-title text-title-md text-on-surface">' + gift.name + '</span>' +
+              '<div class="flex items-center gap-gutter-md">' +
+                '<label class="inline-flex items-center gap-1.5 text-label-sm text-on-surface cursor-pointer">' +
+                  '<input type="checkbox" ' + (gift.inStock ? 'checked' : '') + ' data-gift-stock="' + idx + '" class="rounded bg-surface-container-lowest border-outline-variant text-primary">' +
+                  '<span>موجود</span>' +
+                '</label>' +
+                '<label class="inline-flex items-center gap-1.5 text-label-sm text-on-surface cursor-pointer">' +
+                  '<input type="checkbox" ' + (gift.enabled ? 'checked' : '') + ' data-gift-enabled="' + idx + '" class="rounded bg-surface-container-lowest border-outline-variant text-primary">' +
+                  '<span>فعال</span>' +
+                '</label>' +
+                '<button type="button" data-del-gift="' + idx + '" aria-label="حذف گیفت" class="text-on-surface-variant hover:text-error"><span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span></button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">' +
+              '<input type="text" value="' + gift.name + '" data-gift-name="' + idx + '" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-sm text-on-surface">' +
+              '<input type="number" value="' + gift.price + '" data-gift-price="' + idx + '" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-sm text-on-surface tabular-nums">' +
+            '</div>' +
+            '<input type="text" value="' + (gift.image || '') + '" data-gift-img="' + idx + '" dir="ltr" placeholder="https://lh3.googleusercontent.com/aida/ALJJyrCNMGy9wKSmFk-wkVNAv6V4jQFINYBDXwqnvPMYjmLAa37pvsUAra3aNCE8jSiWfnenwzU803lkH6bnKeX0xy-1LJK0gZYJ6PXpqPVxQPTSOBTrzmtQLXDgTnWfrSnpKJ6cWwjdsMM-CK8qYC7ayvaZvL_kfoqw07d2OvURZIsLj2oY3DrjHxuF0PNOtdCF7GUT-qtgs8WLfc5pBZ6IyZhqs71F27K17zbN1cp45A8r" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-sm font-mono text-on-surface">' +
+            '<button type="button" data-save-gift="' + idx + '" class="self-start bg-primary text-on-primary px-4 py-1.5 rounded font-label text-label-md hover:bg-primary-container">ذخیره تغییرات</button>';
+          list.appendChild(card);
+        });
+
+        list.querySelectorAll('[data-save-gift]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(btn.getAttribute('data-save-gift'), 10);
+            store.gifts[idx].name = list.querySelector('[data-gift-name="' + idx + '"]').value.trim();
+            store.gifts[idx].price = Math.max(1000, parseInt(list.querySelector('[data-gift-price="' + idx + '"]').value, 10) || 0);
+            store.gifts[idx].image = list.querySelector('[data-gift-img="' + idx + '"]').value.trim();
+            store.gifts[idx].inStock = list.querySelector('[data-gift-stock="' + idx + '"]').checked;
+            store.gifts[idx].enabled = list.querySelector('[data-gift-enabled="' + idx + '"]').checked;
+            saveStore('اطلاعات گیفت ذخیره شد');
+            renderGiftsAdmin();
+          });
+        });
+
+        list.querySelectorAll('[data-del-gift]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(btn.getAttribute('data-del-gift'), 10);
+            store.gifts.splice(idx, 1);
+            saveStore('گیفت حذف شد');
+            renderGiftsAdmin();
+          });
+        });
+      }
+
+      document.getElementById('add-gift-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('new-gift-name').value.trim();
+        const price = Math.max(1000, parseInt(document.getElementById('new-gift-price').value, 10) || 75000);
+        const img = document.getElementById('new-gift-image').value.trim() || 'https://lh3.googleusercontent.com/aida/ALJJyrB5wCghakISjJCr99RiM7Beteqpk4tm6cjaSBYvOwnJHr4b3MkInCV6tPAKeSXDvetYClSgLljU13WWsv4m6GGPakBZ0WbVMCFB-itZ2prFXNZ6rK-cIaOGg8ZvJyUlYwCoWIndVOUmHCbAi43NHT0RQlJ_qcrsHDhAv6zZAnBxwdD4ZJno4JdrsJFc_pyjMne0HG7i85OIPrkgoaTRHBuQZAEOHYco5uNd06NejxxgQTLAjAg';
+        store.gifts.push({
+          id: 'gift-' + Date.now(),
+          name: name,
+          price: price,
+          inStock: true,
+          enabled: true,
+          description: name,
+          image: img
+        });
+        document.getElementById('add-gift-form').reset();
+        saveStore('گیفت جدید اضافه شد');
+        renderGiftsAdmin();
+      });
+
+      // Config Form
+      function initConfigForm() {
+        document.getElementById('adm-config-enabled').checked = !!store.config.enabled;
+        document.getElementById('adm-config-price').value = store.config.pricePerGb;
+        document.getElementById('adm-config-min').value = store.config.minGb;
+        document.getElementById('adm-config-desc').value = store.config.description;
+      }
+
+      document.getElementById('config-admin-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        store.config.enabled = document.getElementById('adm-config-enabled').checked;
+        store.config.pricePerGb = Math.max(1, parseInt(document.getElementById('adm-config-price').value, 10) || 4000);
+        store.config.minGb = Math.max(1, parseInt(document.getElementById('adm-config-min').value, 10) || 10);
+        store.config.description = document.getElementById('adm-config-desc').value.trim();
+        saveStore('تنظیمات کانفیگ ذخیره شد');
+      });
+
+      let activeOrderFilter = 'all';
+      let activeOrderSearch = '';
+
+      document.getElementById('adm-receipt-modal-close').addEventListener('click', function () {
+        document.getElementById('adm-receipt-modal').hidden = true;
+      });
+      document.getElementById('adm-receipt-modal').addEventListener('click', function (e) {
+        if (e.target === this) this.hidden = true;
+      });
+
+      const orderSearchInput = document.getElementById('adm-order-search');
+      if (orderSearchInput) {
+        orderSearchInput.addEventListener('input', function () {
+          activeOrderSearch = orderSearchInput.value.trim().toLowerCase();
+          renderOrdersAdmin();
+        });
+      }
+
+      document.querySelectorAll('#adm-order-filters [data-ord-filter]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeOrderFilter = btn.getAttribute('data-ord-filter');
+          document.querySelectorAll('#adm-order-filters [data-ord-filter]').forEach(function (b) {
+            const isActive = b.getAttribute('data-ord-filter') === activeOrderFilter;
+            b.className = isActive
+              ? 'px-3.5 py-1.5 rounded-full bg-primary text-on-primary text-label-md'
+              : 'px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface-variant hover:border-primary';
+          });
+          renderOrdersAdmin();
+        });
+      });
+
+      // Orders
+      function renderOrdersAdmin() {
+        const list = document.getElementById('adm-orders-list');
+        const allOrders = safeRead(ORDERS_KEY, []);
+        const filtered = [];
+        allOrders.forEach(function (ord, idx) {
+          const st = ord.status === 'تکمیل‌شده' ? 'تکمیل شده' : ord.status;
+          const matchFilter = activeOrderFilter === 'all' || st === activeOrderFilter;
+          const haystack = ((ord.id || '') + ' ' + (ord.customerName || '') + ' ' + (ord.telegramId || '')).toLowerCase();
+          const matchSearch = !activeOrderSearch || haystack.indexOf(activeOrderSearch) !== -1;
+          if (matchFilter && matchSearch) {
+            filtered.push({ ord: ord, idx: idx });
+          }
+        });
+
+        if (allOrders.length === 0) {
+          list.innerHTML = '<div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-xl text-center text-on-surface-variant">هنوز سفارشی ثبت نشده است.</div>';
+          return;
+        }
+        if (filtered.length === 0) {
+          list.innerHTML = '<div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-xl text-center text-on-surface-variant">سفارشی با این فیلتر یا جستجو پیدا نشد.</div>';
+          return;
+        }
+        list.innerHTML = '';
+        filtered.forEach(function (entry) {
+          const ord = entry.ord;
+          const idx = entry.idx;
+          const card = document.createElement('div');
+          card.className = 'bg-surface-container border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md';
+          const itemsHtml = (ord.items || []).map(function (it) {
+            return '<li class="flex justify-between text-body-sm text-on-surface-variant"><span>' + it.name + ' (' + formatFaNum(it.quantity) + ' ' + it.unitLabel + ')</span><span class="tabular-nums text-on-surface">' + formatToman(it.unitPrice * it.quantity) + '</span></li>';
+          }).join('');
+
+          const receiptHtml = ord.paymentReceiptImage
+            ? '<div class="flex items-center justify-between gap-gutter-sm bg-surface-container-low rounded p-gutter-sm border border-outline-variant"><div class="flex items-center gap-gutter-sm"><img src="' + ord.paymentReceiptImage + '" alt="فیش واریزی" class="w-16 h-16 rounded object-cover border border-outline-variant"><span class="text-body-sm text-success">تصویر فیش واریزی پیوست شده است</span></div><button type="button" data-zoom-receipt="' + idx + '" class="px-3 py-1.5 rounded bg-surface-container border border-outline-variant text-label-sm text-primary hover:border-primary">بزرگ‌نمایی رسید</button></div>'
+            : '';
+
+          const cancelBannerHtml = ord.cancelReason
+            ? '<div class="bg-error-container text-on-error-container border border-error/40 rounded-lg p-gutter-sm flex items-start gap-gutter-xs text-body-sm"><span class="material-symbols-outlined text-title-sm shrink-0 mt-0.5" aria-hidden="true">report</span><div><strong>علت لغو / مشکل ثبت‌شده: </strong><span>' + ord.cancelReason + '</span></div></div>'
+            : '';
+
+          const isDone = ord.status === 'تکمیل شده' || ord.status === 'تکمیل‌شده';
+          const quickApproveBtn = (!isDone && ord.status !== 'لغو شده')
+            ? '<button type="button" data-quick-complete="' + idx + '" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded bg-surface-container-high border border-success/50 text-label-sm text-success hover:border-success"><span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span><span>تکمیل سفارش</span></button>'
+            : '';
+
+          card.innerHTML =
+            '<div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">' +
+              '<div class="flex items-center gap-gutter-sm">' +
+                '<span class="font-mono text-mono-md text-primary">' + ord.id + '</span>' +
+                '<span class="text-body-sm text-on-surface-variant">' + ord.createdAt + '</span>' +
+              '</div>' +
+              '<div class="flex flex-wrap items-center gap-gutter-sm">' +
+                '<select data-ord-status="' + idx + '" class="bg-surface-container-lowest border border-outline-variant rounded px-3 py-1.5 text-label-md text-on-surface">' +
+                  '<option value="جدید" ' + (ord.status === 'جدید' ? 'selected' : '') + '>جدید</option>' +
+                  '<option value="در انتظار تایید رسید" ' + (ord.status === 'در انتظار تایید رسید' ? 'selected' : '') + '>در انتظار تایید رسید</option>' +
+                  '<option value="در حال بررسی" ' + (ord.status === 'در حال بررسی' ? 'selected' : '') + '>در حال بررسی</option>' +
+                  '<option value="در حال انجام" ' + (ord.status === 'در حال انجام' ? 'selected' : '') + '>در حال انجام</option>' +
+                  '<option value="تکمیل شده" ' + (isDone ? 'selected' : '') + '>تکمیل شده</option>' +
+                  '<option value="لغو شده" ' + (ord.status === 'لغو شده' ? 'selected' : '') + '>لغو شده</option>' +
+                '</select>' +
+                quickApproveBtn +
+                '<button type="button" data-cancel-open="' + idx + '" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded bg-surface-container-high border border-outline-variant text-label-sm text-error hover:border-error">' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">cancel</span>' +
+                  '<span>ثبت مشکل و لغو</span>' +
+                '</button>' +
+                '<button type="button" data-del-ord="' + idx + '" aria-label="حذف سفارش" class="text-on-surface-variant hover:text-error p-1"><span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span></button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm text-body-sm">' +
+              '<div><span class="text-on-surface-variant">مشتری: </span><span class="text-on-surface">' + ord.customerName + '</span></div>' +
+              '<div class="flex items-center gap-1.5"><span class="text-on-surface-variant">تلگرام: </span><span class="font-mono text-primary" dir="ltr">' + ord.telegramId + '</span><button type="button" data-copy-tg="' + (ord.telegramId || '') + '" title="کپی آیدی تلگرام" class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span></button></div>' +
+              '<div><span class="text-on-surface-variant">مبلغ کل: </span><span class="font-headline text-primary tabular-nums">' + formatToman(ord.total) + '</span></div>' +
+            '</div>' +
+            (ord.paymentMethod || ord.discountCode || ord.loyaltyDiscount ? '<div class="flex flex-wrap gap-gutter-md text-body-sm text-on-surface-variant">' + (ord.paymentMethod ? '<span>پرداخت: <strong class="text-on-surface">' + ord.paymentMethod + '</strong>' + (ord.paymentRef ? ' (' + ord.paymentRef + ')' : '') + '</span>' : '') + (ord.discountCode ? '<span class="text-success">کد تخفیف: ' + ord.discountCode + '</span>' : '') + (ord.loyaltyDiscount ? '<span class="text-success">تخفیف وفاداری: −' + formatToman(ord.loyaltyDiscount) + '</span>' : '') + '</div>' : '') +
+            cancelBannerHtml +
+            '<div data-cancel-box="' + idx + '" hidden class="bg-surface-container-low border border-error/50 rounded-lg p-gutter-md flex flex-col gap-gutter-sm">' +
+              '<span class="text-label-md text-error">ثبت مشکل و لغو سفارش ' + ord.id + '</span>' +
+              '<div class="flex flex-wrap gap-1.5">' +
+                '<button type="button" data-cancel-preset="' + idx + '" data-reason="عدم تطابق یا ناخوانا بودن رسید پرداخت" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:border-primary hover:text-on-surface">عدم تطابق رسید</button>' +
+                '<button type="button" data-cancel-preset="' + idx + '" data-reason="آیدی تلگرام نامعتبر یا بسته بودن دریافت پیام" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:border-primary hover:text-on-surface">آیدی تلگرام نامعتبر</button>' +
+                '<button type="button" data-cancel-preset="' + idx + '" data-reason="اختلال موقت یا عدم موجودی سرویس درخواستی" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:border-primary hover:text-on-surface">عدم موجودی سرویس</button>' +
+              '</div>' +
+              '<input type="text" data-cancel-input="' + idx + '" value="' + (ord.cancelReason || '') + '" placeholder="توضیح مشکل یا علت لغو سفارش را بنویسید..." class="w-full bg-surface-container-lowest border border-outline-variant rounded px-3 py-2 text-body-sm text-on-surface focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">' +
+              '<div class="flex items-center justify-end gap-gutter-sm">' +
+                '<button type="button" data-cancel-close="' + idx + '" class="px-3 py-1.5 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:border-primary">انصراف</button>' +
+                '<button type="button" data-cancel-confirm="' + idx + '" class="px-4 py-1.5 rounded bg-error-container text-on-error-container border border-error text-label-sm hover:opacity-90">ثبت مشکل و کنسل کردن سفارش</button>' +
+              '</div>' +
+            '</div>' +
+            receiptHtml +
+            '<ul class="flex flex-col gap-1 bg-surface-container-low rounded p-gutter-sm">' + itemsHtml + '</ul>';
+          list.appendChild(card);
+        });
+
+        list.querySelectorAll('[data-ord-status]').forEach(function (sel) {
+          sel.addEventListener('change', function () {
+            const idx = parseInt(sel.getAttribute('data-ord-status'), 10);
+            const orders = safeRead(ORDERS_KEY, []);
+            if (!orders[idx]) return;
+            orders[idx].status = sel.value;
+            safeWrite(ORDERS_KEY, orders);
+            const sentSms = notifyCustomerOrderStatus(orders[idx]);
+            renderOrdersAdmin();
+            refreshDashboard();
+            showToast(sentSms ? 'وضعیت سفارش تغییر کرد و پیامک به مشتری ارسال شد' : 'وضعیت سفارش تغییر کرد');
+          });
+        });
+
+        list.querySelectorAll('[data-quick-complete]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(btn.getAttribute('data-quick-complete'), 10);
+            const orders = safeRead(ORDERS_KEY, []);
+            if (orders[idx]) {
+              orders[idx].status = 'تکمیل شده';
+              safeWrite(ORDERS_KEY, orders);
+              const sentSms = notifyCustomerOrderStatus(orders[idx]);
+              renderOrdersAdmin();
+              refreshDashboard();
+              showToast(sentSms ? 'سفارش تکمیل شد و پیامک تحویل به مشتری ارسال شد' : 'سفارش با موفقیت تکمیل شد');
+            }
+          });
+        });
+
+        list.querySelectorAll('[data-copy-tg]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const tg = btn.getAttribute('data-copy-tg');
+            if (tg && navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(tg).then(function () {
+                showToast('آیدی تلگرام کپی شد: ' + tg);
+              });
+            }
+          });
+        });
+
+        list.querySelectorAll('[data-zoom-receipt]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(btn.getAttribute('data-zoom-receipt'), 10);
+            const orders = safeRead(ORDERS_KEY, []);
+            if (orders[idx] && orders[idx].paymentReceiptImage) {
+              document.getElementById('adm-receipt-modal-img').src = orders[idx].paymentReceiptImage;
+              document.getElementById('adm-receipt-modal').hidden = false;
+            }
+          });
+        });
+
+        list.querySelectorAll('[data-cancel-open]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = btn.getAttribute('data-cancel-open');
+            const box = list.querySelector('[data-cancel-box="' + idx + '"]');
+            if (box) box.hidden = !box.hidden;
+          });
+        });
+
+        list.querySelectorAll('[data-cancel-close]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = btn.getAttribute('data-cancel-close');
+            const box = list.querySelector('[data-cancel-box="' + idx + '"]');
+            if (box) box.hidden = true;
+          });
+        });
+
+        list.querySelectorAll('[data-cancel-preset]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = btn.getAttribute('data-cancel-preset');
+            const inp = list.querySelector('[data-cancel-input="' + idx + '"]');
+            if (inp) inp.value = btn.getAttribute('data-reason') || '';
+          });
+        });
+
+        list.querySelectorAll('[data-cancel-confirm]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(btn.getAttribute('data-cancel-confirm'), 10);
+            const inp = list.querySelector('[data-cancel-input="' + idx + '"]');
+            const reason = inp ? inp.value.trim() : '';
+            if (!reason) {
+              showToast('لطفاً علت لغو یا مشکل سفارش را وارد کنید');
+              return;
+            }
+            const orders = safeRead(ORDERS_KEY, []);
+            if (orders[idx]) {
+              orders[idx].status = 'لغو شده';
+              orders[idx].cancelReason = reason;
+              safeWrite(ORDERS_KEY, orders);
+              const sentSms = notifyCustomerOrderStatus(orders[idx]);
+              renderOrdersAdmin();
+              refreshDashboard();
+              showToast(sentSms ? 'مشکل ثبت شد، سفارش لغو گردید و به مشتری پیامک شد' : 'مشکل ثبت شد و سفارش لغو گردید');
+            }
+          });
+        });
+
+        list.querySelectorAll('[data-del-ord]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = parseInt(btn.getAttribute('data-del-ord'), 10);
+            const orders = safeRead(ORDERS_KEY, []);
+            orders.splice(idx, 1);
+            safeWrite(ORDERS_KEY, orders);
+            renderOrdersAdmin();
+            refreshDashboard();
+            showToast('سفارش حذف شد');
+          });
+        });
+      }
+
+      // Content & Security
+      function initContentForm() {
+        const sc = store.siteContent;
+        if (sc.supportTelegram === '@velza_support') {
+          sc.supportTelegram = '@velza_order';
+          safeWrite(STORE_KEY, store);
+        }
+        document.getElementById('adm-hero-title').value = sc.heroTitle;
+        document.getElementById('adm-hero-subtitle').value = sc.heroSubtitle;
+        document.getElementById('adm-about-text').value = sc.aboutText;
+        document.getElementById('adm-support-tg').value = sc.supportTelegram;
+        document.getElementById('adm-footer-copy').value = sc.footerCopyright;
+        document.getElementById('adm-support-text').value = sc.supportText;
+        document.getElementById('adm-season-theme').value = store.seasonTheme || 'winter';
+        document.getElementById('adm-season-intensity').value = store.seasonIntensity || 'medium';
+        document.getElementById('adm-season-speed').value = store.seasonSpeed || 'normal';
+
+        if (!window.__velzaSeasonPreviewBound) {
+          window.__velzaSeasonPreviewBound = true;
+          let previewRaf = 0;
+
+          function runSeasonPreview() {
+            if (previewRaf) {
+              window.cancelAnimationFrame(previewRaf);
+              previewRaf = 0;
+            }
+            const season = document.getElementById('adm-season-theme').value || 'winter';
+            const intensity = document.getElementById('adm-season-intensity').value || 'medium';
+            const speed = document.getElementById('adm-season-speed').value || 'normal';
+
+            const meta = {
+              winter: { icon: 'ac_unit', label: 'نسخه زمستانی ولزا مارکت', title: 'زمستان' },
+              spring: { icon: 'local_florist', label: 'نسخه بهاری ولزا مارکت', title: 'بهار' },
+              summer: { icon: 'wb_sunny', label: 'نسخه تابستانی ولزا مارکت', title: 'تابستان' },
+              autumn: { icon: 'eco', label: 'نسخه پاییزی ولزا مارکت', title: 'پاییز' },
+              none: { icon: 'auto_awesome', label: 'حالت کلاسیک بدون افکت', title: 'بدون افکت' }
+            }[season] || { icon: 'ac_unit', label: 'نسخه زمستانی ولزا مارکت', title: 'زمستان' };
+
+            const intensityText = intensity === 'low' ? 'شدت ملایم' : intensity === 'high' ? 'شدت پرتراکم' : 'شدت متعادل';
+            const speedText = speed === 'slow' ? 'سرعت آرام' : speed === 'fast' ? 'سرعت تند' : 'سرعت استاندارد';
+
+            const iconEl = document.getElementById('adm-season-preview-icon');
+            const labelEl = document.getElementById('adm-season-preview-label');
+            const metaEl = document.getElementById('adm-season-preview-meta');
+            if (iconEl) iconEl.textContent = meta.icon;
+            if (labelEl) labelEl.textContent = meta.label;
+            if (metaEl) metaEl.textContent = season === 'none' ? 'بدون ذرات پس‌زمینه • ظاهر مینیمال کلاسیک' : (meta.title + ' • ' + intensityText + ' • ' + speedText);
+
+            const canvas = document.getElementById('adm-season-preview-canvas');
+            if (!canvas || !canvas.getContext) return;
+            const ctx = canvas.getContext('2d');
+            const rect = canvas.parentElement ? canvas.parentElement.getBoundingClientRect() : { width: 600, height: 120 };
+            const w = canvas.width = Math.max(280, Math.round(rect.width || 600));
+            const h = canvas.height = Math.max(120, Math.round(rect.height || 120));
+            ctx.clearRect(0, 0, w, h);
+            if (season === 'none') return;
+
+            const densityMul = intensity === 'low' ? 0.55 : intensity === 'high' ? 1.75 : 1;
+            const alphaMul = intensity === 'low' ? 0.78 : intensity === 'high' ? 1.2 : 1;
+            const speedMul = speed === 'slow' ? 0.6 : speed === 'fast' ? 1.65 : 1;
+            const count = Math.round(28 * densityMul);
+            const particles = [];
+
+            function makeP(edge) {
+              const isSummer = season === 'summer';
+              return {
+                x: Math.random() * w,
+                y: edge ? (isSummer ? h + 10 : -10) : Math.random() * h,
+                r: season === 'autumn' ? (2.4 + Math.random() * 2.5) : season === 'spring' ? (1.8 + Math.random() * 2.2) : (0.9 + Math.random() * 1.9),
+                vy: (isSummer ? -(0.25 + Math.random() * 0.55) : (0.35 + Math.random() * 0.8)) * speedMul,
+                vx: (season === 'autumn' ? (0.25 + Math.random() * 0.45) : (Math.random() - 0.5) * 0.35) * speedMul,
+                alpha: Math.min(0.85, (0.24 + Math.random() * 0.42) * alphaMul),
+                phase: Math.random() * Math.PI * 2,
+                rot: Math.random() * Math.PI * 2,
+                vRot: (Math.random() - 0.5) * 0.03 * speedMul
+              };
+            }
+
+            for (let i = 0; i < count; i++) particles.push(makeP(false));
+
+            function drawP(p) {
+              ctx.save();
+              ctx.translate(p.x, p.y);
+              if (season === 'spring') {
+                ctx.rotate(p.rot);
+                ctx.beginPath();
+                ctx.ellipse(0, 0, p.r * 1.4, p.r * 0.75, 0, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(245, 245, 247, ' + p.alpha.toFixed(2) + ')';
+                ctx.fill();
+              } else if (season === 'autumn') {
+                ctx.rotate(p.rot);
+                ctx.beginPath();
+                ctx.moveTo(0, -p.r * 1.3);
+                ctx.quadraticCurveTo(p.r * 1.2, 0, 0, p.r * 1.3);
+                ctx.quadraticCurveTo(-p.r * 1.2, 0, 0, -p.r * 1.3);
+                ctx.fillStyle = 'rgba(212, 212, 216, ' + p.alpha.toFixed(2) + ')';
+                ctx.fill();
+              } else if (season === 'summer') {
+                const pulse = 0.7 + 0.3 * Math.sin(p.phase * 2);
+                ctx.beginPath();
+                ctx.arc(0, 0, p.r * pulse, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(255, 255, 255, ' + (p.alpha * pulse).toFixed(2) + ')';
+                ctx.fill();
+              } else {
+                ctx.beginPath();
+                ctx.arc(0, 0, p.r, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(255, 255, 255, ' + p.alpha.toFixed(2) + ')';
+                ctx.fill();
+              }
+              ctx.restore();
+            }
+
+            const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (prefersReduced) {
+              for (let i = 0; i < particles.length; i++) drawP(particles[i]);
+              return;
+            }
+
+            function tickPreview() {
+              ctx.clearRect(0, 0, w, h);
+              for (let i = 0; i < particles.length; i++) {
+                const p = particles[i];
+                p.phase += 0.015;
+                p.rot += p.vRot;
+                p.y += p.vy;
+                p.x += p.vx + Math.sin(p.phase) * 0.25;
+                if ((season === 'summer' && p.y < -10) || (season !== 'summer' && p.y > h + 10)) {
+                  particles[i] = makeP(true);
+                } else if (p.x > w + 10) {
+                  p.x = -10;
+                } else if (p.x < -10) {
+                  p.x = w + 10;
+                }
+                drawP(particles[i]);
+              }
+              previewRaf = window.requestAnimationFrame(tickPreview);
+            }
+            previewRaf = window.requestAnimationFrame(tickPreview);
+          }
+
+          ['adm-season-theme', 'adm-season-intensity', 'adm-season-speed'].forEach(function (id) {
+            const el = document.getElementById(id);
+            if (el) el.addEventListener('change', runSeasonPreview);
+          });
+          window.__velzaRunSeasonPreview = runSeasonPreview;
+        }
+        if (window.__velzaRunSeasonPreview) window.__velzaRunSeasonPreview();
+
+        if (!store.payment) {
+          store.payment = JSON.parse(JSON.stringify(DEFAULT_STORE.payment));
+        }
+        document.getElementById('adm-card-number').value = store.payment.cardNumber || '';
+        document.getElementById('adm-card-owner').value = store.payment.cardOwner || '';
+        document.getElementById('adm-gateway-enabled').checked = !!store.payment.gatewayEnabled;
+        document.getElementById('adm-gateway-name').value = store.payment.gatewayName || '';
+        document.getElementById('adm-gateway-url').value = store.payment.gatewayUrl || '';
+        document.getElementById('adm-digipay-enabled').checked = !!store.payment.digipayEnabled;
+        document.getElementById('adm-digipay-url').value = store.payment.digipayUrl || DEFAULT_STORE.payment.digipayUrl;
+        document.getElementById('adm-snapppay-enabled').checked = !!store.payment.snapppayEnabled;
+        document.getElementById('adm-snapppay-url').value = store.payment.snapppayUrl || DEFAULT_STORE.payment.snapppayUrl;
+        document.getElementById('adm-installment-fee').value = store.payment.installmentFeePercent !== undefined ? store.payment.installmentFeePercent : 15;
+
+        if (!store.smsNotify) {
+          store.smsNotify = JSON.parse(JSON.stringify(DEFAULT_STORE.smsNotify));
+        }
+        document.getElementById('adm-sms-admin-enabled').checked = store.smsNotify.adminEnabled !== false;
+        document.getElementById('adm-sms-customer-enabled').checked = store.smsNotify.customerEnabled !== false;
+        document.getElementById('adm-sms-sender').value = store.smsNotify.senderLine || '30005088';
+
+        if (!store.smsAuth) {
+          store.smsAuth = JSON.parse(JSON.stringify(DEFAULT_STORE.smsAuth));
+        }
+        document.getElementById('adm-sms-phone').value = store.smsAuth.adminPhone || DEFAULT_STORE.smsAuth.adminPhone;
+        document.getElementById('adm-sms-api-url').value = store.smsAuth.apiUrl || '';
+        document.getElementById('adm-sms-api-key').value = store.smsAuth.apiKey || '';
+
+        renderCouponsAdmin();
+        renderSmsLogAdmin();
+      }
+
+      function dispatchOrderSms(receptor, isAdmin, eventLabel, messageText) {
+        if (!receptor) return false;
+        const smsAuth = store.smsAuth || {};
+        const smsNotify = store.smsNotify || {};
+        if (smsAuth.apiUrl) {
+          fetch(smsAuth.apiUrl, {
+            method: 'POST',
+            headers: Object.assign(
+              { 'Content-Type': 'application/json' },
+              smsAuth.apiKey ? { 'Authorization': 'Bearer ' + smsAuth.apiKey } : {}
+            ),
+            body: JSON.stringify({
+              receptor: receptor,
+              sender: smsNotify.senderLine || '30005088',
+              message: messageText
+            })
+          }).catch(function () {});
+        }
+        const logs = safeRead('velza_market_sms_log_v1', []);
+        const masked = isAdmin ? (receptor.slice(0, 4) + '***' + receptor.slice(-4)) : receptor;
+        logs.unshift({
+          id: 'SMS-' + Date.now(),
+          role: isAdmin ? 'مدیر' : 'مشتری',
+          receptor: masked,
+          event: eventLabel,
+          message: messageText,
+          createdAt: new Date().toLocaleString('fa-IR')
+        });
+        safeWrite('velza_market_sms_log_v1', logs.slice(0, 50));
+        renderSmsLogAdmin();
+        return true;
+      }
+
+      function notifyCustomerOrderStatus(ord) {
+        if (!ord || !ord.phone) return false;
+        const smsNotify = store.smsNotify || DEFAULT_STORE.smsNotify;
+        if (smsNotify.customerEnabled === false) return false;
+        const status = ord.status || 'در حال بررسی';
+        let msg = 'مشتری گرامی ' + (ord.customerName || '') + '، وضعیت سفارش ' + ord.id + ' به «' + status + '» تغییر یافت.';
+        if (status === 'تکمیل شده' || status === 'تکمیل‌شده') {
+          msg = 'مشتری گرامی ' + (ord.customerName || '') + '، سفارش ' + ord.id + ' با موفقیت تکمیل و تحویل داده شد. از خرید شما سپاسگزاریم.';
+        } else if (status === 'در حال انجام') {
+          msg = 'مشتری گرامی ' + (ord.customerName || '') + '، سفارش ' + ord.id + ' تایید شد و هم‌اکنون در حال انجام است.';
+        } else if (status === 'لغو شده') {
+          msg = 'مشتری گرامی ' + (ord.customerName || '') + '، سفارش ' + ord.id + ' لغو شد' + (ord.cancelReason ? ' (علت: ' + ord.cancelReason + ')' : '') + '.';
+        }
+        return dispatchOrderSms(ord.phone, false, status + ' (' + ord.id + ')', msg);
+      }
+
+      function renderSmsLogAdmin() {
+        const list = document.getElementById('adm-sms-log-list');
+        if (!list) return;
+        const logs = safeRead('velza_market_sms_log_v1', []);
+        list.innerHTML = '';
+        if (!logs.length) {
+          list.innerHTML = '<span class="text-body-sm text-on-surface-variant p-1">هنوز پیامکی ثبت نشده است.</span>';
+          return;
+        }
+        logs.slice(0, 12).forEach(function (item) {
+          const row = document.createElement('div');
+          row.className = 'flex flex-col gap-1 bg-surface-container border border-outline-variant rounded px-gutter-sm py-2 text-body-sm';
+          row.innerHTML =
+            '<div class="flex flex-wrap items-center justify-between gap-2">' +
+              '<span class="font-label text-label-sm text-primary">' + (item.role || 'پیامک') + ' • <span class="font-mono" dir="ltr">' + (item.receptor || '') + '</span></span>' +
+              '<span class="text-label-sm text-on-surface-variant">' + (item.event || '') + ' — ' + (item.createdAt || '') + '</span>' +
+            '</div>' +
+            '<p class="text-body-sm text-on-surface-variant">' + (item.message || '') + '</p>';
+          list.appendChild(row);
+        });
+      }
+
+      function renderCouponsAdmin() {
+        if (!Array.isArray(store.coupons)) {
+          store.coupons = JSON.parse(JSON.stringify(DEFAULT_STORE.coupons));
+        }
+        const list = document.getElementById('adm-coupons-list');
+        if (!list) return;
+        list.innerHTML = '';
+        store.coupons.forEach(function (cp, idx) {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-gutter-sm bg-surface-container-low border border-outline-variant rounded px-gutter-md py-2';
+          const valText = cp.type === 'percent' ? (formatFaNum(cp.value) + '٪') : formatToman(cp.value);
+          row.innerHTML =
+            '<div class="flex items-center gap-gutter-sm">' +
+              '<span class="font-mono text-title-md text-primary">' + cp.code + '</span>' +
+              '<span class="text-body-sm text-on-surface-variant tabular-nums">(' + valText + ')</span>' +
+            '</div>' +
+            '<div class="flex items-center gap-gutter-sm">' +
+              '<label class="inline-flex items-center gap-1 text-body-sm text-on-surface cursor-pointer"><input type="checkbox" data-cp-toggle="' + idx + '" ' + (cp.enabled ? 'checked' : '') + ' class="accent-primary"> فعال</label>' +
+              '<button type="button" data-cp-del="' + idx + '" aria-label="حذف کد" class="text-on-surface-variant hover:text-error p-1"><span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span></button>' +
+            '</div>';
+          list.appendChild(row);
+        });
+
+        list.querySelectorAll('[data-cp-toggle]').forEach(function (cb) {
+          cb.addEventListener('change', function () {
+            const i = parseInt(cb.getAttribute('data-cp-toggle'), 10);
+            store.coupons[i].enabled = cb.checked;
+            saveStore('وضعیت کد تخفیف به‌روزرسانی شد');
+          });
+        });
+
+        list.querySelectorAll('[data-cp-del]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const i = parseInt(btn.getAttribute('data-cp-del'), 10);
+            store.coupons.splice(i, 1);
+            saveStore('کد تخفیف حذف شد');
+            renderCouponsAdmin();
+          });
+        });
+      }
+
+      document.getElementById('add-coupon-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const code = document.getElementById('adm-new-coupon-code').value.trim().toUpperCase();
+        const type = document.getElementById('adm-new-coupon-type').value;
+        const val = parseInt(document.getElementById('adm-new-coupon-value').value, 10) || 0;
+        if (!code || val <= 0) return;
+        if (!Array.isArray(store.coupons)) store.coupons = [];
+        store.coupons.push({ code: code, type: type, value: val, enabled: true });
+        document.getElementById('adm-new-coupon-code').value = '';
+        document.getElementById('adm-new-coupon-value').value = '';
+        saveStore('کد تخفیف جدید اضافه شد');
+        renderCouponsAdmin();
+      });
+
+      document.getElementById('adm-sms-test-btn').addEventListener('click', function () {
+        const targetPhone = (document.getElementById('adm-sms-phone').value.trim() || DEFAULT_STORE.smsAuth.adminPhone);
+        const testMsg = 'پیامک تست از پنل مدیریت VELZA MARKET — اطلاع‌رسانی پیامکی سفارش‌های جدید فعال است.';
+        dispatchOrderSms(targetPhone, true, 'تست اتصال پیامک مدیر', testMsg);
+        showToast(store.smsAuth && store.smsAuth.apiUrl
+          ? 'پیامک تست به شماره ثبت‌شده مدیر ارسال و در گزارش ثبت شد'
+          : 'پیامک تست در گزارش ثبت شد (برای ارسال مخابراتی، آدرس API پنل پیامک را وارد کنید)');
+      });
+
+      document.getElementById('content-admin-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        store.siteContent.heroTitle = document.getElementById('adm-hero-title').value.trim();
+        store.siteContent.heroSubtitle = document.getElementById('adm-hero-subtitle').value.trim();
+        store.siteContent.aboutText = document.getElementById('adm-about-text').value.trim();
+        store.siteContent.supportTelegram = document.getElementById('adm-support-tg').value.trim();
+        store.siteContent.footerCopyright = document.getElementById('adm-footer-copy').value.trim();
+        store.siteContent.supportText = document.getElementById('adm-support-text').value.trim();
+        store.seasonTheme = document.getElementById('adm-season-theme').value || 'winter';
+        store.seasonIntensity = document.getElementById('adm-season-intensity').value || 'medium';
+        store.seasonSpeed = document.getElementById('adm-season-speed').value || 'normal';
+
+        store.payment = {
+          cardNumber: document.getElementById('adm-card-number').value.trim(),
+          cardOwner: document.getElementById('adm-card-owner').value.trim(),
+          gatewayEnabled: document.getElementById('adm-gateway-enabled').checked,
+          gatewayName: document.getElementById('adm-gateway-name').value.trim() || 'درگاه پرداخت آنلاین',
+          gatewayUrl: document.getElementById('adm-gateway-url').value.trim(),
+          digipayEnabled: document.getElementById('adm-digipay-enabled').checked,
+          digipayUrl: document.getElementById('adm-digipay-url').value.trim() || DEFAULT_STORE.payment.digipayUrl,
+          snapppayEnabled: document.getElementById('adm-snapppay-enabled').checked,
+          snapppayUrl: document.getElementById('adm-snapppay-url').value.trim() || DEFAULT_STORE.payment.snapppayUrl,
+          installmentFeePercent: Math.max(0, Math.min(100, parseFloat(document.getElementById('adm-installment-fee').value) || 15))
+        };
+
+        store.smsNotify = {
+          adminEnabled: document.getElementById('adm-sms-admin-enabled').checked,
+          customerEnabled: document.getElementById('adm-sms-customer-enabled').checked,
+          senderLine: document.getElementById('adm-sms-sender').value.trim() || '30005088'
+        };
+
+        store.smsAuth = {
+          adminPhone: document.getElementById('adm-sms-phone').value.trim() || DEFAULT_STORE.smsAuth.adminPhone,
+          apiUrl: document.getElementById('adm-sms-api-url').value.trim(),
+          apiKey: document.getElementById('adm-sms-api-key').value.trim()
+        };
+
+        const newPass = document.getElementById('adm-new-password').value.trim();
+        if (newPass) {
+          safeWrite(AUTH_PASS_KEY, newPass);
+          document.getElementById('adm-new-password').value = '';
+        }
+        saveStore('محتوای سایت و تنظیمات پرداخت ذخیره شد');
+      });
+
+      document.getElementById('reset-defaults-btn').addEventListener('click', function () {
+        store = JSON.parse(JSON.stringify(DEFAULT_STORE));
+        saveStore('اطلاعات فروشگاه به مقادیر اولیه بازگردانی شد');
+        initAdminUI();
+      });
+
+      function initAdminUI() {
+        refreshDashboard();
+        initStarsForm();
+        renderPremiumAdmin();
+        renderGiftsAdmin();
+        initConfigForm();
+        renderOrdersAdmin();
+        initContentForm();
+      }
+
+      checkAuth();
+    })();
+  </script>
+
+
+</body></html>

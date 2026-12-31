@@ -1,0 +1,1709 @@
+<!-- ========================================================================= -->
+<!-- [VELZA-HTML-01] VELZA-01-Storefront.html -->
+<!-- صفحه: فروشگاه اصلی (Storefront) -->
+<!-- توضیح: صفحه اصلی فروشگاه تخصصی محصولات دیجیتال تلگرام شامل استارز، پریمیوم، گیفت و سرویس اختصاصی -->
+<!-- نشانه GitHub: فایل HTML مستقل و آماده آپلود مستقیم در گیت‌هاب -->
+<!-- ========================================================================= -->
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="velza-page-id" content="VELZA-HTML-01">
+  <meta name="velza-page-name" content="فروشگاه اصلی (Storefront)">
+  <meta name="velza-github-export" content="standalone-html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELZA MARKET | فروشگاه تخصصی محصولات دیجیتال تلگرام</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="227efe9548ce05a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#0A0A0C',
+        'primary-container': '#E5E5EA',
+        'on-primary-container': '#0A0A0C',
+        'secondary': '#D1D1D6',
+        'on-secondary': '#141416',
+        'secondary-container': '#2C2C2E',
+        'on-secondary-container': '#F5F5F7',
+        'tertiary': '#A1A1A6',
+        'on-tertiary': '#0A0A0C',
+        'tertiary-container': '#242428',
+        'on-tertiary-container': '#F5F5F7',
+        'background': '#09090B',
+        'on-background': '#F5F5F7',
+        'surface': '#09090B',
+        'surface-dim': '#070709',
+        'surface-bright': '#27272A',
+        'surface-container-lowest': '#050507',
+        'surface-container-low': '#111114',
+        'surface-container': '#16161A',
+        'surface-container-high': '#1E1E22',
+        'surface-container-highest': '#27272C',
+        'on-surface': '#F5F5F7',
+        'on-surface-variant': '#A1A1A6',
+        'outline': '#636366',
+        'outline-variant': '#2C2C2E',
+        'success': '#E5E5EA',
+        'on-success': '#0A0A0C',
+        'warning': '#D4D4D8',
+        'on-warning': '#18181B',
+        'error': '#FCA5A5',
+        'on-error': '#450A0A',
+        'error-container': '#7F1D1D',
+        'on-error-container': '#FEE2E2',
+        'inverse-surface': '#F5F5F7',
+        'inverse-on-surface': '#111114',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+    @keyframes velza-orbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes velza-orbit-rev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes velza-float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .velza-orbit-ring {
+      animation: velza-orbit 26s linear infinite;
+    }
+    .velza-orbit-ring-rev {
+      animation: velza-orbit-rev 18s linear infinite;
+    }
+    .velza-logo-float {
+      animation: velza-float 5.5s ease-in-out infinite;
+    }
+    .apple-reveal {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      transition: opacity 750ms cubic-bezier(0.22, 1, 0.36, 1), transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .apple-reveal.apple-reveal-armed {
+      opacity: 0;
+      transform: translateY(36px) scale(0.985);
+    }
+    .apple-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .velza-orbit-ring, .velza-orbit-ring-rev, .velza-logo-float {
+        animation: none !important;
+      }
+      .apple-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <!-- Full-page 3D White Lines Background -->
+  <canvas id="velza-3d-bg" class="fixed inset-0 w-full h-full pointer-events-none z-0" aria-hidden="true"></canvas>
+
+  <!-- Winter Snowfall Overlay -->
+  <canvas id="velza-snow-bg" class="fixed inset-0 w-full h-full pointer-events-none z-20" aria-hidden="true"></canvas>
+
+  <div class="relative z-10 min-h-screen flex flex-col pb-24">
+
+    <!-- Store Offline Notice (shown only when disabled in Admin Panel) -->
+    <div id="store-offline-banner" hidden class="bg-error-container text-on-error-container border-b border-outline-variant px-gutter-md py-3 text-center">
+      <div class="max-w-7xl mx-auto flex items-center justify-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">info</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">فروشگاه در حال حاضر به صورت موقت غیرفعال است و ثبت سفارش جدید متوقف می‌باشد.</span>
+      </div>
+    </div>
+
+    <!-- Sticky Frosted-Glass Header (Apple-inspired) -->
+    <header class="sticky top-0 z-40 bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-full">
+          <div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">
+            <span data-design-text-token="title-md">V</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tracking-tight">VELZA MARKET</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ولزا مارکت</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="منوی اصلی" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#shop" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">تسویه حساب</a>
+          <a href="VELZA-03-OrderTracking.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">پنل مدیریت</a>
+        </nav>
+
+        <!-- Actions: Cart & Mobile Menu -->
+        <div class="flex items-center gap-gutter-sm">
+          <a id="open-cart-btn" href="VELZA-02-Checkout.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" aria-label="انتقال به سبد خرید" class="inline-flex items-center gap-gutter-sm bg-surface-container-high text-on-surface border border-outline-variant px-gutter-md py-2 rounded-full font-label transition-colors duration-state-change hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg" class="hidden sm:inline font-label text-label-lg">سبد خرید</span>
+            <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-primary text-on-primary tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">0</span>
+            </span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="باز کردن منو" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline-variant hover:border-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" hidden class="md:hidden bg-surface-container-low/95 backdrop-blur-xl border-t border-outline-variant px-gutter-md py-gutter-md">
+        <nav class="flex flex-col gap-gutter-sm">
+          <a href="#shop" class="py-2 text-label-lg text-on-surface hover:text-primary">فروشگاه</a>
+          <a href="VELZA-02-Checkout.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">تسویه حساب و پرداخت</a>
+          <a href="VELZA-03-OrderTracking.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">پیگیری سفارش</a>
+          <a href="VELZA-04-UserProfile.html" class="py-2 text-label-lg text-on-surface-variant hover:text-primary">پروفایل کاربری</a>
+          <a href="VELZA-05-AdminPanel.html" class="py-2 text-label-lg text-primary">ورود به پنل مدیریت</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="flex-1">
+
+      <!-- Apple-Inspired Centered Editorial Hero -->
+      <section class="border-b border-outline-variant bg-surface-container-lowest/20">
+        <div class="max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg py-16 sm:py-20 lg:py-24 flex flex-col items-center text-center gap-gutter-xl">
+          <div class="flex flex-col items-center gap-gutter-md max-w-3xl">
+            <div class="inline-flex items-center gap-gutter-sm px-4 py-1.5 rounded-full bg-surface-container/80 backdrop-blur-md border border-outline-variant">
+              <span id="season-badge-icon" class="material-symbols-outlined text-body-md text-primary" aria-hidden="true">ac_unit</span>
+              <span id="season-badge-text" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">نسخه زمستانی ولزا مارکت • مرجع رسمی محصولات تلگرام</span>
+            </div>
+
+            <h1 id="hero-title" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile sm:text-display-lg text-on-surface text-balance tracking-tight">
+              تجربه‌ای لوکس، سریع و مطمئن در خرید محصولات تلگرام
+            </h1>
+
+            <p id="hero-subtitle" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+              در ولزا مارکت می‌توانید استارز تلگرام با تعداد دلخواه، اشتراک‌های رسمی تلگرام پریمیوم، گیفت‌های کلکسیونی و کانفیگ‌های اختصاصی با حجم نامحدود زمانی را با محاسبه شفاف و آنی تهیه کنید.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+              <a href="#shop" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-3.5 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ورود به فروشگاه</span>
+              </a>
+              <a href="#support" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container/80 backdrop-blur-md text-on-surface border border-outline-variant px-gutter-xl py-3.5 rounded-full font-label transition-colors duration-state-change hover:bg-surface-container-high hover:border-primary">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ارتباط با پشتیبانی</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="w-full max-w-md mx-auto">
+            <div class="bg-surface-container/80 backdrop-blur-md border border-outline-variant rounded-xl overflow-hidden">
+              <div class="relative py-10 px-gutter-lg flex items-center justify-center bg-surface-container-lowest/60">
+                <div class="relative w-56 h-56 sm:w-64 sm:h-64 flex items-center justify-center">
+                  <!-- Subtle ambient rim -->
+                  <div aria-hidden="true" class="absolute inset-0 rounded-full border border-primary/15 bg-gradient-to-b from-primary/10 to-transparent pointer-events-none"></div>
+                  <!-- Animated 3D Velza Logo (VZ Emblem) -->
+                  <div class="velza-logo-float relative w-52 h-52 sm:w-60 sm:h-60 rounded-full overflow-hidden border border-primary/30 bg-surface-container-lowest shadow-2xl">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqP0X6GBfJHqqoWxgEYqHsJOlILxJdKk22vwbGFAO97T-NIXyTwDp90Eo0m_igyJFDK5QDwoi6HowoQNSHmJnbt3v3sl1yJKEj_3S50VSgLn3q8iXwSbxJSADQ4-lduNf4boF_-BYeD6EDprkEBf4I8P9HBuQSj-SAJ7xcz0ZX9eW8r1w6JIe2oCd59gaM-fBm7VUy3JmV9sNGw2hQV-hVzqXxm-mt-ZM-t2COI39_tWhJUfNc0K3o8Z5n" alt="لوگوی سه‌بعدی ولزا مارکت" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-stitch-original-src="23b3d223dfe0bbe5===../../images/velza_hero_logo_v2.jpg">
+                  </div>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md border-t border-outline-variant bg-surface-container-low/90">
+                <div class="flex flex-col items-start gap-0.5">
+                  <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">کانال رسمی تلگرام</span>
+                  <span data-design-text-token="title-md" class="font-mono text-title-md text-primary" dir="ltr">@velza_market</span>
+                </div>
+                <a href="https://t.me/velza_market" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface hover:border-primary hover:text-primary transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span>عضویت در چنل</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shop Section (4 Categories ONLY) -->
+      <section id="shop" class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section flex flex-col gap-16">
+
+        <!-- Apple-Style Centered Category Quick Jump -->
+        <div class="flex flex-col items-center text-center gap-gutter-md border-b border-outline-variant pb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tracking-tight">فروشگاه ولزا مارکت</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">دسته محصول مورد نظر خود را انتخاب کنید و سفارش را به سبد خرید بیفزایید.</p>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+            <button type="button" data-select-category="stars" class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface hover:border-primary transition-colors">۱. تلگرام استارز</button>
+            <button type="button" data-select-category="premium" class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface hover:border-primary transition-colors">۲. تلگرام پریمیوم</button>
+            <button type="button" data-select-category="gifts" class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface hover:border-primary transition-colors">۳. گیفت‌های استارزی</button>
+            <button type="button" data-select-category="config" class="px-4 py-2 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface hover:border-primary transition-colors">۴. قند شکن</button>
+          </div>
+        </div>
+
+        <!-- Apple-Style Product Showcase Grid (Images first, details on click) -->
+        <div id="category-showcase-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+          <!-- Showcase 1: Stars -->
+          <article data-select-category="stars" class="group cursor-pointer bg-surface-container/90 border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-primary/60">
+            <div class="p-gutter-lg sm:p-gutter-xl flex flex-col items-center text-center gap-gutter-sm">
+              <span class="text-label-md text-on-surface-variant">محصول دیجیتال تلگرام</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">تلگرام استارز</h3>
+              <button type="button" class="mt-gutter-xs inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-2.5 rounded-full font-label text-label-lg transition-transform group-hover:bg-primary-container">
+                <span>انتخاب و مشاهده جزئیات</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              </button>
+            </div>
+            <div class="apple-reveal px-gutter-lg pb-gutter-lg">
+              <div class="aspect-video w-full rounded-lg overflow-hidden bg-surface-container-lowest border border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtaj2kiLdJ1s7-DLcCrIswoZCDt47Up_TRyjcLzksytQ7j-6ufopIJhIOdc1L0QMfVR_r0kXoH0sFo0Efa8yEinwKg-mRDE1Z0QoqV-hPxpSrb0qWN4jBzCxB7zByxMgwy-EadhDCAGSyovrlavkSE-ZQkqD69T9fdRqf-0NEs9pww_sGBlyc0hfzm0heY-Q46YHCLjrT_PMO96hGp9dMb8dHJpQmZNyUMqJcPFWbT88k" alt="تلگرام استارز ولزا مارکت" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="e061d31337d87381===../../images/cat_stars.jpg">
+              </div>
+            </div>
+          </article>
+
+          <!-- Showcase 2: Premium -->
+          <article data-select-category="premium" class="group cursor-pointer bg-surface-container/90 border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-primary/60">
+            <div class="p-gutter-lg sm:p-gutter-xl flex flex-col items-center text-center gap-gutter-sm">
+              <span class="text-label-md text-on-surface-variant">اشتراک رسمی و آنی</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">تلگرام پریمیوم</h3>
+              <button type="button" class="mt-gutter-xs inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-2.5 rounded-full font-label text-label-lg transition-transform group-hover:bg-primary-container">
+                <span>انتخاب و مشاهده جزئیات</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              </button>
+            </div>
+            <div class="apple-reveal px-gutter-lg pb-gutter-lg">
+              <div class="aspect-video w-full rounded-lg overflow-hidden bg-surface-container-lowest border border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMZ_gQ9MsLm68NV50j8bJQP4sw6t623Kuf7Rb5a599zlAFONoSTwsA7FuXRyzXLvL9hhhx1ian7G-nXBdHWuJRf1pjYSeWdi98gGLQam-30VYjdW1nS5CdJjgD9AphCQLB6DAYm4p9J8mvIvjWlGrk6JyNpn1UML9fhRIvhqPbobFZySiVVe_pE3oG7fYHrOpFGsRM_XsYaGfrKz75UIrzOsLfel-MDHCHKpeLryr_wWHCBw" alt="تلگرام پریمیوم ولزا مارکت" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="24866d81147a01aa===../../images/cat_premium.jpg">
+              </div>
+            </div>
+          </article>
+
+          <!-- Showcase 3: Gifts -->
+          <article data-select-category="gifts" class="group cursor-pointer bg-surface-container/90 border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-primary/60">
+            <div class="p-gutter-lg sm:p-gutter-xl flex flex-col items-center text-center gap-gutter-sm">
+              <span class="text-label-md text-on-surface-variant">کلکسیون هدایای تلگرام</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">گیفت‌های استارزی</h3>
+              <button type="button" class="mt-gutter-xs inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-2.5 rounded-full font-label text-label-lg transition-transform group-hover:bg-primary-container">
+                <span>انتخاب و مشاهده جزئیات</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              </button>
+            </div>
+            <div class="apple-reveal px-gutter-lg pb-gutter-lg">
+              <div class="aspect-video w-full rounded-lg overflow-hidden bg-surface-container-lowest border border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDI-5poxgOEFznM0hGMhbzj1sBP-gJGsshHQj0pH4NgICfSs9uTuZEUyeCtcQ7V3H9nzo2Xn-6X55W6EXOMTzj36OXQr2chO53EewSEilbN0c7us7HMP1xEiguRRbAp0It6npYgH4JpU-bZ8IFn3AgGNsKMbmEPKT4JCvsLtpw5DJ6yPe-UltC_fMFGpYFTl_gOO5oWOowyD08LsBOA-x2a0vNsfc106SzWNKl_wQWfpIQ" alt="گیفت‌های استارزی ولزا مارکت" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="c21105ee66784a0b===../../images/cat_gifts.jpg">
+              </div>
+            </div>
+          </article>
+
+          <!-- Showcase 4: Config / قند شکن -->
+          <article data-select-category="config" class="group cursor-pointer bg-surface-container/90 border border-outline-variant rounded-xl overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-primary/60">
+            <div class="p-gutter-lg sm:p-gutter-xl flex flex-col items-center text-center gap-gutter-sm">
+              <span class="text-label-md text-on-surface-variant">سرویس اختصاصی پرسرعت</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">قند شکن</h3>
+              <button type="button" class="mt-gutter-xs inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-2.5 rounded-full font-label text-label-lg transition-transform group-hover:bg-primary-container">
+                <span>انتخاب و مشاهده جزئیات</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              </button>
+            </div>
+            <div class="apple-reveal px-gutter-lg pb-gutter-lg">
+              <div class="aspect-video w-full rounded-lg overflow-hidden bg-surface-container-lowest border border-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrgLh_vkH_mxgM7jGklMpJyOQQeCWy5x8eGSqEkXC8jHbt4ZPWquxB9cBwLYvM6gW6ZsDnvZyZgheTrbcxCPfR0nOKXHyH0_mwbHW6QQ-RHnPTdbeQxlxrcyAfAHyq2oI0pXJlmsBz6ConxLxlDCO6mFPQ5jEmnBUkphKK0iYGm95wL8x2nAcF44YikX2RyrRG2G0T-Fbxjd3o_aCIV6VGDSois12fdstaH3qpjH14c-k" alt="قند شکن ولزا مارکت" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-stitch-original-src="17c8408fbe35d353===../../images/cat_config.jpg">
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Progressive Category Detail Stage (Hidden until a category is selected) -->
+        <div id="category-detail-stage" hidden class="scroll-mt-24 flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md bg-surface-container-low border border-outline-variant rounded-xl px-gutter-lg py-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <button type="button" data-stage-tab="stars" class="px-3.5 py-1.5 rounded-full border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">استارز</button>
+              <button type="button" data-stage-tab="premium" class="px-3.5 py-1.5 rounded-full border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">پریمیوم</button>
+              <button type="button" data-stage-tab="gifts" class="px-3.5 py-1.5 rounded-full border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">گیفت‌ها</button>
+              <button type="button" data-stage-tab="config" class="px-3.5 py-1.5 rounded-full border border-outline-variant text-label-md text-on-surface-variant hover:border-primary">قند شکن</button>
+            </div>
+            <button id="close-category-stage-btn" type="button" class="inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-surface-container border border-outline-variant text-label-md text-on-surface hover:border-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+              <span>بستن جزئیات</span>
+            </button>
+          </div>
+
+        <!-- CATEGORY 1: TELEGRAM STARS -->
+        <section id="cat-stars" class="scroll-mt-24">
+          <div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+              <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">تلگرام استارز (Telegram Stars)</h3>
+                    <span id="stars-status-badge" class="text-label-sm text-success">فعال و آماده ثبت سفارش</span>
+                  </div>
+                </div>
+                <p id="stars-desc" data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                  خرید استارز رسمی تلگرام به هر تعداد دلخواه بدون محدودیت مضرب ۵ یا ۵۰. کافیست تعداد مورد نظر خود را از حداقل مقدار مجاز به بالا وارد کنید تا مبلغ نهایی به‌صورت لحظه‌ای محاسبه شود.
+                </p>
+                <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+                  <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                    <span data-design-text-token="label-sm" class="block text-label-sm text-on-surface-variant mb-1">قیمت هر استارز</span>
+                    <span id="stars-unit-price-display" data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">۵٬۰۰۰ تومان</span>
+                  </div>
+                  <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                    <span data-design-text-token="label-sm" class="block text-label-sm text-on-surface-variant mb-1">حداقل سفارش</span>
+                    <span id="stars-min-display" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">۵۰ استارز</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-6 bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <label for="stars-qty-input" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">تعداد استارز مورد نظر</label>
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" data-stars-preset="50" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۵۰</button>
+                    <button type="button" data-stars-preset="100" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۱۰۰</button>
+                    <button type="button" data-stars-preset="150" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۱۵۰</button>
+                    <button type="button" data-stars-preset="200" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۲۰۰</button>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-sm">
+                  <button id="stars-dec-btn" type="button" aria-label="کاهش تعداد استارز" class="w-12 h-12 rounded bg-surface-container border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined" aria-hidden="true">remove</span>
+                  </button>
+                  <input id="stars-qty-input" type="number" min="50" step="1" value="50" class="flex-1 min-w-0 h-12 bg-surface-container-lowest border border-outline-variant rounded text-center font-headline text-headline-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  <button id="stars-inc-btn" type="button" aria-label="افزایش تعداد استارز" class="w-12 h-12 rounded bg-surface-container border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined" aria-hidden="true">add</span>
+                  </button>
+                </div>
+
+                <p id="stars-error-msg" hidden role="alert" class="text-body-sm text-error">حداقل تعداد سفارش ۵۰ استارز است.</p>
+
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                  <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">مبلغ نهایی (<span id="stars-selected-count" class="text-on-surface tabular-nums">۵۰</span> استارز)</span>
+                  <span id="stars-total-price" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">۲۵۰٬۰۰۰ تومان</span>
+                </div>
+
+                <button id="add-stars-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">افزودن به سبد خرید</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CATEGORY 2: TELEGRAM PREMIUM (Exactly 6 Options) -->
+        <section id="cat-premium" class="scroll-mt-24 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">تلگرام پریمیوم (Telegram Premium)</h3>
+            </div>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">۶ پلن رسمی اشتراک تلگرام پریمیوم با انتخاب مدت زمان و تعداد بوست کانال.</p>
+          </div>
+
+          <div id="premium-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Rendered dynamically from store state -->
+          </div>
+        </section>
+
+        <!-- CATEGORY 3: TELEGRAM GIFTS (11 Gifts in 4 Price Groups) -->
+        <section id="cat-gifts" class="scroll-mt-24 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">featured_seasonal_and_gifts</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">گیفت‌های استارزی (Telegram Gifts)</h3>
+            </div>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">مجموعه کامل گیفت‌های استارزی تلگرام در چهار رده قیمتی، آماده ارسال به اکانت مقصد.</p>
+          </div>
+
+          <div id="gifts-groups-container" class="flex flex-col gap-gutter-xl">
+            <!-- Rendered dynamically from store state grouped by price -->
+          </div>
+        </section>
+
+        <!-- CATEGORY 4: CONFIG -->
+        <section id="cat-config" class="scroll-mt-24">
+          <div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+              <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <div class="w-10 h-10 rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">dns</span>
+                  </div>
+                  <div>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">قند شکن (Config)</h3>
+                    <span id="config-status-badge" class="text-label-sm text-success">فعال و آماده تحویل</span>
+                  </div>
+                </div>
+                <p id="config-desc" data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+                  قند شکن پرسرعت با انتخاب حجم دلخواه از حداقل ۱۰ گیگابایت به بالا. تمامی سرویس‌ها بدون محدودیت زمانی و بدون محدودیت تعداد کاربر متصل ارائه می‌شوند.
+                </p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md pt-gutter-xs">
+                  <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                    <span data-design-text-token="label-sm" class="block text-label-sm text-on-surface-variant mb-1">قیمت هر گیگابایت</span>
+                    <span id="config-unit-price-display" data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">۴٬۰۰۰ تومان</span>
+                  </div>
+                  <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                    <span data-design-text-token="label-sm" class="block text-label-sm text-on-surface-variant mb-1">مدت اعتبار</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">نامحدود</span>
+                  </div>
+                  <div class="col-span-2 sm:col-span-1 bg-surface-container-low border border-outline-variant rounded p-gutter-md">
+                    <span data-design-text-token="label-sm" class="block text-label-sm text-on-surface-variant mb-1">تعداد کاربران</span>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">نامحدود</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-6 bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <label for="config-gb-input" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">حجم انتخابی (گیگابایت)</label>
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" data-config-preset="10" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۱۰ GB</button>
+                    <button type="button" data-config-preset="20" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۲۰ GB</button>
+                    <button type="button" data-config-preset="50" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۵۰ GB</button>
+                    <button type="button" data-config-preset="100" class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant text-label-sm text-on-surface-variant hover:text-primary hover:border-primary tabular-nums">۱۰۰ GB</button>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-sm">
+                  <button id="config-dec-btn" type="button" aria-label="کاهش حجم کانفیگ" class="w-12 h-12 rounded bg-surface-container border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined" aria-hidden="true">remove</span>
+                  </button>
+                  <input id="config-gb-input" type="number" min="10" step="1" value="10" class="flex-1 min-w-0 h-12 bg-surface-container-lowest border border-outline-variant rounded text-center font-headline text-headline-sm text-on-surface tabular-nums focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  <button id="config-inc-btn" type="button" aria-label="افزایش حجم کانفیگ" class="w-12 h-12 rounded bg-surface-container border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center transition-colors">
+                    <span class="material-symbols-outlined" aria-hidden="true">add</span>
+                  </button>
+                </div>
+
+                <p id="config-error-msg" hidden role="alert" class="text-body-sm text-error">حداقل حجم خرید ۱۰ گیگابایت است.</p>
+
+                <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+                  <span data-design-text-token="body-md" class="text-body-md text-on-surface-variant">مبلغ نهایی (<span id="config-selected-gb" class="text-on-surface tabular-nums">۱۰</span> گیگابایت)</span>
+                  <span id="config-total-price" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">۴۰٬۰۰۰ تومان</span>
+                </div>
+
+                <button id="add-config-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">افزودن به سبد خرید</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        </div>
+
+        <!-- Go To Cart Banner (Cart & Checkout moved to dedicated page) -->
+        <section id="go-to-cart-banner" class="scroll-mt-24">
+          <div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary shrink-0">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">shopping_bag</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">تکمیل خرید و ارسال رسید</h3>
+                <p id="banner-cart-summary" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant tabular-nums text-balance">
+                  پس از انتخاب سفارش‌ها، برای بررسی سبد خرید، پرداخت و ارسال رسید به صفحه سبد خرید منتقل شوید.
+                </p>
+              </div>
+            </div>
+            <a id="banner-go-to-cart-btn" href="VELZA-02-Checkout.html" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-3.5 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98] shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart_checkout</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">انتقال به سبد خرید</span>
+            </a>
+          </div>
+        </section>
+
+      </section>
+
+      <!-- About VELZA Section -->
+      <section id="about" class="border-t border-outline-variant bg-surface-container-lowest scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">درباره ولزا مارکت</h2>
+            <p id="about-text" data-design-text-token="body-lg" class="text-body-lg text-on-surface-variant text-pretty">
+              ولزا مارکت یک فروشگاه تخصصی در حوزه محصولات دیجیتال تلگرام است که با تمرکز بر شفافیت قیمت، تحویل سریع و پشتیبانی مستقیم طراحی شده است. تمامی سفارش‌ها پس از ثبت، به‌صورت مستقیم و بدون واسطه پردازش می‌شوند.
+            </p>
+          </div>
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-stretch">
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">bolt</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">محاسبه لحظه‌ای</h3>
+              <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">قیمت استارز و کانفیگ بر اساس تعداد و حجم دقیق شما محاسبه می‌شود.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">verified_user</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">تحویل رسمی</h3>
+              <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">فعال‌سازی ایمن پریمیوم، استارز و گیفت روی آیدی تلگرام شما.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">support_agent</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">پشتیبانی مستقیم</h3>
+              <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">پاسخگویی سریع در تلگرام برای پیگیری و راهنمایی سفارش‌ها.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ & Delivery Rules Section -->
+      <section id="faq" class="border-t border-outline-variant scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="text-label-md text-primary">راهنمای خرید و شفافیت</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">سوالات متداول و قوانین تحویل</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant text-pretty">
+              پیش از ثبت سفارش، پاسخ مهم‌ترین پرسش‌ها درباره زمان تحویل، امنیت حساب و نحوه پیگیری را مرور کنید.
+            </p>
+            <a href="#support" class="inline-flex items-center gap-gutter-xs text-label-lg text-primary hover:underline pt-gutter-xs w-fit">
+              <span>سوال دیگری دارید؟ گفتگو با پشتیبانی</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-8 flex flex-col gap-gutter-sm">
+            <details open class="group bg-surface-container border border-outline-variant rounded-lg transition-colors open:border-primary/60">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">زمان تحویل سفارش‌های استارز، پریمیوم، گیفت و کانفیگ چقدر است؟</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+                سفارش‌های استارز، گیفت و کانفیگ معمولاً بلافاصله پس از تایید پرداخت (بین ۵ تا ۱۵ دقیقه) و اشتراک‌های تلگرام پریمیوم به‌صورت رسمی در کمتر از ۳۰ دقیقه روی آیدی تلگرام شما فعال می‌شوند.
+              </div>
+            </details>
+
+            <details class="group bg-surface-container border border-outline-variant rounded-lg transition-colors open:border-primary/60">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">آیا برای فعال‌سازی محصولات نیاز به رمز عبور یا ورود به اکانت است؟</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+                خیر؛ تمام سفارش‌های استارز، پریمیوم و گیفت‌های کلکسیونی صرفاً با داشتن آیدی تلگرام (Username) و به‌صورت کاملاً رسمی ارسال می‌شوند و به هیچ عنوان نیازی به رمز عبور یا کد تایید شما نیست.
+              </div>
+            </details>
+
+            <details class="group bg-surface-container border border-outline-variant rounded-lg transition-colors open:border-primary/60">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">نحوه ثبت سفارش، ارسال فیش واریزی و پیگیری وضعیت چگونه است؟</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+                پس از افزودن محصولات به سبد خرید، در صفحه تسویه حساب می‌توانید مبلغ را کارت‌به‌کارت کرده و تصویر فیش را مستقیماً آپلود کنید. پس از ثبت، یک کد رهگیری اختصاصی دریافت می‌کنید که در بخش «پیگیری سفارش» و «پروفایل کاربری» قابل مشاهده است.
+              </div>
+            </details>
+
+            <details class="group bg-surface-container border border-outline-variant rounded-lg transition-colors open:border-primary/60">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">قوانین اصلاح آیدی و بازگشت وجه در صورت بروز مشکل چیست؟</span>
+                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-md text-body-md text-on-surface-variant border-t border-outline-variant/60">
+                در صورتی که پیش از ارسال سفارش متوجه اشتباه بودن آیدی تلگرام شدید، فوراً با پشتیبانی <span class="font-mono text-primary" dir="ltr">@velza_order</span> تماس بگیرید تا اصلاح شود. همچنین در صورت عدم امکان تحویل از سمت فروشگاه، کل مبلغ بدون کسر کارمزد عودت داده می‌شود.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Support Section -->
+      <section id="support" class="border-t border-outline-variant scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-section">
+          <div class="bg-surface-container border border-outline-variant rounded-xl p-gutter-lg sm:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">پشتیبانی ولزا مارکت</h2>
+              <p id="support-text" data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+                برای پیگیری سفارش، مشاوره خرید یا دریافت راهنمایی می‌توانید مستقیماً با پشتیبانی تلگرام ولزا مارکت در ارتباط باشید.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <span class="text-body-sm text-on-surface-variant">آیدی پشتیبانی:</span>
+                <span id="support-handle-display" class="font-mono text-mono-md text-primary" dir="ltr">@velza_order</span>
+              </div>
+            </div>
+            <a id="support-telegram-link" href="https://t.me/velza_order" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-3.5 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98] shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">گفتگو در تلگرام</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="font-headline text-title-lg text-on-surface">VELZA MARKET</span>
+            <span class="text-body-sm text-on-surface-variant">| ولزا مارکت</span>
+          </div>
+          <p id="footer-copyright" data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">
+            © ۱۴۰۵ VELZA MARKET — تمامی حقوق محفوظ است.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg text-body-sm text-on-surface-variant">
+          <a href="#cat-stars" class="hover:text-primary transition-colors">تلگرام استارز</a>
+          <a href="#cat-premium" class="hover:text-primary transition-colors">تلگرام پریمیوم</a>
+          <a href="#cat-gifts" class="hover:text-primary transition-colors">گیفت‌های استارزی</a>
+          <a href="#cat-config" class="hover:text-primary transition-colors">کانفیگ</a>
+          <a href="VELZA-05-AdminPanel.html" class="text-primary hover:underline">پنل مدیریت</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Go-To-Cart Bar (visible when cart has items) -->
+  <div id="floating-cart-bar" hidden class="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-2xl bg-surface-container-highest/90 backdrop-blur-xl border border-primary/50 rounded-full px-gutter-lg py-3 flex flex-wrap items-center justify-between gap-gutter-md shadow-lg">
+    <div class="flex items-center gap-gutter-sm">
+      <div class="w-9 h-9 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center text-primary shrink-0">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+      </div>
+      <div class="flex flex-col">
+        <span id="floating-cart-count" class="text-label-md text-on-surface tabular-nums">۰ محصول در سبد خرید</span>
+        <span id="floating-cart-total" class="text-body-sm text-primary font-headline tabular-nums">۰ تومان</span>
+      </div>
+    </div>
+    <a href="VELZA-02-Checkout.html" class="inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary px-gutter-lg py-2.5 rounded-full font-label text-label-lg hover:bg-primary-container transition-transform active:scale-[0.98] shrink-0">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_cart_checkout</span>
+      <span>انتقال به سبد خرید</span>
+    </a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" hidden role="status" class="fixed bottom-6 left-6 z-50 bg-surface-container-highest border border-primary text-on-surface px-gutter-lg py-3 rounded-lg flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="toast-msg" data-design-text-token="label-lg" class="font-label text-label-lg">به سبد خرید اضافه شد</span>
+  </div>
+
+  <script data-stitch-original-script="b06d8f780d7d3555===../../uploads/image-9a310e.png|||a85fb77a567089bb===../../images/gift_heart.jpg|||2b38dc47c13fdc7e===../../images/gift_box.jpg|||3b54b997f110a427===../../images/gift_rose.jpg|||3f5e0a830e4be5f8===../../images/gift_cake.jpg|||a2664b5ec8b1dc70===../../images/gift_bouquet.jpg|||9f32254cc8994895===../../images/gift_rocket.jpg|||20f31713c940796a===../../images/gift_champagne.jpg|||c2d2930dc656b3bf===../../images/gift_trophy.jpg|||a0eaaa261b4fcf32===../../images/gift_ring.jpg|||924c70f735965974===../../images/gift_diamond.jpg|||b06d8f780d7d3555===../../uploads/image-9a310e.png|||b06d8f780d7d3555===../../uploads/image-9a310e.png">
+    (function () {
+      const STORE_KEY = 'velza_market_store_v1';
+      const CART_KEY = 'velza_market_cart_v1';
+      const ORDERS_KEY = 'velza_market_orders_v1';
+
+      const DEFAULT_STORE = {
+        storeEnabled: true,
+        siteContent: {
+          heroTitle: 'تجربه‌ای لوکس، سریع و مطمئن در خرید محصولات تلگرام',
+          heroSubtitle: 'در ولزا مارکت می‌توانید استارز تلگرام با تعداد دلخواه، اشتراک‌های رسمی تلگرام پریمیوم، گیفت‌های کلکسیونی و کانفیگ‌های اختصاصی با حجم نامحدود زمانی را با محاسبه شفاف و آنی تهیه کنید.',
+          aboutText: 'ولزا مارکت یک فروشگاه تخصصی در حوزه محصولات دیجیتال تلگرام است که با تمرکز بر شفافیت قیمت، تحویل سریع و پشتیبانی مستقیم طراحی شده است. تمامی سفارش‌ها پس از ثبت، به‌صورت مستقیم و بدون واسطه پردازش می‌شوند.',
+          supportText: 'برای پیگیری سفارش، مشاوره خرید یا دریافت راهنمایی می‌توانید مستقیماً با پشتیبانی تلگرام ولزا مارکت در ارتباط باشید.',
+          supportTelegram: '@velza_order',
+          footerCopyright: '© ۱۴۰۵ VELZA MARKET — تمامی حقوق محفوظ است.'
+        },
+        stars: {
+          enabled: true,
+          pricePerUnit: 5000,
+          minOrder: 50,
+          description: 'خرید استارز رسمی تلگرام به هر تعداد دلخواه بدون محدودیت مضرب ۵ یا ۵۰. کافیست تعداد مورد نظر خود را از حداقل مقدار مجاز به بالا وارد کنید تا مبلغ نهایی به‌صورت لحظه‌ای محاسبه شود.'
+        },
+        config: {
+          enabled: true,
+          pricePerGb: 4000,
+          minGb: 10,
+          description: 'کانفیگ پرسرعت با انتخاب حجم دلخواه از حداقل ۱۰ گیگابایت به بالا. تمامی سرویس‌ها بدون محدودیت زمانی و بدون محدودیت تعداد کاربر متصل ارائه می‌شوند.'
+        },
+        premium: [
+          { id: 'prem-3m-1b', name: 'پریمیوم ۳ ماهه – تک بوست', duration: '۳ ماهه', boosts: 'تک بوست (۱ بوست)', price: 3800000, enabled: true, image: '' },
+          { id: 'prem-3m-4b', name: 'پریمیوم ۳ ماهه – ۴ بوست', duration: '۳ ماهه', boosts: '۴ بوست', price: 3900000, enabled: true, image: '' },
+          { id: 'prem-6m-1b', name: 'پریمیوم ۶ ماهه – تک بوست', duration: '۶ ماهه', boosts: 'تک بوست (۱ بوست)', price: 5000000, enabled: true, image: '' },
+          { id: 'prem-6m-4b', name: 'پریمیوم ۶ ماهه – ۴ بوست', duration: '۶ ماهه', boosts: '۴ بوست', price: 5100000, enabled: true, image: '' },
+          { id: 'prem-12m-1b', name: 'پریمیوم ۱۲ ماهه – تک بوست', duration: '۱۲ ماهه', boosts: 'تک بوست (۱ بوست)', price: 8900000, enabled: true, image: '' },
+          { id: 'prem-12m-4b', name: 'پریمیوم ۱۲ ماهه – ۴ بوست', duration: '۱۲ ماهه', boosts: '۴ بوست', price: 9000000, enabled: true, image: '' }
+        ],
+        gifts: [
+          { id: 'gift-teddy', name: 'تدی (Teddy)', price: 75000, inStock: true, enabled: true, description: 'گیفت استارزی تدی', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCUtXPSib66WSnfkat4BDXAjfJez8QDCyx9PeM9T3aSfNrz2MSeLyi0FWec9YZjqyhEclO8vUOmC5NpmjwAMSgkiOBEChHrNcxytDg2-jzkK_SJbK8ZIr2c9eYjSUT9cfCa2EbZkDar7CH8s4onCtyBWRqd77P1pQZ6ErnIxeMu1-joispi0AGxvX4q1sZ4wyEQTTzHtlLo-BWWUjzVjeYdhOfT553XO5muTylB4KKpPUE1leQ6LM6fYg' },
+          { id: 'gift-heart', name: 'قلب (Heart)', price: 75000, inStock: true, enabled: true, description: 'گیفت استارزی قلب', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBpopGvh-fWCsZMREDrw7NJBNwChZmfxSy6EBp-lIYDlNMOaCIBBqin9fWo7VIn8xW8nbsReBJl6b3liJJGdBb6AsXtdDHfh67xuvccmJ9QAkUgmUQIpDxMomP270XlR2CA6MoB8kMHOrxpC4HdA7a5nFGqHsDCeU2v-ON4AGK-5kEtB9aHIPnXFrsq0r7ai1kRB9rK0n8sxNOZhQ0QQE_KWmv_mb6_LvlPCo4NSPM2p5YB' },
+          { id: 'gift-box', name: 'باکس هدیه (Gift Box)', price: 125000, inStock: true, enabled: true, description: 'گیفت استارزی باکس هدیه', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCNMGy9wKSmFk-wkVNAv6V4jQFINYBDXwqnvPMYjmLAa37pvsUAra3aNCE8jSiWfnenwzU803lkH6bnKeX0xy-1LJK0gZYJ6PXpqPVxQPTSOBTrzmtQLXDgTnWfrSnpKJ6cWwjdsMM-CK8qYC7ayvaZvL_kfoqw07d2OvURZIsLj2oY3DrjHxuF0PNOtdCF7GUT-qtgs8WLfc5pBZ6IyZhqs71F27K17zbN1cp45A8r' },
+          { id: 'gift-rose', name: 'گل رز (Rose)', price: 125000, inStock: true, enabled: true, description: 'گیفت استارزی گل رز', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAjTqbuOTMEeUVs_3dPgOLbRFonk3bB3ppkgPKfVC2DnA_ykSqFc2d17IX7Kk2ABWCblfeGRD3h6GKw-6MqUnlqMDMHo8XADJ5QIltXh8WZTSJYo-sPcDG4LvK0MfViytqHWQa2mewA1MgiEgKMnuqHYTYakPdq1pAaN06bq-7BWmIDeAjtJnAJKEHisNNlHc1QUp8ouiezqM6Lg474FY5TsL2QRXMulYyse3zZqKpy598' },
+          { id: 'gift-cake', name: 'کیک تولد (Birthday Cake)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی کیک تولد', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAhCnhU9JZQ1W3-M86mUIRlKXLMq-AVXfvS2SY0C2gEsmRqKZgwcFDrJg9KjZVgOIbHka5BH4SmZHkxfthbX6FYHh0_pbhodF9eWhlZ7OlMHHyakGiP_nnzmODgZ9sVJWVILas-vUIASCyU-rtSDg9QC7JXHgFoSp006AlT7dcRmcrVn8naZQ0orvUvAJAWZofJhmlEluk-zB2nPmYd3Y0oaqHFqyfDqU897zQ3rG04UQ' },
+          { id: 'gift-bouquet', name: 'دسته گل (Bouquet)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی دسته گل', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCLz6PWKYNAjxv5PASbcvQgLQjjK6w0PBoyt_DVVWur3BUsogUK_dImt2yFFOvGEIbMydWSV6Y7t-6IerfrlxpJoxj13vkWk46edrlHzKsQ3vI_i9wj6rh2OCixBIpwh6-Ob0KLBd_hJDqoqJPY6d_mzfaY_gGHCLgtmM3fENcdQk7g4nxg7kzpHtxEIPJnquzU3KgSpPM1sLp6Tn40z-KdLb0AjK5CKaMuCakWDHvG77sI6A' },
+          { id: 'gift-rocket', name: 'موشک (Rocket)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی موشک', image: 'https://lh3.googleusercontent.com/aida/ALJJyrAEz3qaJuKD3WTBs7E8lmp_1aKe_eDFqXWz3yWK5hQXGkEyiWmzN0_oVG3KkpfnkWcTqMEzCrSBtq6dhuQuIKX8Ye3bWaBFf-ToHUtyoj59SDNwYFWqQJwdIl_OYZrXYSGuGctGrJ_chD6fXXX7Gf4GRKdQMQERHWSWxnB0FkUgi4BT-wOLxx2iX3OlJ2PDu73GbgFT3pm9y6rJhehr3wNPe2QmKHmhl9S7hcj4DNwiYF6p5g' },
+          { id: 'gift-champagne', name: 'شامپاین (Champagne)', price: 250000, inStock: true, enabled: true, description: 'گیفت استارزی شامپاین', image: 'https://lh3.googleusercontent.com/aida/ALJJyrDfYh91dCoYXEqPY3VnIRVa15LcpCahB1gAXYZYZVcqU6kmqtZf_AkN0V9U09Obga7RScxVjl5tTdbGdz3rRIYN2qRS_3vBr7I8dBTqmxO5RcmA-AaxK61DczXePLJRpRVj_UIWzk-L4O5L-Nb7hw4EEWvmzT_Z99_kkvQur8_55_EvAZfAHJccbtjPB0Zum0NIzmCzyme7VbhwqwoOx2NqVKRuBu3Ofzekko2dkj4Avx8yS43r' },
+          { id: 'gift-trophy', name: 'جام (Trophy)', price: 500000, inStock: true, enabled: true, description: 'گیفت استارزی جام', image: 'https://lh3.googleusercontent.com/aida/ALJJyrCS9iRbjc3n1pSyFebIkkT7RZk42me8f4mml4tQsDgNlYlDarpfMCyLFcd7aoqQmyMynaSzj83_DxH-wW2aq1R9Xu8B_6yT9dMGDBeO_b8xd3fKr0F7iPZXve-Q6WDwDEGiLCCYx1WQlP1Qv5o0x9m-I1XbCVE0YtzSFnAq27WYqk94aEeNGUmxqmsK-9bmr0ixv8C5VeKIH_REkGqMK9why0-bMrrOgKvl9nDx2jGa-RuNuw' },
+          { id: 'gift-ring', name: 'حلقه (Ring)', price: 500000, inStock: true, enabled: true, description: 'گیفت استارزی حلقه', image: 'https://lh3.googleusercontent.com/aida/ALJJyrBiJ9-TxX98XJwTGbH923NPUPyUawY_jcY2bebevxjSy5kQAMvSTVV90k-GouAGY0G3kBGfVJEvzdc4SVVAGvvgul_RCDetbjZb8G6ZY9JFsL5xEgbFXbkw1tYuy81hvkOxX8rulhJnH9fD1UDbDgu1lZlS-CG9SpLcN70HXeDAGI01zlH2uUL6E27nx56u6UuCXYkWEtCAvBur6wLviwPAjgfJ0-QL-0qpERt5m16LrWw' },
+          { id: 'gift-diamond', name: 'الماس (Diamond)', price: 500000, inStock: true, enabled: true, description: 'گیفت استارزی الماس', image: 'https://lh3.googleusercontent.com/aida/ALJJyrB5wCghakISjJCr99RiM7Beteqpk4tm6cjaSBYvOwnJHr4b3MkInCV6tPAKeSXDvetYClSgLljU13WWsv4m6GGPakBZ0WbVMCFB-itZ2prFXNZ6rK-cIaOGg8ZvJyUlYwCoWIndVOUmHCbAi43NHT0RQlJ_qcrsHDhAv6zZAnBxwdD4ZJno4JdrsJFc_pyjMne0HG7i85OIPrkgoaTRHBuQZAEOHYco5uNd06NejxxgQTLAjAg' }
+        ]
+      };
+
+      function safeRead(key, fallback) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function safeWrite(key, value) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(value));
+        } catch (e) {}
+      }
+
+      let store = safeRead(STORE_KEY, null);
+      if (!store) {
+        store = JSON.parse(JSON.stringify(DEFAULT_STORE));
+        safeWrite(STORE_KEY, store);
+      } else if (Array.isArray(store.gifts)) {
+        let giftMigrated = false;
+        store.gifts.forEach(function (g) {
+          if (g.id === 'gift-teddy' && g.image !== 'https://lh3.googleusercontent.com/aida/ALJJyrCUtXPSib66WSnfkat4BDXAjfJez8QDCyx9PeM9T3aSfNrz2MSeLyi0FWec9YZjqyhEclO8vUOmC5NpmjwAMSgkiOBEChHrNcxytDg2-jzkK_SJbK8ZIr2c9eYjSUT9cfCa2EbZkDar7CH8s4onCtyBWRqd77P1pQZ6ErnIxeMu1-joispi0AGxvX4q1sZ4wyEQTTzHtlLo-BWWUjzVjeYdhOfT553XO5muTylB4KKpPUE1leQ6LM6fYg') {
+            g.image = 'https://lh3.googleusercontent.com/aida/ALJJyrCUtXPSib66WSnfkat4BDXAjfJez8QDCyx9PeM9T3aSfNrz2MSeLyi0FWec9YZjqyhEclO8vUOmC5NpmjwAMSgkiOBEChHrNcxytDg2-jzkK_SJbK8ZIr2c9eYjSUT9cfCa2EbZkDar7CH8s4onCtyBWRqd77P1pQZ6ErnIxeMu1-joispi0AGxvX4q1sZ4wyEQTTzHtlLo-BWWUjzVjeYdhOfT553XO5muTylB4KKpPUE1leQ6LM6fYg';
+            giftMigrated = true;
+          }
+        });
+        if (giftMigrated) safeWrite(STORE_KEY, store);
+      }
+
+      let cart = safeRead(CART_KEY, []);
+
+      function formatToman(num) {
+        return Number(num || 0).toLocaleString('fa-IR') + ' تومان';
+      }
+
+      function formatFaNum(num) {
+        return Number(num || 0).toLocaleString('fa-IR');
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        toast.hidden = false;
+        clearTimeout(window.__velzaToastTimer);
+        window.__velzaToastTimer = setTimeout(function () {
+          toast.hidden = true;
+        }, 2600);
+      }
+
+      // Sync Site Content
+      function renderSiteContent() {
+        const sc = store.siteContent || DEFAULT_STORE.siteContent;
+        if (sc.supportTelegram === '@velza_support') {
+          sc.supportTelegram = '@velza_order';
+          safeWrite(STORE_KEY, store);
+        }
+        document.getElementById('hero-title').textContent = sc.heroTitle;
+        document.getElementById('hero-subtitle').textContent = sc.heroSubtitle;
+        document.getElementById('about-text').textContent = sc.aboutText;
+        document.getElementById('support-text').textContent = sc.supportText;
+        document.getElementById('support-handle-display').textContent = sc.supportTelegram;
+        const cleanHandle = (sc.supportTelegram || '@velza_order').replace(/^@/, '');
+        const tgUrl = 'https://t.me/' + cleanHandle;
+        document.getElementById('support-telegram-link').href = tgUrl;
+        const sendReceiptTg = document.getElementById('send-receipt-tg');
+        if (sendReceiptTg) sendReceiptTg.href = tgUrl;
+        const inlineTg = document.getElementById('inline-send-receipt-tg');
+        if (inlineTg) inlineTg.href = tgUrl;
+        document.getElementById('footer-copyright').textContent = sc.footerCopyright;
+        document.getElementById('store-offline-banner').hidden = !!store.storeEnabled;
+      }
+
+      // Category 1: Stars
+      const starsInput = document.getElementById('stars-qty-input');
+      const starsError = document.getElementById('stars-error-msg');
+      const addStarsBtn = document.getElementById('add-stars-btn');
+
+      function updateStarsUI() {
+        const cfg = store.stars;
+        document.getElementById('stars-unit-price-display').textContent = formatToman(cfg.pricePerUnit);
+        document.getElementById('stars-min-display').textContent = formatFaNum(cfg.minOrder) + ' استارز';
+        document.getElementById('stars-desc').textContent = cfg.description;
+        starsInput.min = cfg.minOrder;
+        if (parseInt(starsInput.value, 10) < cfg.minOrder) {
+          starsInput.value = cfg.minOrder;
+        }
+        recalcStars();
+        const active = store.storeEnabled && cfg.enabled;
+        addStarsBtn.disabled = !active;
+        const badge = document.getElementById('stars-status-badge');
+        badge.textContent = cfg.enabled ? 'فعال و آماده ثبت سفارش' : 'موقتاً غیرفعال';
+        badge.className = cfg.enabled ? 'text-label-sm text-success' : 'text-label-sm text-error';
+      }
+
+      function recalcStars() {
+        const cfg = store.stars;
+        const val = parseInt(starsInput.value, 10) || 0;
+        const valid = val >= cfg.minOrder;
+        starsError.hidden = valid;
+        starsError.textContent = 'حداقل تعداد سفارش ' + formatFaNum(cfg.minOrder) + ' استارز است.';
+        document.getElementById('stars-selected-count').textContent = formatFaNum(val);
+        document.getElementById('stars-total-price').textContent = formatToman(val * cfg.pricePerUnit);
+        addStarsBtn.disabled = !valid || !store.storeEnabled || !cfg.enabled;
+      }
+
+      starsInput.addEventListener('input', recalcStars);
+      document.getElementById('stars-dec-btn').addEventListener('click', function () {
+        const current = parseInt(starsInput.value, 10) || store.stars.minOrder;
+        starsInput.value = Math.max(store.stars.minOrder, current - 1);
+        recalcStars();
+      });
+      document.getElementById('stars-inc-btn').addEventListener('click', function () {
+        const current = parseInt(starsInput.value, 10) || store.stars.minOrder;
+        starsInput.value = current + 1;
+        recalcStars();
+      });
+      document.querySelectorAll('[data-stars-preset]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          starsInput.value = Math.max(store.stars.minOrder, parseInt(btn.getAttribute('data-stars-preset'), 10));
+          recalcStars();
+        });
+      });
+      addStarsBtn.addEventListener('click', function () {
+        const qty = parseInt(starsInput.value, 10);
+        if (qty < store.stars.minOrder) return;
+        addToCart({
+          id: 'stars-custom',
+          type: 'stars',
+          name: 'تلگرام استارز (Telegram Stars)',
+          meta: 'تعداد قابل ویرایش بدون محدودیت مضرب',
+          unitPrice: store.stars.pricePerUnit,
+          quantity: qty,
+          minQuantity: store.stars.minOrder,
+          unitLabel: 'استارز'
+        });
+      });
+
+      // Category 2: Premium (6 Options)
+      function renderPremium() {
+        const grid = document.getElementById('premium-grid');
+        grid.innerHTML = '';
+        store.premium.forEach(function (plan) {
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'bg-surface-container border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg h-full transition-colors duration-state-change hover:bg-surface-container-high';
+          const canBuy = store.storeEnabled && plan.enabled;
+          card.innerHTML =
+            '<header class="flex flex-col gap-gutter-sm">' +
+              '<div class="flex items-center justify-between gap-gutter-sm">' +
+                '<span class="px-2.5 py-1 rounded-full bg-surface-container-high border border-outline-variant text-label-sm text-primary">' + plan.duration + '</span>' +
+                '<span class="text-label-sm text-on-surface-variant">' + plan.boosts + '</span>' +
+              '</div>' +
+              '<h4 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">' + plan.name + '</h4>' +
+            '</header>' +
+            '<div class="flex items-baseline justify-between gap-gutter-sm pt-gutter-xs">' +
+              '<span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">مبلغ اشتراک</span>' +
+              '<span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary tabular-nums">' + formatToman(plan.price) + '</span>' +
+            '</div>' +
+            '<footer class="pt-gutter-sm border-t border-outline-variant">' +
+              '<button type="button" ' + (canBuy ? '' : 'disabled') + ' data-add-premium="' + plan.id + '" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-md py-3 rounded-full font-label transition-transform duration-state-change hover:bg-primary-container active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none">' +
+                '<span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>' +
+                '<span data-design-text-token="label-lg" class="font-label text-label-lg">' + (plan.enabled ? 'افزودن به سبد خرید' : 'ناموجود') + '</span>' +
+              '</button>' +
+            '</footer>';
+          grid.appendChild(card);
+        });
+
+        grid.querySelectorAll('[data-add-premium]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-add-premium');
+            const plan = store.premium.find(function (p) { return p.id === id; });
+            if (!plan || !plan.enabled) return;
+            addToCart({
+              id: plan.id,
+              type: 'premium',
+              name: plan.name,
+              meta: plan.duration + ' • ' + plan.boosts,
+              unitPrice: plan.price,
+              quantity: 1,
+              minQuantity: 1,
+              unitLabel: 'عدد'
+            });
+          });
+        });
+      }
+
+      // Category 3: Gifts (Grouped by Price)
+      function renderGifts() {
+        const container = document.getElementById('gifts-groups-container');
+        container.innerHTML = '';
+        const activeGifts = store.gifts.filter(function (g) { return g.enabled; });
+        const prices = Array.from(new Set(activeGifts.map(function (g) { return Number(g.price); }))).sort(function (a, b) { return a - b; });
+
+        prices.forEach(function (priceGroup) {
+          const groupGifts = activeGifts.filter(function (g) { return Number(g.price) === priceGroup; });
+          const groupWrap = document.createElement('div');
+          groupWrap.className = 'flex flex-col gap-gutter-md';
+
+          groupWrap.innerHTML =
+            '<div class="flex items-center justify-between border-b border-outline-variant pb-gutter-sm">' +
+              '<h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">گیفت‌های گروه <span class="text-primary tabular-nums">' + formatToman(priceGroup) + '</span></h4>' +
+              '<span class="text-label-sm text-on-surface-variant tabular-nums">' + formatFaNum(groupGifts.length) + ' مدل</span>' +
+            '</div>';
+
+          const grid = document.createElement('div');
+          grid.className = 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch';
+
+          groupGifts.forEach(function (gift) {
+            const card = document.createElement('article');
+            card.setAttribute('data-component-id', 'card-gift');
+            card.setAttribute('data-component-type', 'card');
+            card.setAttribute('data-component-variant', 'gift');
+            card.className = 'bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full transition-colors duration-state-change hover:bg-surface-container-high';
+            const canBuy = store.storeEnabled && gift.enabled && gift.inStock;
+
+            const hasCustomImg = gift.image && (gift.image.indexOf('uploads/') !== -1 || gift.image.indexOf('data:') === 0);
+            const mediaHtml = hasCustomImg
+              ? '<div class="w-14 h-14 rounded-lg bg-[#1A1B1E] border border-outline-variant overflow-hidden flex items-center justify-center shrink-0"><img src="' + gift.image + '" alt="' + gift.name + '" class="w-full h-full object-contain p-1"></div>'
+              : '<div class="w-9 h-9 rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary"><span class="material-symbols-outlined text-title-lg" style="font-variation-settings: \'FILL\' 1;" aria-hidden="true">featured_seasonal_and_gifts</span></div>';
+
+            card.innerHTML =
+              '<div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">' +
+                '<div class="flex flex-col gap-gutter-sm">' +
+                  '<div class="flex items-center justify-between gap-gutter-xs">' +
+                    mediaHtml +
+                    '<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant text-label-sm ' + (gift.inStock ? 'text-success' : 'text-error') + '">' + (gift.inStock ? 'موجود' : 'ناموجود') + '</span>' +
+                  '</div>' +
+                  '<div class="flex flex-col gap-1">' +
+                    '<h5 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">' + gift.name + '</h5>' +
+                    '<span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">' + (gift.description || 'گیفت استارزی تلگرام') + '</span>' +
+                  '</div>' +
+                  '<div class="flex items-baseline justify-between gap-gutter-xs pt-1">' +
+                    '<span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">قیمت واحد</span>' +
+                    '<span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tabular-nums">' + formatToman(gift.price) + '</span>' +
+                  '</div>' +
+                '</div>' +
+                '<div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">' +
+                  '<div class="flex items-center gap-gutter-xs">' +
+                    '<button type="button" data-gift-dec="' + gift.id + '" aria-label="کاهش تعداد ' + gift.name + '" class="w-9 h-9 rounded bg-surface-container-low border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center transition-colors">-</button>' +
+                    '<input type="number" min="1" value="1" data-gift-qty="' + gift.id + '" aria-label="تعداد ' + gift.name + '" class="flex-1 min-w-0 h-9 bg-surface-container-lowest border border-outline-variant rounded text-center text-body-md text-on-surface tabular-nums focus:border-primary focus:outline-none">' +
+                    '<button type="button" data-gift-inc="' + gift.id + '" aria-label="افزایش تعداد ' + gift.name + '" class="w-9 h-9 rounded bg-surface-container-low border border-outline-variant text-on-surface hover:border-primary flex items-center justify-center transition-colors">+</button>' +
+                  '</div>' +
+                  '<div class="flex items-center justify-between gap-gutter-xs">' +
+                    '<span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">جمع (<span data-gift-count="' + gift.id + '" class="tabular-nums text-on-surface">۱</span> عدد)</span>' +
+                    '<span data-gift-total="' + gift.id + '" data-design-text-token="title-md" class="font-headline text-title-md text-primary tabular-nums">' + formatToman(gift.price) + '</span>' +
+                  '</div>' +
+                  '<button type="button" ' + (canBuy ? '' : 'disabled') + ' data-add-gift="' + gift.id + '" class="w-full h-10 inline-flex items-center justify-center gap-1.5 bg-primary text-on-primary px-3 rounded font-label text-label-md hover:bg-primary-container active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none">' +
+                    '<span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>' +
+                    '<span>افزودن به سبد خرید</span>' +
+                  '</button>' +
+                '</div>' +
+              '</div>';
+            grid.appendChild(card);
+          });
+
+          groupWrap.appendChild(grid);
+          container.appendChild(groupWrap);
+        });
+
+        function updateGiftCardTotal(id) {
+          const gift = store.gifts.find(function (g) { return g.id === id; });
+          if (!gift) return;
+          const qtyInput = container.querySelector('[data-gift-qty="' + id + '"]');
+          const qty = Math.max(1, parseInt(qtyInput ? qtyInput.value : '1', 10) || 1);
+          const countEl = container.querySelector('[data-gift-count="' + id + '"]');
+          const totalEl = container.querySelector('[data-gift-total="' + id + '"]');
+          if (countEl) countEl.textContent = formatFaNum(qty);
+          if (totalEl) totalEl.textContent = formatToman(qty * gift.price);
+        }
+
+        container.querySelectorAll('[data-gift-qty]').forEach(function (inp) {
+          inp.addEventListener('input', function () {
+            updateGiftCardTotal(inp.getAttribute('data-gift-qty'));
+          });
+          inp.addEventListener('change', function () {
+            const id = inp.getAttribute('data-gift-qty');
+            inp.value = Math.max(1, parseInt(inp.value, 10) || 1);
+            updateGiftCardTotal(id);
+          });
+        });
+
+        container.querySelectorAll('[data-gift-dec]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-gift-dec');
+            const inp = container.querySelector('[data-gift-qty="' + id + '"]');
+            if (!inp) return;
+            inp.value = Math.max(1, (parseInt(inp.value, 10) || 1) - 1);
+            updateGiftCardTotal(id);
+          });
+        });
+
+        container.querySelectorAll('[data-gift-inc]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-gift-inc');
+            const inp = container.querySelector('[data-gift-qty="' + id + '"]');
+            if (!inp) return;
+            inp.value = Math.max(1, (parseInt(inp.value, 10) || 1) + 1);
+            updateGiftCardTotal(id);
+          });
+        });
+
+        container.querySelectorAll('[data-add-gift]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const id = btn.getAttribute('data-add-gift');
+            const gift = store.gifts.find(function (g) { return g.id === id; });
+            if (!gift || !gift.inStock || !gift.enabled) return;
+            const qtyInput = container.querySelector('[data-gift-qty="' + id + '"]');
+            const qty = Math.max(1, parseInt(qtyInput ? qtyInput.value : '1', 10) || 1);
+            addToCart({
+              id: gift.id,
+              type: 'gift',
+              name: gift.name,
+              meta: 'گیفت استارزی تلگرام',
+              unitPrice: gift.price,
+              quantity: qty,
+              minQuantity: 1,
+              unitLabel: 'عدد'
+            });
+          });
+        });
+      }
+
+      // Category 4: Config
+      const configInput = document.getElementById('config-gb-input');
+      const configError = document.getElementById('config-error-msg');
+      const addConfigBtn = document.getElementById('add-config-btn');
+
+      function updateConfigUI() {
+        const cfg = store.config;
+        document.getElementById('config-unit-price-display').textContent = formatToman(cfg.pricePerGb);
+        document.getElementById('config-desc').textContent = cfg.description;
+        configInput.min = cfg.minGb;
+        if (parseInt(configInput.value, 10) < cfg.minGb) {
+          configInput.value = cfg.minGb;
+        }
+        recalcConfig();
+        const badge = document.getElementById('config-status-badge');
+        badge.textContent = cfg.enabled ? 'فعال و آماده تحویل' : 'موقتاً غیرفعال';
+        badge.className = cfg.enabled ? 'text-label-sm text-success' : 'text-label-sm text-error';
+      }
+
+      function recalcConfig() {
+        const cfg = store.config;
+        const val = parseInt(configInput.value, 10) || 0;
+        const valid = val >= cfg.minGb;
+        configError.hidden = valid;
+        configError.textContent = 'حداقل حجم خرید ' + formatFaNum(cfg.minGb) + ' گیگابایت است.';
+        document.getElementById('config-selected-gb').textContent = formatFaNum(val);
+        document.getElementById('config-total-price').textContent = formatToman(val * cfg.pricePerGb);
+        addConfigBtn.disabled = !valid || !store.storeEnabled || !cfg.enabled;
+      }
+
+      configInput.addEventListener('input', recalcConfig);
+      document.getElementById('config-dec-btn').addEventListener('click', function () {
+        const current = parseInt(configInput.value, 10) || store.config.minGb;
+        configInput.value = Math.max(store.config.minGb, current - 1);
+        recalcConfig();
+      });
+      document.getElementById('config-inc-btn').addEventListener('click', function () {
+        const current = parseInt(configInput.value, 10) || store.config.minGb;
+        configInput.value = current + 1;
+        recalcConfig();
+      });
+      document.querySelectorAll('[data-config-preset]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          configInput.value = Math.max(store.config.minGb, parseInt(btn.getAttribute('data-config-preset'), 10));
+          recalcConfig();
+        });
+      });
+      addConfigBtn.addEventListener('click', function () {
+        const gb = parseInt(configInput.value, 10);
+        if (gb < store.config.minGb) return;
+        addToCart({
+          id: 'config-custom',
+          type: 'config',
+          name: 'کانفیگ اختصاصی (Config)',
+          meta: 'مدت اعتبار: نامحدود • کاربران: نامحدود',
+          unitPrice: store.config.pricePerGb,
+          quantity: gb,
+          minQuantity: store.config.minGb,
+          unitLabel: 'گیگابایت'
+        });
+      });
+
+      // Cart Logic
+      function addToCart(item) {
+        if (!store.storeEnabled) {
+          showToast('فروشگاه در حال حاضر غیرفعال است.');
+          return;
+        }
+        const existing = cart.find(function (c) { return c.id === item.id; });
+        if (existing) {
+          existing.quantity += item.quantity;
+        } else {
+          cart.push(item);
+        }
+        safeWrite(CART_KEY, cart);
+        renderCart();
+        showToast(item.name + ' به سبد خرید اضافه شد');
+      }
+
+      function renderCart() {
+        const countBadge = document.querySelector('#header-cart-count span');
+        if (countBadge) countBadge.textContent = formatFaNum(cart.length);
+
+        const grandTotal = cart.reduce(function (sum, item) {
+          return sum + item.unitPrice * item.quantity;
+        }, 0);
+
+        const floatingBar = document.getElementById('floating-cart-bar');
+        const floatingCount = document.getElementById('floating-cart-count');
+        const floatingTotal = document.getElementById('floating-cart-total');
+        if (floatingBar) {
+          floatingBar.hidden = cart.length === 0;
+          if (floatingCount) floatingCount.textContent = formatFaNum(cart.length) + ' محصول در سبد خرید';
+          if (floatingTotal) floatingTotal.textContent = formatToman(grandTotal);
+        }
+
+        const bannerSummary = document.getElementById('banner-cart-summary');
+        if (bannerSummary) {
+          bannerSummary.textContent = cart.length === 0
+            ? 'پس از انتخاب سفارش‌ها، برای بررسی سبد خرید، پرداخت و ارسال رسید به صفحه سبد خرید منتقل شوید.'
+            : formatFaNum(cart.length) + ' محصول به ارزش ' + formatToman(grandTotal) + ' در سبد خرید شماست — برای ثبت و ارسال رسید به سبد خرید بروید.';
+        }
+      }
+
+      // Mobile Menu
+      document.getElementById('mobile-menu-toggle').addEventListener('click', function () {
+        const nav = document.getElementById('mobile-nav');
+        nav.hidden = !nav.hidden;
+      });
+
+      // Listen for live updates from Admin Panel
+      window.addEventListener('storage', function (e) {
+        if (e.key === STORE_KEY) {
+          store = safeRead(STORE_KEY, DEFAULT_STORE);
+          renderSiteContent();
+          updateStarsUI();
+          renderPremium();
+          renderGifts();
+          updateConfigUI();
+        }
+      });
+
+      // Initial render
+      renderSiteContent();
+      updateStarsUI();
+      renderPremium();
+      renderGifts();
+      updateConfigUI();
+      renderCart();
+
+      // 3D Spiral Galaxy + White Constellation Lines Background
+      (function init3DBackground() {
+        const canvas = document.getElementById('velza-3d-bg');
+        if (!canvas || !canvas.getContext) return;
+        const ctx = canvas.getContext('2d');
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        let width = 0;
+        let height = 0;
+        let dpr = 1;
+        function resize() {
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth || 1280;
+          height = window.innerHeight || 800;
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        // 1. 3D Spiral Galaxy Stars
+        const STAR_COUNT = 280;
+        const ARMS = 3;
+        const stars = [];
+        for (let i = 0; i < STAR_COUNT; i++) {
+          const arm = i % ARMS;
+          const radius = 35 + Math.pow(Math.random(), 0.72) * 760;
+          const spinAngle = radius * 0.0068;
+          const branchAngle = (arm / ARMS) * Math.PI * 2;
+          const scatter = (Math.random() - 0.5) * (0.45 + radius * 0.0007);
+          const angle = branchAngle + spinAngle + scatter;
+          const ySpread = (Math.random() - 0.5) * (40 + radius * 0.14);
+          stars.push({
+            radius: radius,
+            angle: angle,
+            y: ySpread,
+            size: 0.9 + Math.random() * 2.1,
+            twinkleSpeed: 1.2 + Math.random() * 2.8,
+            twinklePhase: Math.random() * Math.PI * 2,
+            isGold: radius < 260 && Math.random() < 0.35
+          });
+        }
+
+        // 2. 3D Constellation Nodes (bold white irregular lines across the galaxy)
+        const NODE_COUNT = 48;
+        const nodes = [];
+        for (let i = 0; i < NODE_COUNT; i++) {
+          const radius = 120 + Math.random() * 680;
+          const angle = Math.random() * Math.PI * 2;
+          nodes.push({
+            bx: Math.cos(angle) * radius,
+            by: (Math.random() - 0.5) * 420,
+            bz: Math.sin(angle) * radius,
+            ax: 45 + Math.random() * 85,
+            ay: 35 + Math.random() * 75,
+            az: 45 + Math.random() * 85,
+            sx: 0.20 + Math.random() * 0.45,
+            sy: 0.18 + Math.random() * 0.42,
+            sz: 0.22 + Math.random() * 0.45,
+            px: Math.random() * Math.PI * 2,
+            py: Math.random() * Math.PI * 2,
+            pz: Math.random() * Math.PI * 2
+          });
+        }
+
+        let pointerX = 0;
+        let pointerY = 0;
+        window.addEventListener('mousemove', function (e) {
+          pointerX = (e.clientX / (width || 1) - 0.5) * 0.35;
+          pointerY = (e.clientY / (height || 1) - 0.5) * 0.22;
+        }, { passive: true });
+
+        const FOCAL = 580;
+        const MAX_DIST = 310;
+        const MAX_DIST_SQ = MAX_DIST * MAX_DIST;
+        const startTime = performance.now();
+
+        function drawFrame(now) {
+          const t = (now - startTime) * 0.001;
+          ctx.clearRect(0, 0, width, height);
+
+          const cx = width * 0.5;
+          const cy = height * 0.48;
+
+          // Subtle galactic core glow (monochrome white/silver)
+          const coreGrad = ctx.createRadialGradient(cx, cy, 8, cx, cy, Math.min(width, height) * 0.48);
+          coreGrad.addColorStop(0, 'rgba(255, 255, 255, 0.10)');
+          coreGrad.addColorStop(0.35, 'rgba(255, 255, 255, 0.04)');
+          coreGrad.addColorStop(1, 'rgba(9, 9, 11, 0)');
+          ctx.fillStyle = coreGrad;
+          ctx.fillRect(0, 0, width, height);
+
+          const rotY = t * 0.08 + pointerX;
+          const tiltX = 0.52 + Math.sin(t * 0.09) * 0.08 + pointerY;
+          const cosY = Math.cos(rotY);
+          const sinY = Math.sin(rotY);
+          const cosX = Math.cos(tiltX);
+          const sinX = Math.sin(tiltX);
+
+          // Draw 3D Spiral Galaxy Stars
+          for (let i = 0; i < STAR_COUNT; i++) {
+            const s = stars[i];
+            const curAngle = s.angle + t * (0.04 + 14 / (s.radius + 80));
+            const sx = Math.cos(curAngle) * s.radius;
+            const sz0 = Math.sin(curAngle) * s.radius;
+            const sy0 = s.y;
+
+            const rx = sx * cosY - sz0 * sinY;
+            const rz1 = sx * sinY + sz0 * cosY;
+            const ry = sy0 * cosX - rz1 * sinX;
+            const rz = sy0 * sinX + rz1 * cosX;
+
+            const depth = FOCAL + rz + 620;
+            if (depth <= 40) continue;
+            const scale = FOCAL / depth;
+            const px = cx + rx * scale;
+            const py = cy + ry * scale;
+            if (px < -20 || px > width + 20 || py < -20 || py > height + 20) continue;
+
+            const twinkle = 0.55 + 0.45 * Math.sin(t * s.twinkleSpeed + s.twinklePhase);
+            const alpha = Math.min(0.9, scale * twinkle * 0.85);
+            ctx.fillStyle = s.isGold
+              ? 'rgba(220, 220, 230, ' + alpha.toFixed(3) + ')'
+              : 'rgba(255, 255, 255, ' + alpha.toFixed(3) + ')';
+            ctx.beginPath();
+            ctx.arc(px, py, Math.max(0.7, s.size * scale), 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          // Project 3D Constellation Nodes
+          const projected = new Array(NODE_COUNT);
+          for (let i = 0; i < NODE_COUNT; i++) {
+            const n = nodes[i];
+            const ox = n.bx + Math.sin(t * n.sx + n.px) * n.ax;
+            const oy = n.by + Math.cos(t * n.sy + n.py) * n.ay;
+            const oz = n.bz + Math.sin(t * n.sz + n.pz) * n.az;
+
+            const rx = ox * cosY - oz * sinY;
+            const rz1 = ox * sinY + oz * cosY;
+            const ry = oy * cosX - rz1 * sinX;
+            const rz = oy * sinX + rz1 * cosX;
+
+            const depth = FOCAL + rz + 620;
+            if (depth <= 40) {
+              projected[i] = null;
+              continue;
+            }
+            const scale = FOCAL / depth;
+            projected[i] = {
+              x: cx + rx * scale,
+              y: cy + ry * scale,
+              rx: rx,
+              ry: ry,
+              rz: rz,
+              scale: scale
+            };
+          }
+
+          // Draw Bold 3D White Constellation Lines
+          ctx.lineCap = 'round';
+          for (let i = 0; i < NODE_COUNT; i++) {
+            const a = projected[i];
+            if (!a) continue;
+            for (let j = i + 1; j < NODE_COUNT; j++) {
+              const b = projected[j];
+              if (!b) continue;
+              const dx = a.rx - b.rx;
+              const dy = a.ry - b.ry;
+              const dz = a.rz - b.rz;
+              const dSq = dx * dx + dy * dy + dz * dz;
+              if (dSq < MAX_DIST_SQ) {
+                const distRatio = 1 - Math.sqrt(dSq) / MAX_DIST;
+                const avgScale = (a.scale + b.scale) * 0.5;
+                const alpha = Math.min(0.45, distRatio * avgScale * 0.55);
+                if (alpha > 0.03) {
+                  ctx.strokeStyle = 'rgba(255, 255, 255, ' + alpha.toFixed(3) + ')';
+                  ctx.lineWidth = Math.max(1.1, avgScale * 2.2);
+                  ctx.beginPath();
+                  ctx.moveTo(a.x, a.y);
+                  ctx.lineTo(b.x, b.y);
+                  ctx.stroke();
+                }
+              }
+            }
+          }
+
+          // Draw Constellation Star Vertices
+          for (let i = 0; i < NODE_COUNT; i++) {
+            const p = projected[i];
+            if (!p) continue;
+            const dotAlpha = Math.min(0.75, p.scale * 0.78);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + dotAlpha.toFixed(3) + ')';
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, Math.max(1.5, p.scale * 2.8), 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          if (!prefersReduced) {
+            window.requestAnimationFrame(drawFrame);
+          }
+        }
+
+        if (prefersReduced) {
+          drawFrame(startTime);
+        } else {
+          window.requestAnimationFrame(drawFrame);
+        }
+      })();
+
+      // Apple-style Progressive Category Disclosure
+      (function initCategoryShowcase() {
+        const stage = document.getElementById('category-detail-stage');
+        const closeBtn = document.getElementById('close-category-stage-btn');
+        const catMap = {
+          stars: document.getElementById('cat-stars'),
+          premium: document.getElementById('cat-premium'),
+          gifts: document.getElementById('cat-gifts'),
+          config: document.getElementById('cat-config')
+        };
+
+        function selectCategory(key, shouldScroll) {
+          if (!stage || !catMap[key]) return;
+          stage.hidden = false;
+          Object.keys(catMap).forEach(function (k) {
+            if (catMap[k]) catMap[k].hidden = k !== key;
+          });
+          document.querySelectorAll('[data-stage-tab]').forEach(function (tab) {
+            const active = tab.getAttribute('data-stage-tab') === key;
+            tab.className = active
+              ? 'px-3.5 py-1.5 rounded-full bg-primary text-on-primary text-label-md font-label'
+              : 'px-3.5 py-1.5 rounded-full border border-outline-variant text-label-md text-on-surface-variant hover:border-primary';
+          });
+          if (shouldScroll) {
+            stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+
+        document.querySelectorAll('[data-select-category]').forEach(function (el) {
+          el.addEventListener('click', function () {
+            selectCategory(el.getAttribute('data-select-category'), true);
+          });
+        });
+
+        document.querySelectorAll('[data-stage-tab]').forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            selectCategory(tab.getAttribute('data-stage-tab'), false);
+          });
+        });
+
+        if (closeBtn && stage) {
+          closeBtn.addEventListener('click', function () {
+            stage.hidden = true;
+            const grid = document.getElementById('category-showcase-grid');
+            if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        }
+      })();
+
+      // Apple-style Scroll-Triggered Sliding Image Reveal
+      (function initAppleScrollReveal() {
+        const items = document.querySelectorAll('.apple-reveal');
+        if (!items.length) return;
+
+        let armed = false;
+        function armOnFirstScroll() {
+          if (armed) return;
+          armed = true;
+          items.forEach(function (el) {
+            const rect = el.getBoundingClientRect();
+            if (rect.top > window.innerHeight * 0.92) {
+              el.classList.add('apple-reveal-armed');
+            } else {
+              el.classList.add('is-visible');
+            }
+          });
+
+          if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.remove('apple-reveal-armed');
+                  entry.target.classList.add('is-visible');
+                  observer.unobserve(entry.target);
+                }
+              });
+            }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+            items.forEach(function (el) { observer.observe(el); });
+          } else {
+            items.forEach(function (el) {
+              el.classList.remove('apple-reveal-armed');
+              el.classList.add('is-visible');
+            });
+          }
+        }
+
+        window.addEventListener('scroll', armOnFirstScroll, { passive: true, once: true });
+      })();
+
+      // Dynamic Seasonal Theme Engine (controlled from Admin Panel)
+      (function initSeasonalTheme() {
+        let season = 'winter';
+        let intensity = 'medium';
+        let speed = 'normal';
+        try {
+          const rawStore = window.localStorage.getItem('velza_market_store_v1');
+          if (rawStore) {
+            const parsed = JSON.parse(rawStore);
+            if (parsed && parsed.seasonTheme) season = parsed.seasonTheme;
+            if (parsed && parsed.seasonIntensity) intensity = parsed.seasonIntensity;
+            if (parsed && parsed.seasonSpeed) speed = parsed.seasonSpeed;
+          }
+        } catch (e) {}
+
+        const meta = {
+          winter: { icon: 'ac_unit', label: 'نسخه زمستانی ولزا مارکت • مرجع رسمی محصولات تلگرام' },
+          spring: { icon: 'local_florist', label: 'نسخه بهاری ولزا مارکت • مرجع رسمی محصولات تلگرام' },
+          summer: { icon: 'wb_sunny', label: 'نسخه تابستانی ولزا مارکت • مرجع رسمی محصولات تلگرام' },
+          autumn: { icon: 'eco', label: 'نسخه پاییزی ولزا مارکت • مرجع رسمی محصولات تلگرام' },
+          none: { icon: 'auto_awesome', label: 'مرجع رسمی محصولات دیجیتال تلگرام' }
+        }[season] || { icon: 'ac_unit', label: 'نسخه زمستانی ولزا مارکت • مرجع رسمی محصولات تلگرام' };
+
+        const iconEl = document.getElementById('season-badge-icon');
+        const textEl = document.getElementById('season-badge-text');
+        if (iconEl) iconEl.textContent = meta.icon;
+        if (textEl) textEl.textContent = meta.label;
+
+        const canvas = document.getElementById('velza-snow-bg');
+        if (!canvas || !canvas.getContext || season === 'none') return;
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const ctx = canvas.getContext('2d');
+        let w = 0;
+        let h = 0;
+        let particles = [];
+        const densityMul = intensity === 'low' ? 0.55 : intensity === 'high' ? 1.75 : 1;
+        const alphaMul = intensity === 'low' ? 0.78 : intensity === 'high' ? 1.2 : 1;
+        const speedMul = speed === 'slow' ? 0.6 : speed === 'fast' ? 1.65 : 1;
+        const count = Math.round((season === 'summer' ? 40 : 52) * densityMul);
+
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+        }
+
+        function createParticle(startEdge) {
+          const isSummer = season === 'summer';
+          return {
+            x: Math.random() * (w || window.innerWidth),
+            y: startEdge ? (isSummer ? (h || window.innerHeight) + 20 : -Math.random() * 40) : Math.random() * (h || window.innerHeight),
+            r: season === 'autumn' ? (2.6 + Math.random() * 3.0) : season === 'spring' ? (2.0 + Math.random() * 2.4) : (0.9 + Math.random() * 2.1),
+            vy: (isSummer ? -(0.25 + Math.random() * 0.55) : (0.35 + Math.random() * 0.85)) * speedMul,
+            vx: (season === 'autumn' ? (0.25 + Math.random() * 0.45) : (Math.random() - 0.5) * 0.4) * speedMul,
+            alpha: Math.min(0.85, (isSummer ? (0.18 + Math.random() * 0.45) : (0.2 + Math.random() * 0.42)) * alphaMul),
+            phase: Math.random() * Math.PI * 2,
+            rot: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.03 * speedMul
+          };
+        }
+
+        resize();
+        for (let i = 0; i < count; i++) particles.push(createParticle(false));
+
+        function drawParticle(p) {
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          if (season === 'spring') {
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.ellipse(0, 0, p.r * 1.4, p.r * 0.75, 0, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(245, 245, 247, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          } else if (season === 'autumn') {
+            ctx.rotate(p.rot);
+            ctx.beginPath();
+            ctx.moveTo(0, -p.r * 1.3);
+            ctx.quadraticCurveTo(p.r * 1.2, 0, 0, p.r * 1.3);
+            ctx.quadraticCurveTo(-p.r * 1.2, 0, 0, -p.r * 1.3);
+            ctx.fillStyle = 'rgba(212, 212, 216, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          } else if (season === 'summer') {
+            const pulse = 0.7 + 0.3 * Math.sin(p.phase * 2);
+            ctx.beginPath();
+            ctx.arc(0, 0, p.r * pulse, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + (p.alpha * pulse).toFixed(2) + ')';
+            ctx.fill();
+          } else {
+            ctx.beginPath();
+            ctx.arc(0, 0, p.r, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 255, 255, ' + p.alpha.toFixed(2) + ')';
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        function drawStatic() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) drawParticle(particles[i]);
+        }
+
+        if (prefersReduced) {
+          drawStatic();
+          window.addEventListener('resize', function () { resize(); drawStatic(); });
+          return;
+        }
+
+        window.addEventListener('resize', resize);
+
+        function tick() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.phase += 0.015;
+            p.rot += p.vRot;
+            p.y += p.vy;
+            p.x += p.vx + Math.sin(p.phase) * 0.25;
+            if ((season === 'summer' && p.y < -12) || (season !== 'summer' && p.y > h + 12)) {
+              particles[i] = createParticle(true);
+            } else if (p.x > w + 12) {
+              p.x = -12;
+            } else if (p.x < -12) {
+              p.x = w + 12;
+            }
+            drawParticle(particles[i]);
+          }
+          window.requestAnimationFrame(tick);
+        }
+
+        window.requestAnimationFrame(tick);
+      })();
+    })();
+  </script>
+
+
+</body></html>
